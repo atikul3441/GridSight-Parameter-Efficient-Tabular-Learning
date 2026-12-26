@@ -1,0 +1,90 @@
+{
+  "base_config": {
+    "device": "cpu",
+    "random_state": 42,
+    "n_cv": 1,
+    "n_refit": 0,
+    "arch_type": "tabm",
+    "tabm_k": 16,
+    "n_epochs": 100,
+    "batch_size": 256,
+    "patience": 16,
+    "lr": 0.002,
+    "weight_decay": 0.0,
+    "d_block": 256,
+    "n_blocks": 3,
+    "dropout": 0.1,
+    "num_emb_type": "none",
+    "compile_model": false,
+    "allow_amp": false,
+    "val_metric_name": "rmse",
+    "verbosity": 2
+  },
+  "architectures": {
+    "Original_TabM": {
+      "d_block": 256,
+      "n_blocks": 3,
+      "tabm_k": 16
+    },
+    "TabM_V1": {
+      "d_block": 128,
+      "n_blocks": 3,
+      "tabm_k": 16
+    },
+    "TabM_V2": {
+      "d_block": 128,
+      "n_blocks": 2,
+      "tabm_k": 16
+    },
+    "TabM_V3": {
+      "d_block": 128,
+      "n_blocks": 2,
+      "tabm_k": 8
+    },
+    "TabM_V4": {
+      "d_block": 64,
+      "n_blocks": 2,
+      "tabm_k": 8
+    },
+    "TabM_V5": {
+      "d_block": 64,
+      "n_blocks": 1,
+      "tabm_k": 8
+    }
+  },
+  "features": [
+    "utility",
+    "division",
+    "month_number",
+    "month_sin",
+    "month_cos",
+    "season",
+    "days_in_month"
+  ],
+  "categorical_features": [
+    "utility",
+    "division",
+    "season"
+  ],
+  "targets": [
+    "consumption_mwh",
+    "system_loss_percent"
+  ],
+  "validation_rmse_tolerance": 0.01,
+  "timing_repeats": 7,
+  "python": "3.11.18 (main, Oct 26 2026, 18:15:19) [Clang 20.1.8 ]",
+  "versions": {
+    "pytabkit": "1.8.0",
+    "torch": "2.15.0",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1"
+  },
+  "manifest_sha256": "45838a7edbd1338967c8f9e8e9be6bb841d9b1c9ba58f661bb02e33293e6b7d4",
+  "data_hashes": {
+    "processed_train_synthetic.csv": "dd6d02cb5c28a2cd3df24dfd32a4a79d2fbb80987a04ed2a758b2d348e0074f9",
+    "processed_validation.csv": "7e35666d7883c52e05725e742ae77152bb7f4aef1b00a21e0714526ba5876d46"
+  },
+  "device": "cpu"
+}

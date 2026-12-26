@@ -1,0 +1,1381 @@
+date,utility,division,Model,Target,actual,predicted
+2021-01-01,DPDC,Azimpur,Original_TabM,consumption_mwh,10319.0,11006.5
+2021-01-01,DPDC,Bashaboo,Original_TabM,consumption_mwh,6751.0,8074.892578125
+2021-01-01,DPDC,Jurain,Original_TabM,consumption_mwh,19858.0,18713.697265625
+2021-01-01,DPDC,Kazla,Original_TabM,consumption_mwh,25765.0,25344.75
+2021-01-01,DPDC,Matuail,Original_TabM,consumption_mwh,13534.0,12549.59765625
+2021-01-01,DPDC,Narayanganj (East),Original_TabM,consumption_mwh,21975.0,21094.978515625
+2021-03-01,DPDC,Banglabazar,Original_TabM,consumption_mwh,14850.0,13465.4228515625
+2021-03-01,DPDC,Demra,Original_TabM,consumption_mwh,17608.0,18837.375
+2021-03-01,DPDC,Ramna,Original_TabM,consumption_mwh,21674.0,21235.578125
+2021-03-01,DPDC,Shamoli,Original_TabM,consumption_mwh,14082.0,14391.6416015625
+2021-03-01,DPDC,Sitalakhya,Original_TabM,consumption_mwh,55936.0,54551.84765625
+2021-03-01,DPDC,Tejgaon,Original_TabM,consumption_mwh,26512.0,28110.279296875
+2021-04-01,DPDC,Banasree,Original_TabM,consumption_mwh,19225.0,22019.4296875
+2021-04-01,DPDC,Demra,Original_TabM,consumption_mwh,18573.0,20280.193359375
+2021-04-01,DPDC,Kazla,Original_TabM,consumption_mwh,30619.0,33305.12109375
+2021-04-01,DPDC,Lalbag,Original_TabM,consumption_mwh,31456.0,34709.765625
+2021-04-01,DPDC,Mogbazar,Original_TabM,consumption_mwh,17076.0,16872.8828125
+2021-04-01,DPDC,Ramna,Original_TabM,consumption_mwh,18718.0,22995.119140625
+2021-04-01,DPDC,Shyampur,Original_TabM,consumption_mwh,73625.0,65860.96875
+2021-05-01,DPDC,Banglabazar,Original_TabM,consumption_mwh,13698.0,14659.630859375
+2021-05-01,DPDC,Demra,Original_TabM,consumption_mwh,19589.0,20315.517578125
+2021-05-01,DPDC,Fatulla,Original_TabM,consumption_mwh,29124.0,35100.86328125
+2021-05-01,DPDC,Jigatola,Original_TabM,consumption_mwh,24460.0,23745.34765625
+2021-05-01,DPDC,Khilgaon,Original_TabM,consumption_mwh,13251.0,14801.13671875
+2021-05-01,DPDC,Lalbag,Original_TabM,consumption_mwh,25258.0,34661.34375
+2021-05-01,DPDC,Matuail,Original_TabM,consumption_mwh,17646.0,19421.111328125
+2021-05-01,DPDC,Swamibag,Original_TabM,consumption_mwh,12323.0,13849.3876953125
+2021-06-01,DPDC,Kazla,Original_TabM,consumption_mwh,29533.0,34577.89453125
+2021-06-01,DPDC,Narinda,Original_TabM,consumption_mwh,12673.0,14048.5517578125
+2021-06-01,DPDC,Rajarbag,Original_TabM,consumption_mwh,14937.0,16987.0390625
+2021-06-01,DPDC,Sitalakhya,Original_TabM,consumption_mwh,46707.0,56854.671875
+2021-07-01,DPDC,Dhanmondi,Original_TabM,consumption_mwh,19301.0,21880.62890625
+2021-07-01,DPDC,Fatulla,Original_TabM,consumption_mwh,25169.0,35974.9375
+2021-07-01,DPDC,Jigatola,Original_TabM,consumption_mwh,21837.0,25750.50390625
+2021-07-01,DPDC,Motijheel,Original_TabM,consumption_mwh,17124.0,21576.53125
+2021-07-01,DPDC,Rajarbag,Original_TabM,consumption_mwh,14755.0,17752.12890625
+2021-08-01,DPDC,Banasree,Original_TabM,consumption_mwh,20236.0,23762.80078125
+2021-08-01,DPDC,Bangshal,Original_TabM,consumption_mwh,16746.0,17647.109375
+2021-08-01,DPDC,Bashaboo,Original_TabM,consumption_mwh,13079.0,14008.060546875
+2021-08-01,DPDC,Dhanmondi,Original_TabM,consumption_mwh,20478.0,21242.03125
+2021-08-01,DPDC,Fatulla,Original_TabM,consumption_mwh,31362.0,36253.640625
+2021-09-01,DPDC,Khilgaon,Original_TabM,consumption_mwh,14532.0,15369.203125
+2021-09-01,DPDC,Narayanganj (West),Original_TabM,consumption_mwh,29365.0,28685.556640625
+2021-09-01,DPDC,Postogola,Original_TabM,consumption_mwh,15326.0,14994.970703125
+2021-09-01,DPDC,Rajarbag,Original_TabM,consumption_mwh,16809.0,16368.11328125
+2021-09-01,DPDC,Siddhirganj,Original_TabM,consumption_mwh,43999.0,40697.8125
+2021-10-01,DPDC,Maniknagar,Original_TabM,consumption_mwh,16873.0,15962.765625
+2021-10-01,DPDC,Narinda,Original_TabM,consumption_mwh,13816.0,13011.1943359375
+2021-11-01,DPDC,Bashaboo,Original_TabM,consumption_mwh,9176.0,11262.7060546875
+2021-11-01,DPDC,Kazla,Original_TabM,consumption_mwh,31327.0,30852.712890625
+2021-11-01,DPDC,Narayanganj (West),Original_TabM,consumption_mwh,24033.0,24878.7109375
+2021-11-01,DPDC,Shyampur,Original_TabM,consumption_mwh,67851.0,63645.2421875
+2021-11-01,DPDC,Tejgaon,Original_TabM,consumption_mwh,22927.0,26220.13671875
+2021-12-01,DPDC,Adabor,Original_TabM,consumption_mwh,16944.0,21109.552734375
+2021-12-01,DPDC,Banasree,Original_TabM,consumption_mwh,12563.0,14690.578125
+2021-12-01,DPDC,Lalbag,Original_TabM,consumption_mwh,29978.0,26892.625
+2021-12-01,DPDC,Narinda,Original_TabM,consumption_mwh,8266.0,9141.65234375
+2021-12-01,DPDC,Rajarbag,Original_TabM,consumption_mwh,10016.0,10763.205078125
+2021-12-01,DPDC,Sher-e-Bangla Nagar,Original_TabM,consumption_mwh,14314.0,13878.16015625
+2022-01-01,DPDC,Paribag,Original_TabM,consumption_mwh,18598.0,20440.9921875
+2022-01-01,DPDC,Postogola,Original_TabM,consumption_mwh,9178.0,9108.83984375
+2022-01-01,DPDC,Tejgaon,Original_TabM,consumption_mwh,19370.0,21111.498046875
+2022-10-01,DPDC,Banglabazar,Original_TabM,consumption_mwh,13765.0,13788.310546875
+2022-10-01,DPDC,Demra,Original_TabM,consumption_mwh,17862.0,19460.45703125
+2022-10-01,DPDC,Dhanmondi,Original_TabM,consumption_mwh,20131.0,19097.5703125
+2022-10-01,DPDC,Mogbazar,Original_TabM,consumption_mwh,16686.0,15897.59375
+2022-10-01,DPDC,Narayanganj (West),Original_TabM,consumption_mwh,26890.0,27644.25
+2022-10-01,DPDC,Narinda,Original_TabM,consumption_mwh,12324.0,13011.1943359375
+2022-10-01,DPDC,Postogola,Original_TabM,consumption_mwh,13777.0,14113.6201171875
+2022-10-01,DPDC,Tejgaon,Original_TabM,consumption_mwh,27243.0,28842.9296875
+2024-04-01,DPDC,Banasree,Original_TabM,consumption_mwh,26076.0,22019.4296875
+2024-04-01,DPDC,Fatulla,Original_TabM,consumption_mwh,29099.0,34480.9921875
+2024-04-01,DPDC,Kazla,Original_TabM,consumption_mwh,33512.0,33305.12109375
+2024-04-01,DPDC,Lalbag,Original_TabM,consumption_mwh,26719.0,34709.765625
+2024-04-01,DPDC,Sher-e-Bangla Nagar,Original_TabM,consumption_mwh,22644.0,19787.283203125
+2024-06-01,DPDC,Azimpur,Original_TabM,consumption_mwh,18227.0,18629.611328125
+2024-06-01,DPDC,Bangshal,Original_TabM,consumption_mwh,17162.0,17720.72265625
+2024-06-01,DPDC,Fatulla,Original_TabM,consumption_mwh,30305.0,35835.015625
+2024-06-01,DPDC,Motijheel,Original_TabM,consumption_mwh,22123.0,20979.283203125
+2024-06-01,DPDC,Narayanganj (West),Original_TabM,consumption_mwh,27005.0,28797.681640625
+2024-06-01,DPDC,Narinda,Original_TabM,consumption_mwh,14223.0,14048.55078125
+2024-08-01,DESCO,Dakshin Khan,Original_TabM,consumption_mwh,18157.0,19575.5859375
+2024-08-01,DESCO,Tongi (Central),Original_TabM,consumption_mwh,27578.0,29130.64453125
+2024-12-01,DESCO,Monipur,Original_TabM,consumption_mwh,14063.0,14496.9931640625
+2024-12-01,DESCO,Uttar Khan,Original_TabM,consumption_mwh,10135.0,10188.10546875
+2025-07-01,DESCO,Dakshin Khan,Original_TabM,consumption_mwh,20031.0,20633.0546875
+2025-07-01,DPDC,Kamrangirchar,Original_TabM,consumption_mwh,48204.0,37851.8046875
+2025-07-01,DPDC,Khilgaon,Original_TabM,consumption_mwh,17598.0,16668.412109375
+2025-07-01,DPDC,Narayanganj (East),Original_TabM,consumption_mwh,34703.0,30638.724609375
+2025-07-01,DPDC,Postogola,Original_TabM,consumption_mwh,16543.0,15862.423828125
+2025-07-01,DPDC,Ramna,Original_TabM,consumption_mwh,28258.0,24191.998046875
+2025-07-01,DPDC,Sitalakhya,Original_TabM,consumption_mwh,72022.0,57495.296875
+2025-08-01,DESCO,Tongi (Central),Original_TabM,consumption_mwh,28899.0,29130.64453125
+2025-08-01,DPDC,Kakrail,Original_TabM,consumption_mwh,27829.0,23269.974609375
+2025-08-01,DPDC,Motijheel,Original_TabM,consumption_mwh,25088.0,21011.662109375
+2025-08-01,DPDC,Mugdapara,Original_TabM,consumption_mwh,19947.0,16512.79296875
+2025-08-01,DPDC,Rajarbag,Original_TabM,consumption_mwh,19385.0,16852.21484375
+2025-11-01,DESCO,Agargaon,Original_TabM,consumption_mwh,14036.0,14135.6826171875
+2025-11-01,DESCO,Uttara (East),Original_TabM,consumption_mwh,32765.0,30500.5234375
+2025-12-01,DESCO,Badda,Original_TabM,consumption_mwh,19818.0,19503.486328125
+2025-12-01,DESCO,Kafrul,Original_TabM,consumption_mwh,17841.0,17488.42578125
+2025-12-01,DESCO,Monipur,Original_TabM,consumption_mwh,14735.0,14496.9931640625
+2025-12-01,DESCO,Tongi (Central),Original_TabM,consumption_mwh,23474.0,21657.51171875
+2025-12-01,DESCO,Uttara (East),Original_TabM,consumption_mwh,27117.0,25713.373046875
+2026-05-01,DPDC,Azimpur,Original_TabM,consumption_mwh,18524.0,17764.05078125
+2026-05-01,DPDC,Bangshal,Original_TabM,consumption_mwh,18784.0,16515.787109375
+2026-05-01,DPDC,Matuail,Original_TabM,consumption_mwh,25957.0,19421.111328125
+2026-05-01,DPDC,Sher-e-Bangla Nagar,Original_TabM,consumption_mwh,22207.0,19914.41796875
+2026-05-01,DPDC,Sitalakhya,Original_TabM,consumption_mwh,74123.0,54913.10546875
+2026-06-01,DPDC,Banglabazar,Original_TabM,consumption_mwh,16207.0,15132.916015625
+2026-06-01,DPDC,Jigatola,Original_TabM,consumption_mwh,29614.0,24683.92578125
+2026-06-01,DPDC,Mugdapara,Original_TabM,consumption_mwh,21079.0,16714.0234375
+2026-06-01,DPDC,Narayanganj (West),Original_TabM,consumption_mwh,28698.0,28797.681640625
+2026-06-01,DPDC,Narinda,Original_TabM,consumption_mwh,14721.0,14048.5517578125
+2026-06-01,DPDC,Postogola,Original_TabM,consumption_mwh,15421.0,15299.630859375
+2021-01-01,DPDC,Azimpur,Original_TabM,system_loss_percent,4.56,3.0997471809387207
+2021-01-01,DPDC,Bashaboo,Original_TabM,system_loss_percent,9.53,2.821021795272827
+2021-01-01,DPDC,Jurain,Original_TabM,system_loss_percent,8.42,7.111079216003418
+2021-01-01,DPDC,Kazla,Original_TabM,system_loss_percent,4.47,3.4752957820892334
+2021-01-01,DPDC,Matuail,Original_TabM,system_loss_percent,4.84,7.931920528411865
+2021-01-01,DPDC,Narayanganj (East),Original_TabM,system_loss_percent,5.81,7.942610740661621
+2021-03-01,DPDC,Banglabazar,Original_TabM,system_loss_percent,3.42,7.551521301269531
+2021-03-01,DPDC,Demra,Original_TabM,system_loss_percent,12.22,9.63266372680664
+2021-03-01,DPDC,Ramna,Original_TabM,system_loss_percent,2.35,3.9008450508117676
+2021-03-01,DPDC,Shamoli,Original_TabM,system_loss_percent,7.59,7.120908260345459
+2021-03-01,DPDC,Sitalakhya,Original_TabM,system_loss_percent,6.33,5.113794326782227
+2021-03-01,DPDC,Tejgaon,Original_TabM,system_loss_percent,9.17,6.718621730804443
+2021-04-01,DPDC,Banasree,Original_TabM,system_loss_percent,7.44,6.93649959564209
+2021-04-01,DPDC,Demra,Original_TabM,system_loss_percent,13.74,10.208110809326172
+2021-04-01,DPDC,Kazla,Original_TabM,system_loss_percent,7.37,6.545217514038086
+2021-04-01,DPDC,Lalbag,Original_TabM,system_loss_percent,4.75,5.934630870819092
+2021-04-01,DPDC,Mogbazar,Original_TabM,system_loss_percent,7.51,6.013058662414551
+2021-04-01,DPDC,Ramna,Original_TabM,system_loss_percent,5.83,4.455174446105957
+2021-04-01,DPDC,Shyampur,Original_TabM,system_loss_percent,5.24,4.259289264678955
+2021-05-01,DPDC,Banglabazar,Original_TabM,system_loss_percent,6.3,7.558231830596924
+2021-05-01,DPDC,Demra,Original_TabM,system_loss_percent,5.45,9.732667922973633
+2021-05-01,DPDC,Fatulla,Original_TabM,system_loss_percent,4.17,6.734287738800049
+2021-05-01,DPDC,Jigatola,Original_TabM,system_loss_percent,2.03,5.489415645599365
+2021-05-01,DPDC,Khilgaon,Original_TabM,system_loss_percent,7.14,6.264425754547119
+2021-05-01,DPDC,Lalbag,Original_TabM,system_loss_percent,3.9,5.492130279541016
+2021-05-01,DPDC,Matuail,Original_TabM,system_loss_percent,9.79,9.491861343383789
+2021-05-01,DPDC,Swamibag,Original_TabM,system_loss_percent,9.78,8.8658447265625
+2021-06-01,DPDC,Kazla,Original_TabM,system_loss_percent,5.06,7.976375579833984
+2021-06-01,DPDC,Narinda,Original_TabM,system_loss_percent,2.24,9.22026252746582
+2021-06-01,DPDC,Rajarbag,Original_TabM,system_loss_percent,3.49,7.736861705780029
+2021-06-01,DPDC,Sitalakhya,Original_TabM,system_loss_percent,9.98,6.221136093139648
+2021-07-01,DPDC,Dhanmondi,Original_TabM,system_loss_percent,7.85,4.955864906311035
+2021-07-01,DPDC,Fatulla,Original_TabM,system_loss_percent,5.32,5.633627414703369
+2021-07-01,DPDC,Jigatola,Original_TabM,system_loss_percent,6.57,4.221056938171387
+2021-07-01,DPDC,Motijheel,Original_TabM,system_loss_percent,2.17,2.9569144248962402
+2021-07-01,DPDC,Rajarbag,Original_TabM,system_loss_percent,7.51,5.091701507568359
+2021-08-01,DPDC,Banasree,Original_TabM,system_loss_percent,5.61,4.8016533851623535
+2021-08-01,DPDC,Bangshal,Original_TabM,system_loss_percent,9.64,5.174927711486816
+2021-08-01,DPDC,Bashaboo,Original_TabM,system_loss_percent,3.74,3.994753360748291
+2021-08-01,DPDC,Dhanmondi,Original_TabM,system_loss_percent,7.37,4.863606929779053
+2021-08-01,DPDC,Fatulla,Original_TabM,system_loss_percent,8.97,5.252291202545166
+2021-09-01,DPDC,Khilgaon,Original_TabM,system_loss_percent,4.7,4.682578086853027
+2021-09-01,DPDC,Narayanganj (West),Original_TabM,system_loss_percent,6.57,8.255264282226562
+2021-09-01,DPDC,Postogola,Original_TabM,system_loss_percent,4.38,5.392045497894287
+2021-09-01,DPDC,Rajarbag,Original_TabM,system_loss_percent,3.91,4.263680934906006
+2021-09-01,DPDC,Siddhirganj,Original_TabM,system_loss_percent,8.36,6.486658573150635
+2021-10-01,DPDC,Maniknagar,Original_TabM,system_loss_percent,12.22,7.600917816162109
+2021-10-01,DPDC,Narinda,Original_TabM,system_loss_percent,4.02,6.198888778686523
+2021-11-01,DPDC,Bashaboo,Original_TabM,system_loss_percent,3.03,2.3389015197753906
+2021-11-01,DPDC,Kazla,Original_TabM,system_loss_percent,3.48,2.735063076019287
+2021-11-01,DPDC,Narayanganj (West),Original_TabM,system_loss_percent,5.75,6.896629810333252
+2021-11-01,DPDC,Shyampur,Original_TabM,system_loss_percent,0.67,1.1739182472229004
+2021-11-01,DPDC,Tejgaon,Original_TabM,system_loss_percent,3.65,3.3373794555664062
+2021-12-01,DPDC,Adabor,Original_TabM,system_loss_percent,5.47,5.397022247314453
+2021-12-01,DPDC,Banasree,Original_TabM,system_loss_percent,-1.51,4.148059844970703
+2021-12-01,DPDC,Lalbag,Original_TabM,system_loss_percent,1.58,3.0515389442443848
+2021-12-01,DPDC,Narinda,Original_TabM,system_loss_percent,4.95,5.862026214599609
+2021-12-01,DPDC,Rajarbag,Original_TabM,system_loss_percent,1.02,3.5526230335235596
+2021-12-01,DPDC,Sher-e-Bangla Nagar,Original_TabM,system_loss_percent,4.25,3.6986026763916016
+2022-01-01,DPDC,Paribag,Original_TabM,system_loss_percent,2.0,3.678905725479126
+2022-01-01,DPDC,Postogola,Original_TabM,system_loss_percent,3.95,4.4407830238342285
+2022-01-01,DPDC,Tejgaon,Original_TabM,system_loss_percent,2.59,3.893967866897583
+2022-10-01,DPDC,Banglabazar,Original_TabM,system_loss_percent,8.72,5.508024215698242
+2022-10-01,DPDC,Demra,Original_TabM,system_loss_percent,8.94,8.307263374328613
+2022-10-01,DPDC,Dhanmondi,Original_TabM,system_loss_percent,0.1,4.951821327209473
+2022-10-01,DPDC,Mogbazar,Original_TabM,system_loss_percent,3.22,3.7612109184265137
+2022-10-01,DPDC,Narayanganj (West),Original_TabM,system_loss_percent,6.2,7.663569450378418
+2022-10-01,DPDC,Narinda,Original_TabM,system_loss_percent,4.13,6.198888778686523
+2022-10-01,DPDC,Postogola,Original_TabM,system_loss_percent,5.2,5.089193820953369
+2022-10-01,DPDC,Tejgaon,Original_TabM,system_loss_percent,3.93,4.868701934814453
+2024-04-01,DPDC,Banasree,Original_TabM,system_loss_percent,1.46,6.93649959564209
+2024-04-01,DPDC,Fatulla,Original_TabM,system_loss_percent,7.85,7.124233722686768
+2024-04-01,DPDC,Kazla,Original_TabM,system_loss_percent,4.36,6.545217514038086
+2024-04-01,DPDC,Lalbag,Original_TabM,system_loss_percent,9.87,5.934630870819092
+2024-04-01,DPDC,Sher-e-Bangla Nagar,Original_TabM,system_loss_percent,7.84,6.420719146728516
+2024-06-01,DPDC,Azimpur,Original_TabM,system_loss_percent,9.91,7.786737442016602
+2024-06-01,DPDC,Bangshal,Original_TabM,system_loss_percent,12.19,8.348028182983398
+2024-06-01,DPDC,Fatulla,Original_TabM,system_loss_percent,13.24,8.280516624450684
+2024-06-01,DPDC,Motijheel,Original_TabM,system_loss_percent,2.15,4.611740589141846
+2024-06-01,DPDC,Narayanganj (West),Original_TabM,system_loss_percent,12.55,10.21672248840332
+2024-06-01,DPDC,Narinda,Original_TabM,system_loss_percent,3.76,9.22026252746582
+2024-08-01,DESCO,Dakshin Khan,Original_TabM,system_loss_percent,5.27,3.0863773822784424
+2024-08-01,DESCO,Tongi (Central),Original_TabM,system_loss_percent,7.66,7.140497207641602
+2024-12-01,DESCO,Monipur,Original_TabM,system_loss_percent,1.49,1.9171903133392334
+2024-12-01,DESCO,Uttar Khan,Original_TabM,system_loss_percent,3.15,4.179624080657959
+2025-07-01,DESCO,Dakshin Khan,Original_TabM,system_loss_percent,3.14,3.527600049972534
+2025-07-01,DPDC,Kamrangirchar,Original_TabM,system_loss_percent,3.45,6.277577877044678
+2025-07-01,DPDC,Khilgaon,Original_TabM,system_loss_percent,2.43,5.298523902893066
+2025-07-01,DPDC,Narayanganj (East),Original_TabM,system_loss_percent,1.12,9.523652076721191
+2025-07-01,DPDC,Postogola,Original_TabM,system_loss_percent,2.25,5.959857940673828
+2025-07-01,DPDC,Ramna,Original_TabM,system_loss_percent,3.57,3.1298840045928955
+2025-07-01,DPDC,Sitalakhya,Original_TabM,system_loss_percent,2.42,4.186854362487793
+2025-08-01,DESCO,Tongi (Central),Original_TabM,system_loss_percent,6.64,7.140497207641602
+2025-08-01,DPDC,Kakrail,Original_TabM,system_loss_percent,1.05,3.340280294418335
+2025-08-01,DPDC,Motijheel,Original_TabM,system_loss_percent,3.19,2.732769012451172
+2025-08-01,DPDC,Mugdapara,Original_TabM,system_loss_percent,8.78,5.35714054107666
+2025-08-01,DPDC,Rajarbag,Original_TabM,system_loss_percent,4.27,4.7444329261779785
+2025-11-01,DESCO,Agargaon,Original_TabM,system_loss_percent,2.62,2.1671695709228516
+2025-11-01,DESCO,Uttara (East),Original_TabM,system_loss_percent,1.32,0.5797328948974609
+2025-12-01,DESCO,Badda,Original_TabM,system_loss_percent,1.46,3.0271191596984863
+2025-12-01,DESCO,Kafrul,Original_TabM,system_loss_percent,6.97,6.781923770904541
+2025-12-01,DESCO,Monipur,Original_TabM,system_loss_percent,1.38,1.9171903133392334
+2025-12-01,DESCO,Tongi (Central),Original_TabM,system_loss_percent,5.93,5.8334221839904785
+2025-12-01,DESCO,Uttara (East),Original_TabM,system_loss_percent,1.28,1.1034326553344727
+2026-05-01,DPDC,Azimpur,Original_TabM,system_loss_percent,7.69,6.103815078735352
+2026-05-01,DPDC,Bangshal,Original_TabM,system_loss_percent,4.59,6.764015197753906
+2026-05-01,DPDC,Matuail,Original_TabM,system_loss_percent,8.92,9.491861343383789
+2026-05-01,DPDC,Sher-e-Bangla Nagar,Original_TabM,system_loss_percent,8.85,5.9292168617248535
+2026-05-01,DPDC,Sitalakhya,Original_TabM,system_loss_percent,1.57,5.178770065307617
+2026-06-01,DPDC,Banglabazar,Original_TabM,system_loss_percent,9.62,8.877626419067383
+2026-06-01,DPDC,Jigatola,Original_TabM,system_loss_percent,5.26,6.559760093688965
+2026-06-01,DPDC,Mugdapara,Original_TabM,system_loss_percent,9.72,7.840606689453125
+2026-06-01,DPDC,Narayanganj (West),Original_TabM,system_loss_percent,9.92,10.21672248840332
+2026-06-01,DPDC,Narinda,Original_TabM,system_loss_percent,7.6,9.22026252746582
+2026-06-01,DPDC,Postogola,Original_TabM,system_loss_percent,9.82,8.842681884765625
+2021-01-01,DPDC,Azimpur,TabM_V1,consumption_mwh,10319.0,11619.7353515625
+2021-01-01,DPDC,Bashaboo,TabM_V1,consumption_mwh,6751.0,7623.1767578125
+2021-01-01,DPDC,Jurain,TabM_V1,consumption_mwh,19858.0,18331.30859375
+2021-01-01,DPDC,Kazla,TabM_V1,consumption_mwh,25765.0,25132.771484375
+2021-01-01,DPDC,Matuail,TabM_V1,consumption_mwh,13534.0,13060.255859375
+2021-01-01,DPDC,Narayanganj (East),TabM_V1,consumption_mwh,21975.0,20345.873046875
+2021-03-01,DPDC,Banglabazar,TabM_V1,consumption_mwh,14850.0,13384.83203125
+2021-03-01,DPDC,Demra,TabM_V1,consumption_mwh,17608.0,18910.17578125
+2021-03-01,DPDC,Ramna,TabM_V1,consumption_mwh,21674.0,21298.91015625
+2021-03-01,DPDC,Shamoli,TabM_V1,consumption_mwh,14082.0,14575.2109375
+2021-03-01,DPDC,Sitalakhya,TabM_V1,consumption_mwh,55936.0,53937.2734375
+2021-03-01,DPDC,Tejgaon,TabM_V1,consumption_mwh,26512.0,26698.50390625
+2021-04-01,DPDC,Banasree,TabM_V1,consumption_mwh,19225.0,21466.53125
+2021-04-01,DPDC,Demra,TabM_V1,consumption_mwh,18573.0,20465.060546875
+2021-04-01,DPDC,Kazla,TabM_V1,consumption_mwh,30619.0,32204.75
+2021-04-01,DPDC,Lalbag,TabM_V1,consumption_mwh,31456.0,33129.81640625
+2021-04-01,DPDC,Mogbazar,TabM_V1,consumption_mwh,17076.0,17573.6328125
+2021-04-01,DPDC,Ramna,TabM_V1,consumption_mwh,18718.0,22822.23046875
+2021-04-01,DPDC,Shyampur,TabM_V1,consumption_mwh,73625.0,65422.5703125
+2021-05-01,DPDC,Banglabazar,TabM_V1,consumption_mwh,13698.0,14780.244140625
+2021-05-01,DPDC,Demra,TabM_V1,consumption_mwh,19589.0,20617.328125
+2021-05-01,DPDC,Fatulla,TabM_V1,consumption_mwh,29124.0,34793.46484375
+2021-05-01,DPDC,Jigatola,TabM_V1,consumption_mwh,24460.0,24165.0625
+2021-05-01,DPDC,Khilgaon,TabM_V1,consumption_mwh,13251.0,14398.5712890625
+2021-05-01,DPDC,Lalbag,TabM_V1,consumption_mwh,25258.0,33423.90625
+2021-05-01,DPDC,Matuail,TabM_V1,consumption_mwh,17646.0,20440.1953125
+2021-05-01,DPDC,Swamibag,TabM_V1,consumption_mwh,12323.0,13164.4580078125
+2021-06-01,DPDC,Kazla,TabM_V1,consumption_mwh,29533.0,33016.7890625
+2021-06-01,DPDC,Narinda,TabM_V1,consumption_mwh,12673.0,13734.5126953125
+2021-06-01,DPDC,Rajarbag,TabM_V1,consumption_mwh,14937.0,17625.076171875
+2021-06-01,DPDC,Sitalakhya,TabM_V1,consumption_mwh,46707.0,55435.921875
+2021-07-01,DPDC,Dhanmondi,TabM_V1,consumption_mwh,19301.0,22207.8046875
+2021-07-01,DPDC,Fatulla,TabM_V1,consumption_mwh,25169.0,35298.05078125
+2021-07-01,DPDC,Jigatola,TabM_V1,consumption_mwh,21837.0,26110.080078125
+2021-07-01,DPDC,Motijheel,TabM_V1,consumption_mwh,17124.0,22155.287109375
+2021-07-01,DPDC,Rajarbag,TabM_V1,consumption_mwh,14755.0,17984.359375
+2021-08-01,DPDC,Banasree,TabM_V1,consumption_mwh,20236.0,23995.201171875
+2021-08-01,DPDC,Bangshal,TabM_V1,consumption_mwh,16746.0,18677.314453125
+2021-08-01,DPDC,Bashaboo,TabM_V1,consumption_mwh,13079.0,13859.787109375
+2021-08-01,DPDC,Dhanmondi,TabM_V1,consumption_mwh,20478.0,22044.568359375
+2021-08-01,DPDC,Fatulla,TabM_V1,consumption_mwh,31362.0,36322.50390625
+2021-09-01,DPDC,Khilgaon,TabM_V1,consumption_mwh,14532.0,14611.205078125
+2021-09-01,DPDC,Narayanganj (West),TabM_V1,consumption_mwh,29365.0,28656.65234375
+2021-09-01,DPDC,Postogola,TabM_V1,consumption_mwh,15326.0,14491.2060546875
+2021-09-01,DPDC,Rajarbag,TabM_V1,consumption_mwh,16809.0,16965.9921875
+2021-09-01,DPDC,Siddhirganj,TabM_V1,consumption_mwh,43999.0,42039.4375
+2021-10-01,DPDC,Maniknagar,TabM_V1,consumption_mwh,16873.0,16455.1953125
+2021-10-01,DPDC,Narinda,TabM_V1,consumption_mwh,13816.0,11828.8173828125
+2021-11-01,DPDC,Bashaboo,TabM_V1,consumption_mwh,9176.0,11075.435546875
+2021-11-01,DPDC,Kazla,TabM_V1,consumption_mwh,31327.0,30447.90234375
+2021-11-01,DPDC,Narayanganj (West),TabM_V1,consumption_mwh,24033.0,24232.73828125
+2021-11-01,DPDC,Shyampur,TabM_V1,consumption_mwh,67851.0,64298.4375
+2021-11-01,DPDC,Tejgaon,TabM_V1,consumption_mwh,22927.0,24903.392578125
+2021-12-01,DPDC,Adabor,TabM_V1,consumption_mwh,16944.0,20441.88671875
+2021-12-01,DPDC,Banasree,TabM_V1,consumption_mwh,12563.0,14580.2529296875
+2021-12-01,DPDC,Lalbag,TabM_V1,consumption_mwh,29978.0,26284.7890625
+2021-12-01,DPDC,Narinda,TabM_V1,consumption_mwh,8266.0,8392.619140625
+2021-12-01,DPDC,Rajarbag,TabM_V1,consumption_mwh,10016.0,11529.48046875
+2021-12-01,DPDC,Sher-e-Bangla Nagar,TabM_V1,consumption_mwh,14314.0,14184.1171875
+2022-01-01,DPDC,Paribag,TabM_V1,consumption_mwh,18598.0,20273.783203125
+2022-01-01,DPDC,Postogola,TabM_V1,consumption_mwh,9178.0,8615.0322265625
+2022-01-01,DPDC,Tejgaon,TabM_V1,consumption_mwh,19370.0,19500.443359375
+2022-10-01,DPDC,Banglabazar,TabM_V1,consumption_mwh,13765.0,13933.1787109375
+2022-10-01,DPDC,Demra,TabM_V1,consumption_mwh,17862.0,19366.35546875
+2022-10-01,DPDC,Dhanmondi,TabM_V1,consumption_mwh,20131.0,19457.904296875
+2022-10-01,DPDC,Mogbazar,TabM_V1,consumption_mwh,16686.0,16464.2734375
+2022-10-01,DPDC,Narayanganj (West),TabM_V1,consumption_mwh,26890.0,28183.27734375
+2022-10-01,DPDC,Narinda,TabM_V1,consumption_mwh,12324.0,11828.8173828125
+2022-10-01,DPDC,Postogola,TabM_V1,consumption_mwh,13777.0,13211.078125
+2022-10-01,DPDC,Tejgaon,TabM_V1,consumption_mwh,27243.0,28778.67578125
+2024-04-01,DPDC,Banasree,TabM_V1,consumption_mwh,26076.0,21466.53125
+2024-04-01,DPDC,Fatulla,TabM_V1,consumption_mwh,29099.0,34266.7890625
+2024-04-01,DPDC,Kazla,TabM_V1,consumption_mwh,33512.0,32204.75
+2024-04-01,DPDC,Lalbag,TabM_V1,consumption_mwh,26719.0,33129.81640625
+2024-04-01,DPDC,Sher-e-Bangla Nagar,TabM_V1,consumption_mwh,22644.0,19773.845703125
+2024-06-01,DPDC,Azimpur,TabM_V1,consumption_mwh,18227.0,19466.341796875
+2024-06-01,DPDC,Bangshal,TabM_V1,consumption_mwh,17162.0,18496.0859375
+2024-06-01,DPDC,Fatulla,TabM_V1,consumption_mwh,30305.0,35333.06640625
+2024-06-01,DPDC,Motijheel,TabM_V1,consumption_mwh,22123.0,21847.00390625
+2024-06-01,DPDC,Narayanganj (West),TabM_V1,consumption_mwh,27005.0,28116.83203125
+2024-06-01,DPDC,Narinda,TabM_V1,consumption_mwh,14223.0,13734.5126953125
+2024-08-01,DESCO,Dakshin Khan,TabM_V1,consumption_mwh,18157.0,19373.21484375
+2024-08-01,DESCO,Tongi (Central),TabM_V1,consumption_mwh,27578.0,29761.080078125
+2024-12-01,DESCO,Monipur,TabM_V1,consumption_mwh,14063.0,14796.474609375
+2024-12-01,DESCO,Uttar Khan,TabM_V1,consumption_mwh,10135.0,9825.59765625
+2025-07-01,DESCO,Dakshin Khan,TabM_V1,consumption_mwh,20031.0,19609.703125
+2025-07-01,DPDC,Kamrangirchar,TabM_V1,consumption_mwh,48204.0,36185.04296875
+2025-07-01,DPDC,Khilgaon,TabM_V1,consumption_mwh,17598.0,15653.5234375
+2025-07-01,DPDC,Narayanganj (East),TabM_V1,consumption_mwh,34703.0,29375.77734375
+2025-07-01,DPDC,Postogola,TabM_V1,consumption_mwh,16543.0,15284.9130859375
+2025-07-01,DPDC,Ramna,TabM_V1,consumption_mwh,28258.0,23625.990234375
+2025-07-01,DPDC,Sitalakhya,TabM_V1,consumption_mwh,72022.0,54977.9765625
+2025-08-01,DESCO,Tongi (Central),TabM_V1,consumption_mwh,28899.0,29761.080078125
+2025-08-01,DPDC,Kakrail,TabM_V1,consumption_mwh,27829.0,24114.642578125
+2025-08-01,DPDC,Motijheel,TabM_V1,consumption_mwh,25088.0,22079.37890625
+2025-08-01,DPDC,Mugdapara,TabM_V1,consumption_mwh,19947.0,16904.828125
+2025-08-01,DPDC,Rajarbag,TabM_V1,consumption_mwh,19385.0,17572.84765625
+2025-11-01,DESCO,Agargaon,TabM_V1,consumption_mwh,14036.0,13728.439453125
+2025-11-01,DESCO,Uttara (East),TabM_V1,consumption_mwh,32765.0,30514.857421875
+2025-12-01,DESCO,Badda,TabM_V1,consumption_mwh,19818.0,19479.98828125
+2025-12-01,DESCO,Kafrul,TabM_V1,consumption_mwh,17841.0,17043.435546875
+2025-12-01,DESCO,Monipur,TabM_V1,consumption_mwh,14735.0,14796.474609375
+2025-12-01,DESCO,Tongi (Central),TabM_V1,consumption_mwh,23474.0,21582.173828125
+2025-12-01,DESCO,Uttara (East),TabM_V1,consumption_mwh,27117.0,25503.91015625
+2026-05-01,DPDC,Azimpur,TabM_V1,consumption_mwh,18524.0,18142.48046875
+2026-05-01,DPDC,Bangshal,TabM_V1,consumption_mwh,18784.0,17312.45703125
+2026-05-01,DPDC,Matuail,TabM_V1,consumption_mwh,25957.0,20440.1953125
+2026-05-01,DPDC,Sher-e-Bangla Nagar,TabM_V1,consumption_mwh,22207.0,19825.787109375
+2026-05-01,DPDC,Sitalakhya,TabM_V1,consumption_mwh,74123.0,54125.46875
+2026-06-01,DPDC,Banglabazar,TabM_V1,consumption_mwh,16207.0,15462.265625
+2026-06-01,DPDC,Jigatola,TabM_V1,consumption_mwh,29614.0,25398.3125
+2026-06-01,DPDC,Mugdapara,TabM_V1,consumption_mwh,21079.0,16941.091796875
+2026-06-01,DPDC,Narayanganj (West),TabM_V1,consumption_mwh,28698.0,28116.83203125
+2026-06-01,DPDC,Narinda,TabM_V1,consumption_mwh,14721.0,13734.5126953125
+2026-06-01,DPDC,Postogola,TabM_V1,consumption_mwh,15421.0,14995.396484375
+2021-01-01,DPDC,Azimpur,TabM_V1,system_loss_percent,4.56,3.5951051712036133
+2021-01-01,DPDC,Bashaboo,TabM_V1,system_loss_percent,9.53,3.3165175914764404
+2021-01-01,DPDC,Jurain,TabM_V1,system_loss_percent,8.42,7.050689697265625
+2021-01-01,DPDC,Kazla,TabM_V1,system_loss_percent,4.47,3.9871249198913574
+2021-01-01,DPDC,Matuail,TabM_V1,system_loss_percent,4.84,7.663178443908691
+2021-01-01,DPDC,Narayanganj (East),TabM_V1,system_loss_percent,5.81,7.532883644104004
+2021-03-01,DPDC,Banglabazar,TabM_V1,system_loss_percent,3.42,7.138813495635986
+2021-03-01,DPDC,Demra,TabM_V1,system_loss_percent,12.22,9.09446907043457
+2021-03-01,DPDC,Ramna,TabM_V1,system_loss_percent,2.35,4.029990196228027
+2021-03-01,DPDC,Shamoli,TabM_V1,system_loss_percent,7.59,6.875851631164551
+2021-03-01,DPDC,Sitalakhya,TabM_V1,system_loss_percent,6.33,4.859699726104736
+2021-03-01,DPDC,Tejgaon,TabM_V1,system_loss_percent,9.17,6.801076889038086
+2021-04-01,DPDC,Banasree,TabM_V1,system_loss_percent,7.44,7.265015602111816
+2021-04-01,DPDC,Demra,TabM_V1,system_loss_percent,13.74,9.82809829711914
+2021-04-01,DPDC,Kazla,TabM_V1,system_loss_percent,7.37,7.099797248840332
+2021-04-01,DPDC,Lalbag,TabM_V1,system_loss_percent,4.75,6.364288330078125
+2021-04-01,DPDC,Mogbazar,TabM_V1,system_loss_percent,7.51,6.507855415344238
+2021-04-01,DPDC,Ramna,TabM_V1,system_loss_percent,5.83,4.967602252960205
+2021-04-01,DPDC,Shyampur,TabM_V1,system_loss_percent,5.24,4.9477410316467285
+2021-05-01,DPDC,Banglabazar,TabM_V1,system_loss_percent,6.3,7.322292327880859
+2021-05-01,DPDC,Demra,TabM_V1,system_loss_percent,5.45,9.178765296936035
+2021-05-01,DPDC,Fatulla,TabM_V1,system_loss_percent,4.17,6.6112494468688965
+2021-05-01,DPDC,Jigatola,TabM_V1,system_loss_percent,2.03,5.433742523193359
+2021-05-01,DPDC,Khilgaon,TabM_V1,system_loss_percent,7.14,6.487140655517578
+2021-05-01,DPDC,Lalbag,TabM_V1,system_loss_percent,3.9,5.511318683624268
+2021-05-01,DPDC,Matuail,TabM_V1,system_loss_percent,9.79,9.093573570251465
+2021-05-01,DPDC,Swamibag,TabM_V1,system_loss_percent,9.78,8.623022079467773
+2021-06-01,DPDC,Kazla,TabM_V1,system_loss_percent,5.06,7.421337127685547
+2021-06-01,DPDC,Narinda,TabM_V1,system_loss_percent,2.24,8.543949127197266
+2021-06-01,DPDC,Rajarbag,TabM_V1,system_loss_percent,3.49,7.4890851974487305
+2021-06-01,DPDC,Sitalakhya,TabM_V1,system_loss_percent,9.98,5.715011119842529
+2021-07-01,DPDC,Dhanmondi,TabM_V1,system_loss_percent,7.85,5.775191307067871
+2021-07-01,DPDC,Fatulla,TabM_V1,system_loss_percent,5.32,5.640506267547607
+2021-07-01,DPDC,Jigatola,TabM_V1,system_loss_percent,6.57,4.499386310577393
+2021-07-01,DPDC,Motijheel,TabM_V1,system_loss_percent,2.17,3.5244836807250977
+2021-07-01,DPDC,Rajarbag,TabM_V1,system_loss_percent,7.51,5.6137614250183105
+2021-08-01,DPDC,Banasree,TabM_V1,system_loss_percent,5.61,4.878899097442627
+2021-08-01,DPDC,Bangshal,TabM_V1,system_loss_percent,9.64,5.096333980560303
+2021-08-01,DPDC,Bashaboo,TabM_V1,system_loss_percent,3.74,4.261439800262451
+2021-08-01,DPDC,Dhanmondi,TabM_V1,system_loss_percent,7.37,5.250405788421631
+2021-08-01,DPDC,Fatulla,TabM_V1,system_loss_percent,8.97,5.0546064376831055
+2021-09-01,DPDC,Khilgaon,TabM_V1,system_loss_percent,4.7,4.634377479553223
+2021-09-01,DPDC,Narayanganj (West),TabM_V1,system_loss_percent,6.57,8.01722526550293
+2021-09-01,DPDC,Postogola,TabM_V1,system_loss_percent,4.38,5.625178337097168
+2021-09-01,DPDC,Rajarbag,TabM_V1,system_loss_percent,3.91,4.585123062133789
+2021-09-01,DPDC,Siddhirganj,TabM_V1,system_loss_percent,8.36,6.470339298248291
+2021-10-01,DPDC,Maniknagar,TabM_V1,system_loss_percent,12.22,6.771944046020508
+2021-10-01,DPDC,Narinda,TabM_V1,system_loss_percent,4.02,5.237053871154785
+2021-11-01,DPDC,Bashaboo,TabM_V1,system_loss_percent,3.03,2.8137013912200928
+2021-11-01,DPDC,Kazla,TabM_V1,system_loss_percent,3.48,3.3806021213531494
+2021-11-01,DPDC,Narayanganj (West),TabM_V1,system_loss_percent,5.75,6.975745677947998
+2021-11-01,DPDC,Shyampur,TabM_V1,system_loss_percent,0.67,1.8701801300048828
+2021-11-01,DPDC,Tejgaon,TabM_V1,system_loss_percent,3.65,3.9972376823425293
+2021-12-01,DPDC,Adabor,TabM_V1,system_loss_percent,5.47,4.942479610443115
+2021-12-01,DPDC,Banasree,TabM_V1,system_loss_percent,-1.51,3.5499942302703857
+2021-12-01,DPDC,Lalbag,TabM_V1,system_loss_percent,1.58,2.721975803375244
+2021-12-01,DPDC,Narinda,TabM_V1,system_loss_percent,4.95,4.890837669372559
+2021-12-01,DPDC,Rajarbag,TabM_V1,system_loss_percent,1.02,3.3845717906951904
+2021-12-01,DPDC,Sher-e-Bangla Nagar,TabM_V1,system_loss_percent,4.25,3.1655666828155518
+2022-01-01,DPDC,Paribag,TabM_V1,system_loss_percent,2.0,4.00257682800293
+2022-01-01,DPDC,Postogola,TabM_V1,system_loss_percent,3.95,4.872341156005859
+2022-01-01,DPDC,Tejgaon,TabM_V1,system_loss_percent,2.59,4.5185394287109375
+2022-10-01,DPDC,Banglabazar,TabM_V1,system_loss_percent,8.72,4.576476097106934
+2022-10-01,DPDC,Demra,TabM_V1,system_loss_percent,8.94,7.298924446105957
+2022-10-01,DPDC,Dhanmondi,TabM_V1,system_loss_percent,0.1,4.371687412261963
+2022-10-01,DPDC,Mogbazar,TabM_V1,system_loss_percent,3.22,3.2129697799682617
+2022-10-01,DPDC,Narayanganj (West),TabM_V1,system_loss_percent,6.2,6.930910110473633
+2022-10-01,DPDC,Narinda,TabM_V1,system_loss_percent,4.13,5.237053871154785
+2022-10-01,DPDC,Postogola,TabM_V1,system_loss_percent,5.2,4.532509803771973
+2022-10-01,DPDC,Tejgaon,TabM_V1,system_loss_percent,3.93,4.330897331237793
+2024-04-01,DPDC,Banasree,TabM_V1,system_loss_percent,1.46,7.265015602111816
+2024-04-01,DPDC,Fatulla,TabM_V1,system_loss_percent,7.85,7.361455917358398
+2024-04-01,DPDC,Kazla,TabM_V1,system_loss_percent,4.36,7.099797248840332
+2024-04-01,DPDC,Lalbag,TabM_V1,system_loss_percent,9.87,6.364288330078125
+2024-04-01,DPDC,Sher-e-Bangla Nagar,TabM_V1,system_loss_percent,7.84,6.976473331451416
+2024-06-01,DPDC,Azimpur,TabM_V1,system_loss_percent,9.91,7.323646545410156
+2024-06-01,DPDC,Bangshal,TabM_V1,system_loss_percent,12.19,7.801915168762207
+2024-06-01,DPDC,Fatulla,TabM_V1,system_loss_percent,13.24,7.525775909423828
+2024-06-01,DPDC,Motijheel,TabM_V1,system_loss_percent,2.15,4.489315032958984
+2024-06-01,DPDC,Narayanganj (West),TabM_V1,system_loss_percent,12.55,9.514657020568848
+2024-06-01,DPDC,Narinda,TabM_V1,system_loss_percent,3.76,8.543949127197266
+2024-08-01,DESCO,Dakshin Khan,TabM_V1,system_loss_percent,5.27,3.1494336128234863
+2024-08-01,DESCO,Tongi (Central),TabM_V1,system_loss_percent,7.66,6.944990634918213
+2024-12-01,DESCO,Monipur,TabM_V1,system_loss_percent,1.49,1.8390374183654785
+2024-12-01,DESCO,Uttar Khan,TabM_V1,system_loss_percent,3.15,3.662785053253174
+2025-07-01,DESCO,Dakshin Khan,TabM_V1,system_loss_percent,3.14,3.7799744606018066
+2025-07-01,DPDC,Kamrangirchar,TabM_V1,system_loss_percent,3.45,6.232697486877441
+2025-07-01,DPDC,Khilgaon,TabM_V1,system_loss_percent,2.43,5.766416072845459
+2025-07-01,DPDC,Narayanganj (East),TabM_V1,system_loss_percent,1.12,9.010173797607422
+2025-07-01,DPDC,Postogola,TabM_V1,system_loss_percent,2.25,6.580655097961426
+2025-07-01,DPDC,Ramna,TabM_V1,system_loss_percent,3.57,3.715367317199707
+2025-07-01,DPDC,Sitalakhya,TabM_V1,system_loss_percent,2.42,4.376309394836426
+2025-08-01,DESCO,Tongi (Central),TabM_V1,system_loss_percent,6.64,6.944990634918213
+2025-08-01,DPDC,Kakrail,TabM_V1,system_loss_percent,1.05,3.4487390518188477
+2025-08-01,DPDC,Motijheel,TabM_V1,system_loss_percent,3.19,3.0314557552337646
+2025-08-01,DPDC,Mugdapara,TabM_V1,system_loss_percent,8.78,5.433359622955322
+2025-08-01,DPDC,Rajarbag,TabM_V1,system_loss_percent,4.27,4.928882598876953
+2025-11-01,DESCO,Agargaon,TabM_V1,system_loss_percent,2.62,2.6907148361206055
+2025-11-01,DESCO,Uttara (East),TabM_V1,system_loss_percent,1.32,1.8582823276519775
+2025-12-01,DESCO,Badda,TabM_V1,system_loss_percent,1.46,2.1974761486053467
+2025-12-01,DESCO,Kafrul,TabM_V1,system_loss_percent,6.97,5.635602951049805
+2025-12-01,DESCO,Monipur,TabM_V1,system_loss_percent,1.38,1.8390374183654785
+2025-12-01,DESCO,Tongi (Central),TabM_V1,system_loss_percent,5.93,5.047088623046875
+2025-12-01,DESCO,Uttara (East),TabM_V1,system_loss_percent,1.28,1.7601795196533203
+2026-05-01,DPDC,Azimpur,TabM_V1,system_loss_percent,7.69,6.223108768463135
+2026-05-01,DPDC,Bangshal,TabM_V1,system_loss_percent,4.59,6.762706756591797
+2026-05-01,DPDC,Matuail,TabM_V1,system_loss_percent,8.92,9.093573570251465
+2026-05-01,DPDC,Sher-e-Bangla Nagar,TabM_V1,system_loss_percent,8.85,6.1124749183654785
+2026-05-01,DPDC,Sitalakhya,TabM_V1,system_loss_percent,1.57,5.06504487991333
+2026-06-01,DPDC,Banglabazar,TabM_V1,system_loss_percent,9.62,8.214958190917969
+2026-06-01,DPDC,Jigatola,TabM_V1,system_loss_percent,5.26,6.045217037200928
+2026-06-01,DPDC,Mugdapara,TabM_V1,system_loss_percent,9.72,7.451373100280762
+2026-06-01,DPDC,Narayanganj (West),TabM_V1,system_loss_percent,9.92,9.514657020568848
+2026-06-01,DPDC,Narinda,TabM_V1,system_loss_percent,7.6,8.543949127197266
+2026-06-01,DPDC,Postogola,TabM_V1,system_loss_percent,9.82,8.367291450500488
+2021-01-01,DPDC,Azimpur,TabM_V2,consumption_mwh,10319.0,11253.6201171875
+2021-01-01,DPDC,Bashaboo,TabM_V2,consumption_mwh,6751.0,7452.482421875
+2021-01-01,DPDC,Jurain,TabM_V2,consumption_mwh,19858.0,18120.728515625
+2021-01-01,DPDC,Kazla,TabM_V2,consumption_mwh,25765.0,27912.8515625
+2021-01-01,DPDC,Matuail,TabM_V2,consumption_mwh,13534.0,12705.314453125
+2021-01-01,DPDC,Narayanganj (East),TabM_V2,consumption_mwh,21975.0,19145.498046875
+2021-03-01,DPDC,Banglabazar,TabM_V2,consumption_mwh,14850.0,13519.50390625
+2021-03-01,DPDC,Demra,TabM_V2,consumption_mwh,17608.0,18763.94140625
+2021-03-01,DPDC,Ramna,TabM_V2,consumption_mwh,21674.0,20879.86328125
+2021-03-01,DPDC,Shamoli,TabM_V2,consumption_mwh,14082.0,14442.169921875
+2021-03-01,DPDC,Sitalakhya,TabM_V2,consumption_mwh,55936.0,54713.84375
+2021-03-01,DPDC,Tejgaon,TabM_V2,consumption_mwh,26512.0,26384.3984375
+2021-04-01,DPDC,Banasree,TabM_V2,consumption_mwh,19225.0,21727.28125
+2021-04-01,DPDC,Demra,TabM_V2,consumption_mwh,18573.0,21279.578125
+2021-04-01,DPDC,Kazla,TabM_V2,consumption_mwh,30619.0,32591.806640625
+2021-04-01,DPDC,Lalbag,TabM_V2,consumption_mwh,31456.0,33476.76953125
+2021-04-01,DPDC,Mogbazar,TabM_V2,consumption_mwh,17076.0,17853.9296875
+2021-04-01,DPDC,Ramna,TabM_V2,consumption_mwh,18718.0,23320.462890625
+2021-04-01,DPDC,Shyampur,TabM_V2,consumption_mwh,73625.0,65564.8359375
+2021-05-01,DPDC,Banglabazar,TabM_V2,consumption_mwh,13698.0,14931.220703125
+2021-05-01,DPDC,Demra,TabM_V2,consumption_mwh,19589.0,21106.0546875
+2021-05-01,DPDC,Fatulla,TabM_V2,consumption_mwh,29124.0,34581.82421875
+2021-05-01,DPDC,Jigatola,TabM_V2,consumption_mwh,24460.0,24091.7578125
+2021-05-01,DPDC,Khilgaon,TabM_V2,consumption_mwh,13251.0,14807.46875
+2021-05-01,DPDC,Lalbag,TabM_V2,consumption_mwh,25258.0,33693.73046875
+2021-05-01,DPDC,Matuail,TabM_V2,consumption_mwh,17646.0,20601.123046875
+2021-05-01,DPDC,Swamibag,TabM_V2,consumption_mwh,12323.0,13499.3017578125
+2021-06-01,DPDC,Kazla,TabM_V2,consumption_mwh,29533.0,33563.70703125
+2021-06-01,DPDC,Narinda,TabM_V2,consumption_mwh,12673.0,13574.9638671875
+2021-06-01,DPDC,Rajarbag,TabM_V2,consumption_mwh,14937.0,17362.634765625
+2021-06-01,DPDC,Sitalakhya,TabM_V2,consumption_mwh,46707.0,56630.0234375
+2021-07-01,DPDC,Dhanmondi,TabM_V2,consumption_mwh,19301.0,22275.1484375
+2021-07-01,DPDC,Fatulla,TabM_V2,consumption_mwh,25169.0,34375.26953125
+2021-07-01,DPDC,Jigatola,TabM_V2,consumption_mwh,21837.0,25983.96484375
+2021-07-01,DPDC,Motijheel,TabM_V2,consumption_mwh,17124.0,21188.9296875
+2021-07-01,DPDC,Rajarbag,TabM_V2,consumption_mwh,14755.0,17277.75
+2021-08-01,DPDC,Banasree,TabM_V2,consumption_mwh,20236.0,25360.88671875
+2021-08-01,DPDC,Bangshal,TabM_V2,consumption_mwh,16746.0,18632.330078125
+2021-08-01,DPDC,Bashaboo,TabM_V2,consumption_mwh,13079.0,13812.7939453125
+2021-08-01,DPDC,Dhanmondi,TabM_V2,consumption_mwh,20478.0,22612.400390625
+2021-08-01,DPDC,Fatulla,TabM_V2,consumption_mwh,31362.0,36012.44921875
+2021-09-01,DPDC,Khilgaon,TabM_V2,consumption_mwh,14532.0,14647.3203125
+2021-09-01,DPDC,Narayanganj (West),TabM_V2,consumption_mwh,29365.0,29193.888671875
+2021-09-01,DPDC,Postogola,TabM_V2,consumption_mwh,15326.0,14642.8359375
+2021-09-01,DPDC,Rajarbag,TabM_V2,consumption_mwh,16809.0,16656.263671875
+2021-09-01,DPDC,Siddhirganj,TabM_V2,consumption_mwh,43999.0,42300.9375
+2021-10-01,DPDC,Maniknagar,TabM_V2,consumption_mwh,16873.0,16622.22265625
+2021-10-01,DPDC,Narinda,TabM_V2,consumption_mwh,13816.0,11935.2763671875
+2021-11-01,DPDC,Bashaboo,TabM_V2,consumption_mwh,9176.0,10534.822265625
+2021-11-01,DPDC,Kazla,TabM_V2,consumption_mwh,31327.0,31459.7265625
+2021-11-01,DPDC,Narayanganj (West),TabM_V2,consumption_mwh,24033.0,24732.046875
+2021-11-01,DPDC,Shyampur,TabM_V2,consumption_mwh,67851.0,65398.0703125
+2021-11-01,DPDC,Tejgaon,TabM_V2,consumption_mwh,22927.0,24612.298828125
+2021-12-01,DPDC,Adabor,TabM_V2,consumption_mwh,16944.0,18509.658203125
+2021-12-01,DPDC,Banasree,TabM_V2,consumption_mwh,12563.0,14106.0400390625
+2021-12-01,DPDC,Lalbag,TabM_V2,consumption_mwh,29978.0,27293.978515625
+2021-12-01,DPDC,Narinda,TabM_V2,consumption_mwh,8266.0,8158.16015625
+2021-12-01,DPDC,Rajarbag,TabM_V2,consumption_mwh,10016.0,10809.8291015625
+2021-12-01,DPDC,Sher-e-Bangla Nagar,TabM_V2,consumption_mwh,14314.0,13752.65234375
+2022-01-01,DPDC,Paribag,TabM_V2,consumption_mwh,18598.0,19191.51171875
+2022-01-01,DPDC,Postogola,TabM_V2,consumption_mwh,9178.0,8578.197265625
+2022-01-01,DPDC,Tejgaon,TabM_V2,consumption_mwh,19370.0,19253.203125
+2022-10-01,DPDC,Banglabazar,TabM_V2,consumption_mwh,13765.0,14246.75
+2022-10-01,DPDC,Demra,TabM_V2,consumption_mwh,17862.0,19549.23828125
+2022-10-01,DPDC,Dhanmondi,TabM_V2,consumption_mwh,20131.0,19792.41796875
+2022-10-01,DPDC,Mogbazar,TabM_V2,consumption_mwh,16686.0,16570.28515625
+2022-10-01,DPDC,Narayanganj (West),TabM_V2,consumption_mwh,26890.0,28962.212890625
+2022-10-01,DPDC,Narinda,TabM_V2,consumption_mwh,12324.0,11935.2763671875
+2022-10-01,DPDC,Postogola,TabM_V2,consumption_mwh,13777.0,13569.548828125
+2022-10-01,DPDC,Tejgaon,TabM_V2,consumption_mwh,27243.0,29130.4609375
+2024-04-01,DPDC,Banasree,TabM_V2,consumption_mwh,26076.0,21727.28125
+2024-04-01,DPDC,Fatulla,TabM_V2,consumption_mwh,29099.0,34598.4765625
+2024-04-01,DPDC,Kazla,TabM_V2,consumption_mwh,33512.0,32591.806640625
+2024-04-01,DPDC,Lalbag,TabM_V2,consumption_mwh,26719.0,33476.76953125
+2024-04-01,DPDC,Sher-e-Bangla Nagar,TabM_V2,consumption_mwh,22644.0,20236.515625
+2024-06-01,DPDC,Azimpur,TabM_V2,consumption_mwh,18227.0,19951.57421875
+2024-06-01,DPDC,Bangshal,TabM_V2,consumption_mwh,17162.0,17954.546875
+2024-06-01,DPDC,Fatulla,TabM_V2,consumption_mwh,30305.0,35002.12109375
+2024-06-01,DPDC,Motijheel,TabM_V2,consumption_mwh,22123.0,21477.7109375
+2024-06-01,DPDC,Narayanganj (West),TabM_V2,consumption_mwh,27005.0,27583.67578125
+2024-06-01,DPDC,Narinda,TabM_V2,consumption_mwh,14223.0,13574.9638671875
+2024-08-01,DESCO,Dakshin Khan,TabM_V2,consumption_mwh,18157.0,20335.484375
+2024-08-01,DESCO,Tongi (Central),TabM_V2,consumption_mwh,27578.0,30601.0625
+2024-12-01,DESCO,Monipur,TabM_V2,consumption_mwh,14063.0,14599.603515625
+2024-12-01,DESCO,Uttar Khan,TabM_V2,consumption_mwh,10135.0,10038.5126953125
+2025-07-01,DESCO,Dakshin Khan,TabM_V2,consumption_mwh,20031.0,19866.33203125
+2025-07-01,DPDC,Kamrangirchar,TabM_V2,consumption_mwh,48204.0,35091.85546875
+2025-07-01,DPDC,Khilgaon,TabM_V2,consumption_mwh,17598.0,15447.1044921875
+2025-07-01,DPDC,Narayanganj (East),TabM_V2,consumption_mwh,34703.0,28397.19921875
+2025-07-01,DPDC,Postogola,TabM_V2,consumption_mwh,16543.0,14620.783203125
+2025-07-01,DPDC,Ramna,TabM_V2,consumption_mwh,28258.0,22711.96484375
+2025-07-01,DPDC,Sitalakhya,TabM_V2,consumption_mwh,72022.0,54428.81640625
+2025-08-01,DESCO,Tongi (Central),TabM_V2,consumption_mwh,28899.0,30601.0625
+2025-08-01,DPDC,Kakrail,TabM_V2,consumption_mwh,27829.0,24448.580078125
+2025-08-01,DPDC,Motijheel,TabM_V2,consumption_mwh,25088.0,21856.263671875
+2025-08-01,DPDC,Mugdapara,TabM_V2,consumption_mwh,19947.0,17082.783203125
+2025-08-01,DPDC,Rajarbag,TabM_V2,consumption_mwh,19385.0,17459.65234375
+2025-11-01,DESCO,Agargaon,TabM_V2,consumption_mwh,14036.0,13597.328125
+2025-11-01,DESCO,Uttara (East),TabM_V2,consumption_mwh,32765.0,31254.9296875
+2025-12-01,DESCO,Badda,TabM_V2,consumption_mwh,19818.0,19660.791015625
+2025-12-01,DESCO,Kafrul,TabM_V2,consumption_mwh,17841.0,17359.984375
+2025-12-01,DESCO,Monipur,TabM_V2,consumption_mwh,14735.0,14599.603515625
+2025-12-01,DESCO,Tongi (Central),TabM_V2,consumption_mwh,23474.0,21601.88671875
+2025-12-01,DESCO,Uttara (East),TabM_V2,consumption_mwh,27117.0,26378.17578125
+2026-05-01,DPDC,Azimpur,TabM_V2,consumption_mwh,18524.0,18502.197265625
+2026-05-01,DPDC,Bangshal,TabM_V2,consumption_mwh,18784.0,17384.05078125
+2026-05-01,DPDC,Matuail,TabM_V2,consumption_mwh,25957.0,20601.123046875
+2026-05-01,DPDC,Sher-e-Bangla Nagar,TabM_V2,consumption_mwh,22207.0,20082.28125
+2026-05-01,DPDC,Sitalakhya,TabM_V2,consumption_mwh,74123.0,55544.9296875
+2026-06-01,DPDC,Banglabazar,TabM_V2,consumption_mwh,16207.0,15231.41015625
+2026-06-01,DPDC,Jigatola,TabM_V2,consumption_mwh,29614.0,24953.39453125
+2026-06-01,DPDC,Mugdapara,TabM_V2,consumption_mwh,21079.0,16925.53125
+2026-06-01,DPDC,Narayanganj (West),TabM_V2,consumption_mwh,28698.0,27583.67578125
+2026-06-01,DPDC,Narinda,TabM_V2,consumption_mwh,14721.0,13574.9638671875
+2026-06-01,DPDC,Postogola,TabM_V2,consumption_mwh,15421.0,14553.8681640625
+2021-01-01,DPDC,Azimpur,TabM_V2,system_loss_percent,4.56,3.45365834236145
+2021-01-01,DPDC,Bashaboo,TabM_V2,system_loss_percent,9.53,2.7439138889312744
+2021-01-01,DPDC,Jurain,TabM_V2,system_loss_percent,8.42,6.935406684875488
+2021-01-01,DPDC,Kazla,TabM_V2,system_loss_percent,4.47,3.413771152496338
+2021-01-01,DPDC,Matuail,TabM_V2,system_loss_percent,4.84,7.426865577697754
+2021-01-01,DPDC,Narayanganj (East),TabM_V2,system_loss_percent,5.81,7.175235271453857
+2021-03-01,DPDC,Banglabazar,TabM_V2,system_loss_percent,3.42,7.354674339294434
+2021-03-01,DPDC,Demra,TabM_V2,system_loss_percent,12.22,9.229375839233398
+2021-03-01,DPDC,Ramna,TabM_V2,system_loss_percent,2.35,3.845722198486328
+2021-03-01,DPDC,Shamoli,TabM_V2,system_loss_percent,7.59,6.828895568847656
+2021-03-01,DPDC,Sitalakhya,TabM_V2,system_loss_percent,6.33,4.157557010650635
+2021-03-01,DPDC,Tejgaon,TabM_V2,system_loss_percent,9.17,6.728301048278809
+2021-04-01,DPDC,Banasree,TabM_V2,system_loss_percent,7.44,6.899584770202637
+2021-04-01,DPDC,Demra,TabM_V2,system_loss_percent,13.74,10.160125732421875
+2021-04-01,DPDC,Kazla,TabM_V2,system_loss_percent,7.37,6.390654563903809
+2021-04-01,DPDC,Lalbag,TabM_V2,system_loss_percent,4.75,5.598600387573242
+2021-04-01,DPDC,Mogbazar,TabM_V2,system_loss_percent,7.51,5.55388069152832
+2021-04-01,DPDC,Ramna,TabM_V2,system_loss_percent,5.83,4.864758014678955
+2021-04-01,DPDC,Shyampur,TabM_V2,system_loss_percent,5.24,4.653007984161377
+2021-05-01,DPDC,Banglabazar,TabM_V2,system_loss_percent,6.3,7.630334377288818
+2021-05-01,DPDC,Demra,TabM_V2,system_loss_percent,5.45,9.443916320800781
+2021-05-01,DPDC,Fatulla,TabM_V2,system_loss_percent,4.17,6.140537738800049
+2021-05-01,DPDC,Jigatola,TabM_V2,system_loss_percent,2.03,4.699305534362793
+2021-05-01,DPDC,Khilgaon,TabM_V2,system_loss_percent,7.14,6.25774621963501
+2021-05-01,DPDC,Lalbag,TabM_V2,system_loss_percent,3.9,4.762351989746094
+2021-05-01,DPDC,Matuail,TabM_V2,system_loss_percent,9.79,9.468708992004395
+2021-05-01,DPDC,Swamibag,TabM_V2,system_loss_percent,9.78,9.416542053222656
+2021-06-01,DPDC,Kazla,TabM_V2,system_loss_percent,5.06,6.655582904815674
+2021-06-01,DPDC,Narinda,TabM_V2,system_loss_percent,2.24,9.381750106811523
+2021-06-01,DPDC,Rajarbag,TabM_V2,system_loss_percent,3.49,6.864960670471191
+2021-06-01,DPDC,Sitalakhya,TabM_V2,system_loss_percent,9.98,5.373664855957031
+2021-07-01,DPDC,Dhanmondi,TabM_V2,system_loss_percent,7.85,6.110076904296875
+2021-07-01,DPDC,Fatulla,TabM_V2,system_loss_percent,5.32,5.8607001304626465
+2021-07-01,DPDC,Jigatola,TabM_V2,system_loss_percent,6.57,4.320728302001953
+2021-07-01,DPDC,Motijheel,TabM_V2,system_loss_percent,2.17,3.458158016204834
+2021-07-01,DPDC,Rajarbag,TabM_V2,system_loss_percent,7.51,5.568824768066406
+2021-08-01,DPDC,Banasree,TabM_V2,system_loss_percent,5.61,4.9460930824279785
+2021-08-01,DPDC,Bangshal,TabM_V2,system_loss_percent,9.64,5.189733028411865
+2021-08-01,DPDC,Bashaboo,TabM_V2,system_loss_percent,3.74,3.846165418624878
+2021-08-01,DPDC,Dhanmondi,TabM_V2,system_loss_percent,7.37,5.478455066680908
+2021-08-01,DPDC,Fatulla,TabM_V2,system_loss_percent,8.97,5.205442428588867
+2021-09-01,DPDC,Khilgaon,TabM_V2,system_loss_percent,4.7,5.093508720397949
+2021-09-01,DPDC,Narayanganj (West),TabM_V2,system_loss_percent,6.57,8.438053131103516
+2021-09-01,DPDC,Postogola,TabM_V2,system_loss_percent,4.38,6.491392135620117
+2021-09-01,DPDC,Rajarbag,TabM_V2,system_loss_percent,3.91,4.375209808349609
+2021-09-01,DPDC,Siddhirganj,TabM_V2,system_loss_percent,8.36,7.442700386047363
+2021-10-01,DPDC,Maniknagar,TabM_V2,system_loss_percent,12.22,7.439029216766357
+2021-10-01,DPDC,Narinda,TabM_V2,system_loss_percent,4.02,6.0083441734313965
+2021-11-01,DPDC,Bashaboo,TabM_V2,system_loss_percent,3.03,2.6337027549743652
+2021-11-01,DPDC,Kazla,TabM_V2,system_loss_percent,3.48,3.0459578037261963
+2021-11-01,DPDC,Narayanganj (West),TabM_V2,system_loss_percent,5.75,7.201929092407227
+2021-11-01,DPDC,Shyampur,TabM_V2,system_loss_percent,0.67,1.6457738876342773
+2021-11-01,DPDC,Tejgaon,TabM_V2,system_loss_percent,3.65,4.723893642425537
+2021-12-01,DPDC,Adabor,TabM_V2,system_loss_percent,5.47,5.6225128173828125
+2021-12-01,DPDC,Banasree,TabM_V2,system_loss_percent,-1.51,3.3524184226989746
+2021-12-01,DPDC,Lalbag,TabM_V2,system_loss_percent,1.58,2.3184704780578613
+2021-12-01,DPDC,Narinda,TabM_V2,system_loss_percent,4.95,5.532118797302246
+2021-12-01,DPDC,Rajarbag,TabM_V2,system_loss_percent,1.02,3.1218066215515137
+2021-12-01,DPDC,Sher-e-Bangla Nagar,TabM_V2,system_loss_percent,4.25,2.6351966857910156
+2022-01-01,DPDC,Paribag,TabM_V2,system_loss_percent,2.0,3.3349483013153076
+2022-01-01,DPDC,Postogola,TabM_V2,system_loss_percent,3.95,5.305479526519775
+2022-01-01,DPDC,Tejgaon,TabM_V2,system_loss_percent,2.59,4.775767803192139
+2022-10-01,DPDC,Banglabazar,TabM_V2,system_loss_percent,8.72,5.5151143074035645
+2022-10-01,DPDC,Demra,TabM_V2,system_loss_percent,8.94,7.507523059844971
+2022-10-01,DPDC,Dhanmondi,TabM_V2,system_loss_percent,0.1,4.414586544036865
+2022-10-01,DPDC,Mogbazar,TabM_V2,system_loss_percent,3.22,2.8483901023864746
+2022-10-01,DPDC,Narayanganj (West),TabM_V2,system_loss_percent,6.2,7.345695495605469
+2022-10-01,DPDC,Narinda,TabM_V2,system_loss_percent,4.13,6.0083441734313965
+2022-10-01,DPDC,Postogola,TabM_V2,system_loss_percent,5.2,5.448788166046143
+2022-10-01,DPDC,Tejgaon,TabM_V2,system_loss_percent,3.93,5.082188606262207
+2024-04-01,DPDC,Banasree,TabM_V2,system_loss_percent,1.46,6.899584770202637
+2024-04-01,DPDC,Fatulla,TabM_V2,system_loss_percent,7.85,6.9658002853393555
+2024-04-01,DPDC,Kazla,TabM_V2,system_loss_percent,4.36,6.390654563903809
+2024-04-01,DPDC,Lalbag,TabM_V2,system_loss_percent,9.87,5.598600387573242
+2024-04-01,DPDC,Sher-e-Bangla Nagar,TabM_V2,system_loss_percent,7.84,5.963719367980957
+2024-06-01,DPDC,Azimpur,TabM_V2,system_loss_percent,9.91,6.8684539794921875
+2024-06-01,DPDC,Bangshal,TabM_V2,system_loss_percent,12.19,7.377823829650879
+2024-06-01,DPDC,Fatulla,TabM_V2,system_loss_percent,13.24,7.287723541259766
+2024-06-01,DPDC,Motijheel,TabM_V2,system_loss_percent,2.15,4.475278377532959
+2024-06-01,DPDC,Narayanganj (West),TabM_V2,system_loss_percent,12.55,10.275444030761719
+2024-06-01,DPDC,Narinda,TabM_V2,system_loss_percent,3.76,9.381750106811523
+2024-08-01,DESCO,Dakshin Khan,TabM_V2,system_loss_percent,5.27,2.9367878437042236
+2024-08-01,DESCO,Tongi (Central),TabM_V2,system_loss_percent,7.66,6.682120323181152
+2024-12-01,DESCO,Monipur,TabM_V2,system_loss_percent,1.49,1.4760370254516602
+2024-12-01,DESCO,Uttar Khan,TabM_V2,system_loss_percent,3.15,3.6006460189819336
+2025-07-01,DESCO,Dakshin Khan,TabM_V2,system_loss_percent,3.14,3.7499547004699707
+2025-07-01,DPDC,Kamrangirchar,TabM_V2,system_loss_percent,3.45,7.029056072235107
+2025-07-01,DPDC,Khilgaon,TabM_V2,system_loss_percent,2.43,6.079189300537109
+2025-07-01,DPDC,Narayanganj (East),TabM_V2,system_loss_percent,1.12,9.435850143432617
+2025-07-01,DPDC,Postogola,TabM_V2,system_loss_percent,2.25,7.432116508483887
+2025-07-01,DPDC,Ramna,TabM_V2,system_loss_percent,3.57,3.8478541374206543
+2025-07-01,DPDC,Sitalakhya,TabM_V2,system_loss_percent,2.42,4.210854530334473
+2025-08-01,DESCO,Tongi (Central),TabM_V2,system_loss_percent,6.64,6.682120323181152
+2025-08-01,DPDC,Kakrail,TabM_V2,system_loss_percent,1.05,2.8192310333251953
+2025-08-01,DPDC,Motijheel,TabM_V2,system_loss_percent,3.19,2.8003673553466797
+2025-08-01,DPDC,Mugdapara,TabM_V2,system_loss_percent,8.78,5.5754523277282715
+2025-08-01,DPDC,Rajarbag,TabM_V2,system_loss_percent,4.27,4.838390350341797
+2025-11-01,DESCO,Agargaon,TabM_V2,system_loss_percent,2.62,2.803581953048706
+2025-11-01,DESCO,Uttara (East),TabM_V2,system_loss_percent,1.32,1.793778657913208
+2025-12-01,DESCO,Badda,TabM_V2,system_loss_percent,1.46,1.977386474609375
+2025-12-01,DESCO,Kafrul,TabM_V2,system_loss_percent,6.97,4.469740867614746
+2025-12-01,DESCO,Monipur,TabM_V2,system_loss_percent,1.38,1.4760370254516602
+2025-12-01,DESCO,Tongi (Central),TabM_V2,system_loss_percent,5.93,4.714942932128906
+2025-12-01,DESCO,Uttara (East),TabM_V2,system_loss_percent,1.28,1.6673197746276855
+2026-05-01,DPDC,Azimpur,TabM_V2,system_loss_percent,7.69,5.659384727478027
+2026-05-01,DPDC,Bangshal,TabM_V2,system_loss_percent,4.59,6.270655632019043
+2026-05-01,DPDC,Matuail,TabM_V2,system_loss_percent,8.92,9.468708992004395
+2026-05-01,DPDC,Sher-e-Bangla Nagar,TabM_V2,system_loss_percent,8.85,5.064785957336426
+2026-05-01,DPDC,Sitalakhya,TabM_V2,system_loss_percent,1.57,4.418779373168945
+2026-06-01,DPDC,Banglabazar,TabM_V2,system_loss_percent,9.62,8.889131546020508
+2026-06-01,DPDC,Jigatola,TabM_V2,system_loss_percent,5.26,5.52641487121582
+2026-06-01,DPDC,Mugdapara,TabM_V2,system_loss_percent,9.72,7.536139488220215
+2026-06-01,DPDC,Narayanganj (West),TabM_V2,system_loss_percent,9.92,10.275444030761719
+2026-06-01,DPDC,Narinda,TabM_V2,system_loss_percent,7.6,9.381750106811523
+2026-06-01,DPDC,Postogola,TabM_V2,system_loss_percent,9.82,8.993762969970703
+2021-01-01,DPDC,Azimpur,TabM_V3,consumption_mwh,10319.0,11713.38671875
+2021-01-01,DPDC,Bashaboo,TabM_V3,consumption_mwh,6751.0,8029.1123046875
+2021-01-01,DPDC,Jurain,TabM_V3,consumption_mwh,19858.0,18403.349609375
+2021-01-01,DPDC,Kazla,TabM_V3,consumption_mwh,25765.0,27950.90234375
+2021-01-01,DPDC,Matuail,TabM_V3,consumption_mwh,13534.0,13241.1015625
+2021-01-01,DPDC,Narayanganj (East),TabM_V3,consumption_mwh,21975.0,20886.27734375
+2021-03-01,DPDC,Banglabazar,TabM_V3,consumption_mwh,14850.0,13680.9619140625
+2021-03-01,DPDC,Demra,TabM_V3,consumption_mwh,17608.0,19079.943359375
+2021-03-01,DPDC,Ramna,TabM_V3,consumption_mwh,21674.0,21639.427734375
+2021-03-01,DPDC,Shamoli,TabM_V3,consumption_mwh,14082.0,14787.626953125
+2021-03-01,DPDC,Sitalakhya,TabM_V3,consumption_mwh,55936.0,54121.421875
+2021-03-01,DPDC,Tejgaon,TabM_V3,consumption_mwh,26512.0,26987.9140625
+2021-04-01,DPDC,Banasree,TabM_V3,consumption_mwh,19225.0,21536.181640625
+2021-04-01,DPDC,Demra,TabM_V3,consumption_mwh,18573.0,21100.17578125
+2021-04-01,DPDC,Kazla,TabM_V3,consumption_mwh,30619.0,33366.73046875
+2021-04-01,DPDC,Lalbag,TabM_V3,consumption_mwh,31456.0,33553.21875
+2021-04-01,DPDC,Mogbazar,TabM_V3,consumption_mwh,17076.0,17604.025390625
+2021-04-01,DPDC,Ramna,TabM_V3,consumption_mwh,18718.0,23607.21484375
+2021-04-01,DPDC,Shyampur,TabM_V3,consumption_mwh,73625.0,66279.0703125
+2021-05-01,DPDC,Banglabazar,TabM_V3,consumption_mwh,13698.0,14819.078125
+2021-05-01,DPDC,Demra,TabM_V3,consumption_mwh,19589.0,21054.5234375
+2021-05-01,DPDC,Fatulla,TabM_V3,consumption_mwh,29124.0,34265.26953125
+2021-05-01,DPDC,Jigatola,TabM_V3,consumption_mwh,24460.0,24698.326171875
+2021-05-01,DPDC,Khilgaon,TabM_V3,consumption_mwh,13251.0,14487.927734375
+2021-05-01,DPDC,Lalbag,TabM_V3,consumption_mwh,25258.0,33587.5078125
+2021-05-01,DPDC,Matuail,TabM_V3,consumption_mwh,17646.0,20907.419921875
+2021-05-01,DPDC,Swamibag,TabM_V3,consumption_mwh,12323.0,13198.5068359375
+2021-06-01,DPDC,Kazla,TabM_V3,consumption_mwh,29533.0,33304.421875
+2021-06-01,DPDC,Narinda,TabM_V3,consumption_mwh,12673.0,13659.5068359375
+2021-06-01,DPDC,Rajarbag,TabM_V3,consumption_mwh,14937.0,17498.47265625
+2021-06-01,DPDC,Sitalakhya,TabM_V3,consumption_mwh,46707.0,55305.46484375
+2021-07-01,DPDC,Dhanmondi,TabM_V3,consumption_mwh,19301.0,22443.763671875
+2021-07-01,DPDC,Fatulla,TabM_V3,consumption_mwh,25169.0,34146.640625
+2021-07-01,DPDC,Jigatola,TabM_V3,consumption_mwh,21837.0,26791.595703125
+2021-07-01,DPDC,Motijheel,TabM_V3,consumption_mwh,17124.0,21651.44921875
+2021-07-01,DPDC,Rajarbag,TabM_V3,consumption_mwh,14755.0,17379.8515625
+2021-08-01,DPDC,Banasree,TabM_V3,consumption_mwh,20236.0,25261.12890625
+2021-08-01,DPDC,Bangshal,TabM_V3,consumption_mwh,16746.0,18487.8203125
+2021-08-01,DPDC,Bashaboo,TabM_V3,consumption_mwh,13079.0,13845.8349609375
+2021-08-01,DPDC,Dhanmondi,TabM_V3,consumption_mwh,20478.0,22700.376953125
+2021-08-01,DPDC,Fatulla,TabM_V3,consumption_mwh,31362.0,35768.171875
+2021-09-01,DPDC,Khilgaon,TabM_V3,consumption_mwh,14532.0,14730.591796875
+2021-09-01,DPDC,Narayanganj (West),TabM_V3,consumption_mwh,29365.0,28853.4375
+2021-09-01,DPDC,Postogola,TabM_V3,consumption_mwh,15326.0,14572.10546875
+2021-09-01,DPDC,Rajarbag,TabM_V3,consumption_mwh,16809.0,17091.208984375
+2021-09-01,DPDC,Siddhirganj,TabM_V3,consumption_mwh,43999.0,42494.2890625
+2021-10-01,DPDC,Maniknagar,TabM_V3,consumption_mwh,16873.0,16985.353515625
+2021-10-01,DPDC,Narinda,TabM_V3,consumption_mwh,13816.0,12854.568359375
+2021-11-01,DPDC,Bashaboo,TabM_V3,consumption_mwh,9176.0,10467.072265625
+2021-11-01,DPDC,Kazla,TabM_V3,consumption_mwh,31327.0,31254.59375
+2021-11-01,DPDC,Narayanganj (West),TabM_V3,consumption_mwh,24033.0,24452.5234375
+2021-11-01,DPDC,Shyampur,TabM_V3,consumption_mwh,67851.0,65384.359375
+2021-11-01,DPDC,Tejgaon,TabM_V3,consumption_mwh,22927.0,24807.443359375
+2021-12-01,DPDC,Adabor,TabM_V3,consumption_mwh,16944.0,18317.73046875
+2021-12-01,DPDC,Banasree,TabM_V3,consumption_mwh,12563.0,13379.4599609375
+2021-12-01,DPDC,Lalbag,TabM_V3,consumption_mwh,29978.0,27392.58203125
+2021-12-01,DPDC,Narinda,TabM_V3,consumption_mwh,8266.0,8726.498046875
+2021-12-01,DPDC,Rajarbag,TabM_V3,consumption_mwh,10016.0,10920.859375
+2021-12-01,DPDC,Sher-e-Bangla Nagar,TabM_V3,consumption_mwh,14314.0,13713.7802734375
+2022-01-01,DPDC,Paribag,TabM_V3,consumption_mwh,18598.0,19706.228515625
+2022-01-01,DPDC,Postogola,TabM_V3,consumption_mwh,9178.0,8814.8349609375
+2022-01-01,DPDC,Tejgaon,TabM_V3,consumption_mwh,19370.0,19807.828125
+2022-10-01,DPDC,Banglabazar,TabM_V3,consumption_mwh,13765.0,14447.9677734375
+2022-10-01,DPDC,Demra,TabM_V3,consumption_mwh,17862.0,19910.66015625
+2022-10-01,DPDC,Dhanmondi,TabM_V3,consumption_mwh,20131.0,19961.564453125
+2022-10-01,DPDC,Mogbazar,TabM_V3,consumption_mwh,16686.0,16966.96484375
+2022-10-01,DPDC,Narayanganj (West),TabM_V3,consumption_mwh,26890.0,28749.587890625
+2022-10-01,DPDC,Narinda,TabM_V3,consumption_mwh,12324.0,12854.568359375
+2022-10-01,DPDC,Postogola,TabM_V3,consumption_mwh,13777.0,13923.078125
+2022-10-01,DPDC,Tejgaon,TabM_V3,consumption_mwh,27243.0,29379.3125
+2024-04-01,DPDC,Banasree,TabM_V3,consumption_mwh,26076.0,21536.181640625
+2024-04-01,DPDC,Fatulla,TabM_V3,consumption_mwh,29099.0,34012.73046875
+2024-04-01,DPDC,Kazla,TabM_V3,consumption_mwh,33512.0,33366.73046875
+2024-04-01,DPDC,Lalbag,TabM_V3,consumption_mwh,26719.0,33553.21875
+2024-04-01,DPDC,Sher-e-Bangla Nagar,TabM_V3,consumption_mwh,22644.0,20339.90625
+2024-06-01,DPDC,Azimpur,TabM_V3,consumption_mwh,18227.0,19698.646484375
+2024-06-01,DPDC,Bangshal,TabM_V3,consumption_mwh,17162.0,18049.37890625
+2024-06-01,DPDC,Fatulla,TabM_V3,consumption_mwh,30305.0,34557.25
+2024-06-01,DPDC,Motijheel,TabM_V3,consumption_mwh,22123.0,21499.009765625
+2024-06-01,DPDC,Narayanganj (West),TabM_V3,consumption_mwh,27005.0,27287.109375
+2024-06-01,DPDC,Narinda,TabM_V3,consumption_mwh,14223.0,13659.5068359375
+2024-08-01,DESCO,Dakshin Khan,TabM_V3,consumption_mwh,18157.0,19869.76171875
+2024-08-01,DESCO,Tongi (Central),TabM_V3,consumption_mwh,27578.0,30106.4140625
+2024-12-01,DESCO,Monipur,TabM_V3,consumption_mwh,14063.0,15072.45703125
+2024-12-01,DESCO,Uttar Khan,TabM_V3,consumption_mwh,10135.0,10209.859375
+2025-07-01,DESCO,Dakshin Khan,TabM_V3,consumption_mwh,20031.0,20148.7734375
+2025-07-01,DPDC,Kamrangirchar,TabM_V3,consumption_mwh,48204.0,35522.07421875
+2025-07-01,DPDC,Khilgaon,TabM_V3,consumption_mwh,17598.0,15502.291015625
+2025-07-01,DPDC,Narayanganj (East),TabM_V3,consumption_mwh,34703.0,27780.380859375
+2025-07-01,DPDC,Postogola,TabM_V3,consumption_mwh,16543.0,14807.326171875
+2025-07-01,DPDC,Ramna,TabM_V3,consumption_mwh,28258.0,22169.48046875
+2025-07-01,DPDC,Sitalakhya,TabM_V3,consumption_mwh,72022.0,53781.9453125
+2025-08-01,DESCO,Tongi (Central),TabM_V3,consumption_mwh,28899.0,30106.4140625
+2025-08-01,DPDC,Kakrail,TabM_V3,consumption_mwh,27829.0,24277.494140625
+2025-08-01,DPDC,Motijheel,TabM_V3,consumption_mwh,25088.0,22099.42578125
+2025-08-01,DPDC,Mugdapara,TabM_V3,consumption_mwh,19947.0,17183.205078125
+2025-08-01,DPDC,Rajarbag,TabM_V3,consumption_mwh,19385.0,17626.0703125
+2025-11-01,DESCO,Agargaon,TabM_V3,consumption_mwh,14036.0,13796.48046875
+2025-11-01,DESCO,Uttara (East),TabM_V3,consumption_mwh,32765.0,31084.56640625
+2025-12-01,DESCO,Badda,TabM_V3,consumption_mwh,19818.0,20064.2109375
+2025-12-01,DESCO,Kafrul,TabM_V3,consumption_mwh,17841.0,17493.86328125
+2025-12-01,DESCO,Monipur,TabM_V3,consumption_mwh,14735.0,15072.45703125
+2025-12-01,DESCO,Tongi (Central),TabM_V3,consumption_mwh,23474.0,21058.5859375
+2025-12-01,DESCO,Uttara (East),TabM_V3,consumption_mwh,27117.0,26897.5234375
+2026-05-01,DPDC,Azimpur,TabM_V3,consumption_mwh,18524.0,18309.46484375
+2026-05-01,DPDC,Bangshal,TabM_V3,consumption_mwh,18784.0,17406.7109375
+2026-05-01,DPDC,Matuail,TabM_V3,consumption_mwh,25957.0,20907.419921875
+2026-05-01,DPDC,Sher-e-Bangla Nagar,TabM_V3,consumption_mwh,22207.0,20187.0078125
+2026-05-01,DPDC,Sitalakhya,TabM_V3,consumption_mwh,74123.0,54051.58984375
+2026-06-01,DPDC,Banglabazar,TabM_V3,consumption_mwh,16207.0,15373.564453125
+2026-06-01,DPDC,Jigatola,TabM_V3,consumption_mwh,29614.0,25550.64453125
+2026-06-01,DPDC,Mugdapara,TabM_V3,consumption_mwh,21079.0,16932.525390625
+2026-06-01,DPDC,Narayanganj (West),TabM_V3,consumption_mwh,28698.0,27287.109375
+2026-06-01,DPDC,Narinda,TabM_V3,consumption_mwh,14721.0,13659.5068359375
+2026-06-01,DPDC,Postogola,TabM_V3,consumption_mwh,15421.0,14675.92578125
+2021-01-01,DPDC,Azimpur,TabM_V3,system_loss_percent,4.56,3.3259572982788086
+2021-01-01,DPDC,Bashaboo,TabM_V3,system_loss_percent,9.53,2.78300404548645
+2021-01-01,DPDC,Jurain,TabM_V3,system_loss_percent,8.42,6.8797783851623535
+2021-01-01,DPDC,Kazla,TabM_V3,system_loss_percent,4.47,3.235412836074829
+2021-01-01,DPDC,Matuail,TabM_V3,system_loss_percent,4.84,7.2207112312316895
+2021-01-01,DPDC,Narayanganj (East),TabM_V3,system_loss_percent,5.81,7.053842544555664
+2021-03-01,DPDC,Banglabazar,TabM_V3,system_loss_percent,3.42,7.439841270446777
+2021-03-01,DPDC,Demra,TabM_V3,system_loss_percent,12.22,9.371248245239258
+2021-03-01,DPDC,Ramna,TabM_V3,system_loss_percent,2.35,3.5006799697875977
+2021-03-01,DPDC,Shamoli,TabM_V3,system_loss_percent,7.59,6.670323848724365
+2021-03-01,DPDC,Sitalakhya,TabM_V3,system_loss_percent,6.33,4.2203168869018555
+2021-03-01,DPDC,Tejgaon,TabM_V3,system_loss_percent,9.17,6.914498805999756
+2021-04-01,DPDC,Banasree,TabM_V3,system_loss_percent,7.44,7.193696022033691
+2021-04-01,DPDC,Demra,TabM_V3,system_loss_percent,13.74,10.367910385131836
+2021-04-01,DPDC,Kazla,TabM_V3,system_loss_percent,7.37,6.426812648773193
+2021-04-01,DPDC,Lalbag,TabM_V3,system_loss_percent,4.75,5.641552448272705
+2021-04-01,DPDC,Mogbazar,TabM_V3,system_loss_percent,7.51,5.7362847328186035
+2021-04-01,DPDC,Ramna,TabM_V3,system_loss_percent,5.83,4.6735076904296875
+2021-04-01,DPDC,Shyampur,TabM_V3,system_loss_percent,5.24,4.648193359375
+2021-05-01,DPDC,Banglabazar,TabM_V3,system_loss_percent,6.3,7.706759452819824
+2021-05-01,DPDC,Demra,TabM_V3,system_loss_percent,5.45,9.697015762329102
+2021-05-01,DPDC,Fatulla,TabM_V3,system_loss_percent,4.17,6.168399333953857
+2021-05-01,DPDC,Jigatola,TabM_V3,system_loss_percent,2.03,4.817413330078125
+2021-05-01,DPDC,Khilgaon,TabM_V3,system_loss_percent,7.14,6.493124008178711
+2021-05-01,DPDC,Lalbag,TabM_V3,system_loss_percent,3.9,4.72606897354126
+2021-05-01,DPDC,Matuail,TabM_V3,system_loss_percent,9.79,9.628727912902832
+2021-05-01,DPDC,Swamibag,TabM_V3,system_loss_percent,9.78,9.25547981262207
+2021-06-01,DPDC,Kazla,TabM_V3,system_loss_percent,5.06,6.696408271789551
+2021-06-01,DPDC,Narinda,TabM_V3,system_loss_percent,2.24,9.385416984558105
+2021-06-01,DPDC,Rajarbag,TabM_V3,system_loss_percent,3.49,7.023986339569092
+2021-06-01,DPDC,Sitalakhya,TabM_V3,system_loss_percent,9.98,5.233328819274902
+2021-07-01,DPDC,Dhanmondi,TabM_V3,system_loss_percent,7.85,5.5369977951049805
+2021-07-01,DPDC,Fatulla,TabM_V3,system_loss_percent,5.32,5.659382343292236
+2021-07-01,DPDC,Jigatola,TabM_V3,system_loss_percent,6.57,4.159599304199219
+2021-07-01,DPDC,Motijheel,TabM_V3,system_loss_percent,2.17,3.3394010066986084
+2021-07-01,DPDC,Rajarbag,TabM_V3,system_loss_percent,7.51,5.489826202392578
+2021-08-01,DPDC,Banasree,TabM_V3,system_loss_percent,5.61,4.721428394317627
+2021-08-01,DPDC,Bangshal,TabM_V3,system_loss_percent,9.64,5.096333026885986
+2021-08-01,DPDC,Bashaboo,TabM_V3,system_loss_percent,3.74,3.735990047454834
+2021-08-01,DPDC,Dhanmondi,TabM_V3,system_loss_percent,7.37,5.013585090637207
+2021-08-01,DPDC,Fatulla,TabM_V3,system_loss_percent,8.97,5.009719371795654
+2021-09-01,DPDC,Khilgaon,TabM_V3,system_loss_percent,4.7,4.983376502990723
+2021-09-01,DPDC,Narayanganj (West),TabM_V3,system_loss_percent,6.57,8.415313720703125
+2021-09-01,DPDC,Postogola,TabM_V3,system_loss_percent,4.38,6.1772589683532715
+2021-09-01,DPDC,Rajarbag,TabM_V3,system_loss_percent,3.91,4.328317642211914
+2021-09-01,DPDC,Siddhirganj,TabM_V3,system_loss_percent,8.36,7.351865768432617
+2021-10-01,DPDC,Maniknagar,TabM_V3,system_loss_percent,12.22,7.461045265197754
+2021-10-01,DPDC,Narinda,TabM_V3,system_loss_percent,4.02,5.820507526397705
+2021-11-01,DPDC,Bashaboo,TabM_V3,system_loss_percent,3.03,2.3382821083068848
+2021-11-01,DPDC,Kazla,TabM_V3,system_loss_percent,3.48,2.8644256591796875
+2021-11-01,DPDC,Narayanganj (West),TabM_V3,system_loss_percent,5.75,7.104288101196289
+2021-11-01,DPDC,Shyampur,TabM_V3,system_loss_percent,0.67,1.3541979789733887
+2021-11-01,DPDC,Tejgaon,TabM_V3,system_loss_percent,3.65,4.667696952819824
+2021-12-01,DPDC,Adabor,TabM_V3,system_loss_percent,5.47,5.605197429656982
+2021-12-01,DPDC,Banasree,TabM_V3,system_loss_percent,-1.51,3.742051839828491
+2021-12-01,DPDC,Lalbag,TabM_V3,system_loss_percent,1.58,2.361842632293701
+2021-12-01,DPDC,Narinda,TabM_V3,system_loss_percent,4.95,5.521214485168457
+2021-12-01,DPDC,Rajarbag,TabM_V3,system_loss_percent,1.02,3.1585326194763184
+2021-12-01,DPDC,Sher-e-Bangla Nagar,TabM_V3,system_loss_percent,4.25,2.805061101913452
+2022-01-01,DPDC,Paribag,TabM_V3,system_loss_percent,2.0,3.314229726791382
+2022-01-01,DPDC,Postogola,TabM_V3,system_loss_percent,3.95,5.061333656311035
+2022-01-01,DPDC,Tejgaon,TabM_V3,system_loss_percent,2.59,4.584531784057617
+2022-10-01,DPDC,Banglabazar,TabM_V3,system_loss_percent,8.72,5.150208473205566
+2022-10-01,DPDC,Demra,TabM_V3,system_loss_percent,8.94,7.514573574066162
+2022-10-01,DPDC,Dhanmondi,TabM_V3,system_loss_percent,0.1,4.174015522003174
+2022-10-01,DPDC,Mogbazar,TabM_V3,system_loss_percent,3.22,2.9318480491638184
+2022-10-01,DPDC,Narayanganj (West),TabM_V3,system_loss_percent,6.2,7.205582618713379
+2022-10-01,DPDC,Narinda,TabM_V3,system_loss_percent,4.13,5.820507526397705
+2022-10-01,DPDC,Postogola,TabM_V3,system_loss_percent,5.2,5.139912128448486
+2022-10-01,DPDC,Tejgaon,TabM_V3,system_loss_percent,3.93,4.994281768798828
+2024-04-01,DPDC,Banasree,TabM_V3,system_loss_percent,1.46,7.193696022033691
+2024-04-01,DPDC,Fatulla,TabM_V3,system_loss_percent,7.85,6.996463775634766
+2024-04-01,DPDC,Kazla,TabM_V3,system_loss_percent,4.36,6.426812648773193
+2024-04-01,DPDC,Lalbag,TabM_V3,system_loss_percent,9.87,5.641552448272705
+2024-04-01,DPDC,Sher-e-Bangla Nagar,TabM_V3,system_loss_percent,7.84,6.072381973266602
+2024-06-01,DPDC,Azimpur,TabM_V3,system_loss_percent,9.91,7.3774261474609375
+2024-06-01,DPDC,Bangshal,TabM_V3,system_loss_percent,12.19,7.583274841308594
+2024-06-01,DPDC,Fatulla,TabM_V3,system_loss_percent,13.24,7.297319412231445
+2024-06-01,DPDC,Motijheel,TabM_V3,system_loss_percent,2.15,4.386118412017822
+2024-06-01,DPDC,Narayanganj (West),TabM_V3,system_loss_percent,12.55,10.369356155395508
+2024-06-01,DPDC,Narinda,TabM_V3,system_loss_percent,3.76,9.385416984558105
+2024-08-01,DESCO,Dakshin Khan,TabM_V3,system_loss_percent,5.27,2.518406629562378
+2024-08-01,DESCO,Tongi (Central),TabM_V3,system_loss_percent,7.66,6.2678914070129395
+2024-12-01,DESCO,Monipur,TabM_V3,system_loss_percent,1.49,1.2905573844909668
+2024-12-01,DESCO,Uttar Khan,TabM_V3,system_loss_percent,3.15,3.3816723823547363
+2025-07-01,DESCO,Dakshin Khan,TabM_V3,system_loss_percent,3.14,3.3734419345855713
+2025-07-01,DPDC,Kamrangirchar,TabM_V3,system_loss_percent,3.45,6.941889762878418
+2025-07-01,DPDC,Khilgaon,TabM_V3,system_loss_percent,2.43,6.075804233551025
+2025-07-01,DPDC,Narayanganj (East),TabM_V3,system_loss_percent,1.12,9.505443572998047
+2025-07-01,DPDC,Postogola,TabM_V3,system_loss_percent,2.25,7.208483695983887
+2025-07-01,DPDC,Ramna,TabM_V3,system_loss_percent,3.57,3.264925479888916
+2025-07-01,DPDC,Sitalakhya,TabM_V3,system_loss_percent,2.42,3.957209825515747
+2025-08-01,DESCO,Tongi (Central),TabM_V3,system_loss_percent,6.64,6.2678914070129395
+2025-08-01,DPDC,Kakrail,TabM_V3,system_loss_percent,1.05,2.6346426010131836
+2025-08-01,DPDC,Motijheel,TabM_V3,system_loss_percent,3.19,2.757147789001465
+2025-08-01,DPDC,Mugdapara,TabM_V3,system_loss_percent,8.78,5.430859565734863
+2025-08-01,DPDC,Rajarbag,TabM_V3,system_loss_percent,4.27,4.728943347930908
+2025-11-01,DESCO,Agargaon,TabM_V3,system_loss_percent,2.62,2.3930399417877197
+2025-11-01,DESCO,Uttara (East),TabM_V3,system_loss_percent,1.32,1.3785786628723145
+2025-12-01,DESCO,Badda,TabM_V3,system_loss_percent,1.46,1.6651239395141602
+2025-12-01,DESCO,Kafrul,TabM_V3,system_loss_percent,6.97,4.265756607055664
+2025-12-01,DESCO,Monipur,TabM_V3,system_loss_percent,1.38,1.2905573844909668
+2025-12-01,DESCO,Tongi (Central),TabM_V3,system_loss_percent,5.93,4.5849714279174805
+2025-12-01,DESCO,Uttara (East),TabM_V3,system_loss_percent,1.28,1.590156078338623
+2026-05-01,DPDC,Azimpur,TabM_V3,system_loss_percent,7.69,6.022390842437744
+2026-05-01,DPDC,Bangshal,TabM_V3,system_loss_percent,4.59,6.5356316566467285
+2026-05-01,DPDC,Matuail,TabM_V3,system_loss_percent,8.92,9.628727912902832
+2026-05-01,DPDC,Sher-e-Bangla Nagar,TabM_V3,system_loss_percent,8.85,5.054461479187012
+2026-05-01,DPDC,Sitalakhya,TabM_V3,system_loss_percent,1.57,4.439232349395752
+2026-06-01,DPDC,Banglabazar,TabM_V3,system_loss_percent,9.62,8.768128395080566
+2026-06-01,DPDC,Jigatola,TabM_V3,system_loss_percent,5.26,5.657628536224365
+2026-06-01,DPDC,Mugdapara,TabM_V3,system_loss_percent,9.72,7.539942741394043
+2026-06-01,DPDC,Narayanganj (West),TabM_V3,system_loss_percent,9.92,10.369356155395508
+2026-06-01,DPDC,Narinda,TabM_V3,system_loss_percent,7.6,9.385416984558105
+2026-06-01,DPDC,Postogola,TabM_V3,system_loss_percent,9.82,8.918098449707031
+2021-01-01,DPDC,Azimpur,TabM_V4,consumption_mwh,10319.0,11766.33203125
+2021-01-01,DPDC,Bashaboo,TabM_V4,consumption_mwh,6751.0,7928.9599609375
+2021-01-01,DPDC,Jurain,TabM_V4,consumption_mwh,19858.0,18358.6484375
+2021-01-01,DPDC,Kazla,TabM_V4,consumption_mwh,25765.0,27244.6484375
+2021-01-01,DPDC,Matuail,TabM_V4,consumption_mwh,13534.0,13087.79296875
+2021-01-01,DPDC,Narayanganj (East),TabM_V4,consumption_mwh,21975.0,19499.24609375
+2021-03-01,DPDC,Banglabazar,TabM_V4,consumption_mwh,14850.0,13938.6318359375
+2021-03-01,DPDC,Demra,TabM_V4,consumption_mwh,17608.0,19894.56640625
+2021-03-01,DPDC,Ramna,TabM_V4,consumption_mwh,21674.0,21408.140625
+2021-03-01,DPDC,Shamoli,TabM_V4,consumption_mwh,14082.0,14787.591796875
+2021-03-01,DPDC,Sitalakhya,TabM_V4,consumption_mwh,55936.0,54404.765625
+2021-03-01,DPDC,Tejgaon,TabM_V4,consumption_mwh,26512.0,26414.7265625
+2021-04-01,DPDC,Banasree,TabM_V4,consumption_mwh,19225.0,22667.435546875
+2021-04-01,DPDC,Demra,TabM_V4,consumption_mwh,18573.0,21674.134765625
+2021-04-01,DPDC,Kazla,TabM_V4,consumption_mwh,30619.0,32339.16015625
+2021-04-01,DPDC,Lalbag,TabM_V4,consumption_mwh,31456.0,33345.9921875
+2021-04-01,DPDC,Mogbazar,TabM_V4,consumption_mwh,17076.0,17977.54296875
+2021-04-01,DPDC,Ramna,TabM_V4,consumption_mwh,18718.0,23154.6328125
+2021-04-01,DPDC,Shyampur,TabM_V4,consumption_mwh,73625.0,66309.515625
+2021-05-01,DPDC,Banglabazar,TabM_V4,consumption_mwh,13698.0,14968.40625
+2021-05-01,DPDC,Demra,TabM_V4,consumption_mwh,19589.0,21469.142578125
+2021-05-01,DPDC,Fatulla,TabM_V4,consumption_mwh,29124.0,35045.47265625
+2021-05-01,DPDC,Jigatola,TabM_V4,consumption_mwh,24460.0,24065.33984375
+2021-05-01,DPDC,Khilgaon,TabM_V4,consumption_mwh,13251.0,14709.26171875
+2021-05-01,DPDC,Lalbag,TabM_V4,consumption_mwh,25258.0,33839.0546875
+2021-05-01,DPDC,Matuail,TabM_V4,consumption_mwh,17646.0,20285.623046875
+2021-05-01,DPDC,Swamibag,TabM_V4,consumption_mwh,12323.0,13528.2412109375
+2021-06-01,DPDC,Kazla,TabM_V4,consumption_mwh,29533.0,33214.04296875
+2021-06-01,DPDC,Narinda,TabM_V4,consumption_mwh,12673.0,13558.443359375
+2021-06-01,DPDC,Rajarbag,TabM_V4,consumption_mwh,14937.0,17748.55078125
+2021-06-01,DPDC,Sitalakhya,TabM_V4,consumption_mwh,46707.0,55368.2265625
+2021-07-01,DPDC,Dhanmondi,TabM_V4,consumption_mwh,19301.0,21943.1796875
+2021-07-01,DPDC,Fatulla,TabM_V4,consumption_mwh,25169.0,35432.76171875
+2021-07-01,DPDC,Jigatola,TabM_V4,consumption_mwh,21837.0,25820.115234375
+2021-07-01,DPDC,Motijheel,TabM_V4,consumption_mwh,17124.0,21710.00390625
+2021-07-01,DPDC,Rajarbag,TabM_V4,consumption_mwh,14755.0,17776.06640625
+2021-08-01,DPDC,Banasree,TabM_V4,consumption_mwh,20236.0,24740.181640625
+2021-08-01,DPDC,Bangshal,TabM_V4,consumption_mwh,16746.0,18937.177734375
+2021-08-01,DPDC,Bashaboo,TabM_V4,consumption_mwh,13079.0,14038.515625
+2021-08-01,DPDC,Dhanmondi,TabM_V4,consumption_mwh,20478.0,22361.97265625
+2021-08-01,DPDC,Fatulla,TabM_V4,consumption_mwh,31362.0,36001.1796875
+2021-09-01,DPDC,Khilgaon,TabM_V4,consumption_mwh,14532.0,14576.806640625
+2021-09-01,DPDC,Narayanganj (West),TabM_V4,consumption_mwh,29365.0,29305.107421875
+2021-09-01,DPDC,Postogola,TabM_V4,consumption_mwh,15326.0,14480.83203125
+2021-09-01,DPDC,Rajarbag,TabM_V4,consumption_mwh,16809.0,16695.056640625
+2021-09-01,DPDC,Siddhirganj,TabM_V4,consumption_mwh,43999.0,42050.17578125
+2021-10-01,DPDC,Maniknagar,TabM_V4,consumption_mwh,16873.0,16354.798828125
+2021-10-01,DPDC,Narinda,TabM_V4,consumption_mwh,13816.0,11853.0712890625
+2021-11-01,DPDC,Bashaboo,TabM_V4,consumption_mwh,9176.0,10989.3916015625
+2021-11-01,DPDC,Kazla,TabM_V4,consumption_mwh,31327.0,31238.35546875
+2021-11-01,DPDC,Narayanganj (West),TabM_V4,consumption_mwh,24033.0,24395.7421875
+2021-11-01,DPDC,Shyampur,TabM_V4,consumption_mwh,67851.0,65941.296875
+2021-11-01,DPDC,Tejgaon,TabM_V4,consumption_mwh,22927.0,24525.9140625
+2021-12-01,DPDC,Adabor,TabM_V4,consumption_mwh,16944.0,18744.265625
+2021-12-01,DPDC,Banasree,TabM_V4,consumption_mwh,12563.0,14344.095703125
+2021-12-01,DPDC,Lalbag,TabM_V4,consumption_mwh,29978.0,27125.119140625
+2021-12-01,DPDC,Narinda,TabM_V4,consumption_mwh,8266.0,8651.4736328125
+2021-12-01,DPDC,Rajarbag,TabM_V4,consumption_mwh,10016.0,11473.556640625
+2021-12-01,DPDC,Sher-e-Bangla Nagar,TabM_V4,consumption_mwh,14314.0,14334.8671875
+2022-01-01,DPDC,Paribag,TabM_V4,consumption_mwh,18598.0,19365.80859375
+2022-01-01,DPDC,Postogola,TabM_V4,consumption_mwh,9178.0,8859.2138671875
+2022-01-01,DPDC,Tejgaon,TabM_V4,consumption_mwh,19370.0,19181.072265625
+2022-10-01,DPDC,Banglabazar,TabM_V4,consumption_mwh,13765.0,14168.283203125
+2022-10-01,DPDC,Demra,TabM_V4,consumption_mwh,17862.0,19312.892578125
+2022-10-01,DPDC,Dhanmondi,TabM_V4,consumption_mwh,20131.0,19762.73046875
+2022-10-01,DPDC,Mogbazar,TabM_V4,consumption_mwh,16686.0,16323.638671875
+2022-10-01,DPDC,Narayanganj (West),TabM_V4,consumption_mwh,26890.0,28631.80859375
+2022-10-01,DPDC,Narinda,TabM_V4,consumption_mwh,12324.0,11853.0712890625
+2022-10-01,DPDC,Postogola,TabM_V4,consumption_mwh,13777.0,13313.57421875
+2022-10-01,DPDC,Tejgaon,TabM_V4,consumption_mwh,27243.0,29117.095703125
+2024-04-01,DPDC,Banasree,TabM_V4,consumption_mwh,26076.0,22667.435546875
+2024-04-01,DPDC,Fatulla,TabM_V4,consumption_mwh,29099.0,34687.8125
+2024-04-01,DPDC,Kazla,TabM_V4,consumption_mwh,33512.0,32339.16015625
+2024-04-01,DPDC,Lalbag,TabM_V4,consumption_mwh,26719.0,33345.9921875
+2024-04-01,DPDC,Sher-e-Bangla Nagar,TabM_V4,consumption_mwh,22644.0,19902.91015625
+2024-06-01,DPDC,Azimpur,TabM_V4,consumption_mwh,18227.0,19698.62890625
+2024-06-01,DPDC,Bangshal,TabM_V4,consumption_mwh,17162.0,18094.77734375
+2024-06-01,DPDC,Fatulla,TabM_V4,consumption_mwh,30305.0,35039.71484375
+2024-06-01,DPDC,Motijheel,TabM_V4,consumption_mwh,22123.0,21996.203125
+2024-06-01,DPDC,Narayanganj (West),TabM_V4,consumption_mwh,27005.0,28074.900390625
+2024-06-01,DPDC,Narinda,TabM_V4,consumption_mwh,14223.0,13558.443359375
+2024-08-01,DESCO,Dakshin Khan,TabM_V4,consumption_mwh,18157.0,19553.3984375
+2024-08-01,DESCO,Tongi (Central),TabM_V4,consumption_mwh,27578.0,29770.51171875
+2024-12-01,DESCO,Monipur,TabM_V4,consumption_mwh,14063.0,14889.3935546875
+2024-12-01,DESCO,Uttar Khan,TabM_V4,consumption_mwh,10135.0,10293.2587890625
+2025-07-01,DESCO,Dakshin Khan,TabM_V4,consumption_mwh,20031.0,19917.00390625
+2025-07-01,DPDC,Kamrangirchar,TabM_V4,consumption_mwh,48204.0,36354.94921875
+2025-07-01,DPDC,Khilgaon,TabM_V4,consumption_mwh,17598.0,15641.79296875
+2025-07-01,DPDC,Narayanganj (East),TabM_V4,consumption_mwh,34703.0,29819.81640625
+2025-07-01,DPDC,Postogola,TabM_V4,consumption_mwh,16543.0,15256.76171875
+2025-07-01,DPDC,Ramna,TabM_V4,consumption_mwh,28258.0,23778.146484375
+2025-07-01,DPDC,Sitalakhya,TabM_V4,consumption_mwh,72022.0,55199.6640625
+2025-08-01,DESCO,Tongi (Central),TabM_V4,consumption_mwh,28899.0,29770.51171875
+2025-08-01,DPDC,Kakrail,TabM_V4,consumption_mwh,27829.0,24042.095703125
+2025-08-01,DPDC,Motijheel,TabM_V4,consumption_mwh,25088.0,21908.564453125
+2025-08-01,DPDC,Mugdapara,TabM_V4,consumption_mwh,19947.0,16987.275390625
+2025-08-01,DPDC,Rajarbag,TabM_V4,consumption_mwh,19385.0,17351.021484375
+2025-11-01,DESCO,Agargaon,TabM_V4,consumption_mwh,14036.0,13954.5185546875
+2025-11-01,DESCO,Uttara (East),TabM_V4,consumption_mwh,32765.0,30867.875
+2025-12-01,DESCO,Badda,TabM_V4,consumption_mwh,19818.0,18785.4453125
+2025-12-01,DESCO,Kafrul,TabM_V4,consumption_mwh,17841.0,17283.755859375
+2025-12-01,DESCO,Monipur,TabM_V4,consumption_mwh,14735.0,14889.3935546875
+2025-12-01,DESCO,Tongi (Central),TabM_V4,consumption_mwh,23474.0,21597.201171875
+2025-12-01,DESCO,Uttara (East),TabM_V4,consumption_mwh,27117.0,25678.765625
+2026-05-01,DPDC,Azimpur,TabM_V4,consumption_mwh,18524.0,18238.42578125
+2026-05-01,DPDC,Bangshal,TabM_V4,consumption_mwh,18784.0,17472.974609375
+2026-05-01,DPDC,Matuail,TabM_V4,consumption_mwh,25957.0,20285.623046875
+2026-05-01,DPDC,Sher-e-Bangla Nagar,TabM_V4,consumption_mwh,22207.0,19810.83984375
+2026-05-01,DPDC,Sitalakhya,TabM_V4,consumption_mwh,74123.0,54668.8984375
+2026-06-01,DPDC,Banglabazar,TabM_V4,consumption_mwh,16207.0,15368.62890625
+2026-06-01,DPDC,Jigatola,TabM_V4,consumption_mwh,29614.0,24920.7109375
+2026-06-01,DPDC,Mugdapara,TabM_V4,consumption_mwh,21079.0,17222.337890625
+2026-06-01,DPDC,Narayanganj (West),TabM_V4,consumption_mwh,28698.0,28074.900390625
+2026-06-01,DPDC,Narinda,TabM_V4,consumption_mwh,14721.0,13558.443359375
+2026-06-01,DPDC,Postogola,TabM_V4,consumption_mwh,15421.0,14951.552734375
+2021-01-01,DPDC,Azimpur,TabM_V4,system_loss_percent,4.56,2.98276948928833
+2021-01-01,DPDC,Bashaboo,TabM_V4,system_loss_percent,9.53,3.5404770374298096
+2021-01-01,DPDC,Jurain,TabM_V4,system_loss_percent,8.42,6.720009803771973
+2021-01-01,DPDC,Kazla,TabM_V4,system_loss_percent,4.47,3.2800068855285645
+2021-01-01,DPDC,Matuail,TabM_V4,system_loss_percent,4.84,7.809572219848633
+2021-01-01,DPDC,Narayanganj (East),TabM_V4,system_loss_percent,5.81,7.867562294006348
+2021-03-01,DPDC,Banglabazar,TabM_V4,system_loss_percent,3.42,7.368598461151123
+2021-03-01,DPDC,Demra,TabM_V4,system_loss_percent,12.22,9.91205883026123
+2021-03-01,DPDC,Ramna,TabM_V4,system_loss_percent,2.35,3.778393268585205
+2021-03-01,DPDC,Shamoli,TabM_V4,system_loss_percent,7.59,6.505748748779297
+2021-03-01,DPDC,Sitalakhya,TabM_V4,system_loss_percent,6.33,4.246453762054443
+2021-03-01,DPDC,Tejgaon,TabM_V4,system_loss_percent,9.17,6.236963748931885
+2021-04-01,DPDC,Banasree,TabM_V4,system_loss_percent,7.44,7.921626567840576
+2021-04-01,DPDC,Demra,TabM_V4,system_loss_percent,13.74,10.480609893798828
+2021-04-01,DPDC,Kazla,TabM_V4,system_loss_percent,7.37,6.338759899139404
+2021-04-01,DPDC,Lalbag,TabM_V4,system_loss_percent,4.75,5.902636528015137
+2021-04-01,DPDC,Mogbazar,TabM_V4,system_loss_percent,7.51,5.824334621429443
+2021-04-01,DPDC,Ramna,TabM_V4,system_loss_percent,5.83,4.786458969116211
+2021-04-01,DPDC,Shyampur,TabM_V4,system_loss_percent,5.24,4.186496734619141
+2021-05-01,DPDC,Banglabazar,TabM_V4,system_loss_percent,6.3,7.482536792755127
+2021-05-01,DPDC,Demra,TabM_V4,system_loss_percent,5.45,9.93067741394043
+2021-05-01,DPDC,Fatulla,TabM_V4,system_loss_percent,4.17,6.870763778686523
+2021-05-01,DPDC,Jigatola,TabM_V4,system_loss_percent,2.03,5.916675090789795
+2021-05-01,DPDC,Khilgaon,TabM_V4,system_loss_percent,7.14,6.110696792602539
+2021-05-01,DPDC,Lalbag,TabM_V4,system_loss_percent,3.9,5.242580413818359
+2021-05-01,DPDC,Matuail,TabM_V4,system_loss_percent,9.79,9.540315628051758
+2021-05-01,DPDC,Swamibag,TabM_V4,system_loss_percent,9.78,8.731266975402832
+2021-06-01,DPDC,Kazla,TabM_V4,system_loss_percent,5.06,7.792886257171631
+2021-06-01,DPDC,Narinda,TabM_V4,system_loss_percent,2.24,9.032469749450684
+2021-06-01,DPDC,Rajarbag,TabM_V4,system_loss_percent,3.49,7.802484512329102
+2021-06-01,DPDC,Sitalakhya,TabM_V4,system_loss_percent,9.98,6.023083209991455
+2021-07-01,DPDC,Dhanmondi,TabM_V4,system_loss_percent,7.85,5.3667378425598145
+2021-07-01,DPDC,Fatulla,TabM_V4,system_loss_percent,5.32,5.726034164428711
+2021-07-01,DPDC,Jigatola,TabM_V4,system_loss_percent,6.57,4.411118984222412
+2021-07-01,DPDC,Motijheel,TabM_V4,system_loss_percent,2.17,2.907428503036499
+2021-07-01,DPDC,Rajarbag,TabM_V4,system_loss_percent,7.51,5.128052234649658
+2021-08-01,DPDC,Banasree,TabM_V4,system_loss_percent,5.61,4.374957084655762
+2021-08-01,DPDC,Bangshal,TabM_V4,system_loss_percent,9.64,4.640366077423096
+2021-08-01,DPDC,Bashaboo,TabM_V4,system_loss_percent,3.74,4.541766166687012
+2021-08-01,DPDC,Dhanmondi,TabM_V4,system_loss_percent,7.37,5.256464958190918
+2021-08-01,DPDC,Fatulla,TabM_V4,system_loss_percent,8.97,4.9833245277404785
+2021-09-01,DPDC,Khilgaon,TabM_V4,system_loss_percent,4.7,4.74337911605835
+2021-09-01,DPDC,Narayanganj (West),TabM_V4,system_loss_percent,6.57,8.244879722595215
+2021-09-01,DPDC,Postogola,TabM_V4,system_loss_percent,4.38,5.091085433959961
+2021-09-01,DPDC,Rajarbag,TabM_V4,system_loss_percent,3.91,3.87221097946167
+2021-09-01,DPDC,Siddhirganj,TabM_V4,system_loss_percent,8.36,6.421867370605469
+2021-10-01,DPDC,Maniknagar,TabM_V4,system_loss_percent,12.22,7.664312362670898
+2021-10-01,DPDC,Narinda,TabM_V4,system_loss_percent,4.02,6.553279876708984
+2021-11-01,DPDC,Bashaboo,TabM_V4,system_loss_percent,3.03,3.5351614952087402
+2021-11-01,DPDC,Kazla,TabM_V4,system_loss_percent,3.48,2.632568836212158
+2021-11-01,DPDC,Narayanganj (West),TabM_V4,system_loss_percent,5.75,6.765632152557373
+2021-11-01,DPDC,Shyampur,TabM_V4,system_loss_percent,0.67,1.466442584991455
+2021-11-01,DPDC,Tejgaon,TabM_V4,system_loss_percent,3.65,3.874321460723877
+2021-12-01,DPDC,Adabor,TabM_V4,system_loss_percent,5.47,5.31476354598999
+2021-12-01,DPDC,Banasree,TabM_V4,system_loss_percent,-1.51,3.6713180541992188
+2021-12-01,DPDC,Lalbag,TabM_V4,system_loss_percent,1.58,2.86262583732605
+2021-12-01,DPDC,Narinda,TabM_V4,system_loss_percent,4.95,5.880101203918457
+2021-12-01,DPDC,Rajarbag,TabM_V4,system_loss_percent,1.02,2.879521131515503
+2021-12-01,DPDC,Sher-e-Bangla Nagar,TabM_V4,system_loss_percent,4.25,3.398002862930298
+2022-01-01,DPDC,Paribag,TabM_V4,system_loss_percent,2.0,3.4758400917053223
+2022-01-01,DPDC,Postogola,TabM_V4,system_loss_percent,3.95,4.560420036315918
+2022-01-01,DPDC,Tejgaon,TabM_V4,system_loss_percent,2.59,4.120846748352051
+2022-10-01,DPDC,Banglabazar,TabM_V4,system_loss_percent,8.72,5.1568498611450195
+2022-10-01,DPDC,Demra,TabM_V4,system_loss_percent,8.94,8.492202758789062
+2022-10-01,DPDC,Dhanmondi,TabM_V4,system_loss_percent,0.1,5.689664363861084
+2022-10-01,DPDC,Mogbazar,TabM_V4,system_loss_percent,3.22,3.9274039268493652
+2022-10-01,DPDC,Narayanganj (West),TabM_V4,system_loss_percent,6.2,7.3696393966674805
+2022-10-01,DPDC,Narinda,TabM_V4,system_loss_percent,4.13,6.553279876708984
+2022-10-01,DPDC,Postogola,TabM_V4,system_loss_percent,5.2,3.8654699325561523
+2022-10-01,DPDC,Tejgaon,TabM_V4,system_loss_percent,3.93,4.884596347808838
+2024-04-01,DPDC,Banasree,TabM_V4,system_loss_percent,1.46,7.921626567840576
+2024-04-01,DPDC,Fatulla,TabM_V4,system_loss_percent,7.85,7.587108612060547
+2024-04-01,DPDC,Kazla,TabM_V4,system_loss_percent,4.36,6.338759899139404
+2024-04-01,DPDC,Lalbag,TabM_V4,system_loss_percent,9.87,5.902636528015137
+2024-04-01,DPDC,Sher-e-Bangla Nagar,TabM_V4,system_loss_percent,7.84,6.858666896820068
+2024-06-01,DPDC,Azimpur,TabM_V4,system_loss_percent,9.91,7.648852825164795
+2024-06-01,DPDC,Bangshal,TabM_V4,system_loss_percent,12.19,8.323724746704102
+2024-06-01,DPDC,Fatulla,TabM_V4,system_loss_percent,13.24,8.095090866088867
+2024-06-01,DPDC,Motijheel,TabM_V4,system_loss_percent,2.15,4.589841842651367
+2024-06-01,DPDC,Narayanganj (West),TabM_V4,system_loss_percent,12.55,10.147348403930664
+2024-06-01,DPDC,Narinda,TabM_V4,system_loss_percent,3.76,9.032469749450684
+2024-08-01,DESCO,Dakshin Khan,TabM_V4,system_loss_percent,5.27,3.0314245223999023
+2024-08-01,DESCO,Tongi (Central),TabM_V4,system_loss_percent,7.66,6.759830474853516
+2024-12-01,DESCO,Monipur,TabM_V4,system_loss_percent,1.49,2.09765362739563
+2024-12-01,DESCO,Uttar Khan,TabM_V4,system_loss_percent,3.15,3.9939942359924316
+2025-07-01,DESCO,Dakshin Khan,TabM_V4,system_loss_percent,3.14,3.6760168075561523
+2025-07-01,DPDC,Kamrangirchar,TabM_V4,system_loss_percent,3.45,6.3696112632751465
+2025-07-01,DPDC,Khilgaon,TabM_V4,system_loss_percent,2.43,5.53279447555542
+2025-07-01,DPDC,Narayanganj (East),TabM_V4,system_loss_percent,1.12,9.737100601196289
+2025-07-01,DPDC,Postogola,TabM_V4,system_loss_percent,2.25,6.430665969848633
+2025-07-01,DPDC,Ramna,TabM_V4,system_loss_percent,3.57,3.1596415042877197
+2025-07-01,DPDC,Sitalakhya,TabM_V4,system_loss_percent,2.42,4.393348217010498
+2025-08-01,DESCO,Tongi (Central),TabM_V4,system_loss_percent,6.64,6.759830474853516
+2025-08-01,DPDC,Kakrail,TabM_V4,system_loss_percent,1.05,3.1708879470825195
+2025-08-01,DPDC,Motijheel,TabM_V4,system_loss_percent,3.19,2.539188861846924
+2025-08-01,DPDC,Mugdapara,TabM_V4,system_loss_percent,8.78,5.7004475593566895
+2025-08-01,DPDC,Rajarbag,TabM_V4,system_loss_percent,4.27,4.498750686645508
+2025-11-01,DESCO,Agargaon,TabM_V4,system_loss_percent,2.62,1.876772403717041
+2025-11-01,DESCO,Uttara (East),TabM_V4,system_loss_percent,1.32,0.31842756271362305
+2025-12-01,DESCO,Badda,TabM_V4,system_loss_percent,1.46,2.862438440322876
+2025-12-01,DESCO,Kafrul,TabM_V4,system_loss_percent,6.97,7.505936622619629
+2025-12-01,DESCO,Monipur,TabM_V4,system_loss_percent,1.38,2.09765362739563
+2025-12-01,DESCO,Tongi (Central),TabM_V4,system_loss_percent,5.93,5.872172832489014
+2025-12-01,DESCO,Uttara (East),TabM_V4,system_loss_percent,1.28,0.8399901390075684
+2026-05-01,DPDC,Azimpur,TabM_V4,system_loss_percent,7.69,5.581346035003662
+2026-05-01,DPDC,Bangshal,TabM_V4,system_loss_percent,4.59,7.299637794494629
+2026-05-01,DPDC,Matuail,TabM_V4,system_loss_percent,8.92,9.540315628051758
+2026-05-01,DPDC,Sher-e-Bangla Nagar,TabM_V4,system_loss_percent,8.85,5.909151077270508
+2026-05-01,DPDC,Sitalakhya,TabM_V4,system_loss_percent,1.57,4.396991729736328
+2026-06-01,DPDC,Banglabazar,TabM_V4,system_loss_percent,9.62,8.94164752960205
+2026-06-01,DPDC,Jigatola,TabM_V4,system_loss_percent,5.26,6.761610507965088
+2026-06-01,DPDC,Mugdapara,TabM_V4,system_loss_percent,9.72,7.255953311920166
+2026-06-01,DPDC,Narayanganj (West),TabM_V4,system_loss_percent,9.92,10.147348403930664
+2026-06-01,DPDC,Narinda,TabM_V4,system_loss_percent,7.6,9.032469749450684
+2026-06-01,DPDC,Postogola,TabM_V4,system_loss_percent,9.82,9.113997459411621
+2021-01-01,DPDC,Azimpur,TabM_V5,consumption_mwh,10319.0,10901.880859375
+2021-01-01,DPDC,Bashaboo,TabM_V5,consumption_mwh,6751.0,6649.013671875
+2021-01-01,DPDC,Jurain,TabM_V5,consumption_mwh,19858.0,18612.443359375
+2021-01-01,DPDC,Kazla,TabM_V5,consumption_mwh,25765.0,25657.552734375
+2021-01-01,DPDC,Matuail,TabM_V5,consumption_mwh,13534.0,12846.0595703125
+2021-01-01,DPDC,Narayanganj (East),TabM_V5,consumption_mwh,21975.0,20153.15234375
+2021-03-01,DPDC,Banglabazar,TabM_V5,consumption_mwh,14850.0,12980.693359375
+2021-03-01,DPDC,Demra,TabM_V5,consumption_mwh,17608.0,19229.404296875
+2021-03-01,DPDC,Ramna,TabM_V5,consumption_mwh,21674.0,21572.1953125
+2021-03-01,DPDC,Shamoli,TabM_V5,consumption_mwh,14082.0,14306.19921875
+2021-03-01,DPDC,Sitalakhya,TabM_V5,consumption_mwh,55936.0,53424.5390625
+2021-03-01,DPDC,Tejgaon,TabM_V5,consumption_mwh,26512.0,27046.64453125
+2021-04-01,DPDC,Banasree,TabM_V5,consumption_mwh,19225.0,21119.9453125
+2021-04-01,DPDC,Demra,TabM_V5,consumption_mwh,18573.0,20533.017578125
+2021-04-01,DPDC,Kazla,TabM_V5,consumption_mwh,30619.0,32747.853515625
+2021-04-01,DPDC,Lalbag,TabM_V5,consumption_mwh,31456.0,33161.2578125
+2021-04-01,DPDC,Mogbazar,TabM_V5,consumption_mwh,17076.0,17322.18359375
+2021-04-01,DPDC,Ramna,TabM_V5,consumption_mwh,18718.0,22924.306640625
+2021-04-01,DPDC,Shyampur,TabM_V5,consumption_mwh,73625.0,64780.2578125
+2021-05-01,DPDC,Banglabazar,TabM_V5,consumption_mwh,13698.0,14269.923828125
+2021-05-01,DPDC,Demra,TabM_V5,consumption_mwh,19589.0,20720.150390625
+2021-05-01,DPDC,Fatulla,TabM_V5,consumption_mwh,29124.0,34261.703125
+2021-05-01,DPDC,Jigatola,TabM_V5,consumption_mwh,24460.0,23737.076171875
+2021-05-01,DPDC,Khilgaon,TabM_V5,consumption_mwh,13251.0,13769.7265625
+2021-05-01,DPDC,Lalbag,TabM_V5,consumption_mwh,25258.0,33660.4921875
+2021-05-01,DPDC,Matuail,TabM_V5,consumption_mwh,17646.0,20525.736328125
+2021-05-01,DPDC,Swamibag,TabM_V5,consumption_mwh,12323.0,12608.396484375
+2021-06-01,DPDC,Kazla,TabM_V5,consumption_mwh,29533.0,33960.5859375
+2021-06-01,DPDC,Narinda,TabM_V5,consumption_mwh,12673.0,13102.2880859375
+2021-06-01,DPDC,Rajarbag,TabM_V5,consumption_mwh,14937.0,17262.88671875
+2021-06-01,DPDC,Sitalakhya,TabM_V5,consumption_mwh,46707.0,55710.9453125
+2021-07-01,DPDC,Dhanmondi,TabM_V5,consumption_mwh,19301.0,21933.123046875
+2021-07-01,DPDC,Fatulla,TabM_V5,consumption_mwh,25169.0,35286.72265625
+2021-07-01,DPDC,Jigatola,TabM_V5,consumption_mwh,21837.0,25644.537109375
+2021-07-01,DPDC,Motijheel,TabM_V5,consumption_mwh,17124.0,22184.25390625
+2021-07-01,DPDC,Rajarbag,TabM_V5,consumption_mwh,14755.0,17282.556640625
+2021-08-01,DPDC,Banasree,TabM_V5,consumption_mwh,20236.0,23902.0703125
+2021-08-01,DPDC,Bangshal,TabM_V5,consumption_mwh,16746.0,18420.48046875
+2021-08-01,DPDC,Bashaboo,TabM_V5,consumption_mwh,13079.0,13617.7880859375
+2021-08-01,DPDC,Dhanmondi,TabM_V5,consumption_mwh,20478.0,22034.3125
+2021-08-01,DPDC,Fatulla,TabM_V5,consumption_mwh,31362.0,35820.421875
+2021-09-01,DPDC,Khilgaon,TabM_V5,consumption_mwh,14532.0,14903.0234375
+2021-09-01,DPDC,Narayanganj (West),TabM_V5,consumption_mwh,29365.0,28160.76171875
+2021-09-01,DPDC,Postogola,TabM_V5,consumption_mwh,15326.0,14334.9326171875
+2021-09-01,DPDC,Rajarbag,TabM_V5,consumption_mwh,16809.0,17298.78515625
+2021-09-01,DPDC,Siddhirganj,TabM_V5,consumption_mwh,43999.0,42635.6953125
+2021-10-01,DPDC,Maniknagar,TabM_V5,consumption_mwh,16873.0,16518.98046875
+2021-10-01,DPDC,Narinda,TabM_V5,consumption_mwh,13816.0,11808.375
+2021-11-01,DPDC,Bashaboo,TabM_V5,consumption_mwh,9176.0,9999.3046875
+2021-11-01,DPDC,Kazla,TabM_V5,consumption_mwh,31327.0,30606.849609375
+2021-11-01,DPDC,Narayanganj (West),TabM_V5,consumption_mwh,24033.0,24057.326171875
+2021-11-01,DPDC,Shyampur,TabM_V5,consumption_mwh,67851.0,63551.7578125
+2021-11-01,DPDC,Tejgaon,TabM_V5,consumption_mwh,22927.0,25567.37109375
+2021-12-01,DPDC,Adabor,TabM_V5,consumption_mwh,16944.0,20070.140625
+2021-12-01,DPDC,Banasree,TabM_V5,consumption_mwh,12563.0,14500.685546875
+2021-12-01,DPDC,Lalbag,TabM_V5,consumption_mwh,29978.0,26711.49609375
+2021-12-01,DPDC,Narinda,TabM_V5,consumption_mwh,8266.0,7519.2890625
+2021-12-01,DPDC,Rajarbag,TabM_V5,consumption_mwh,10016.0,10453.1708984375
+2021-12-01,DPDC,Sher-e-Bangla Nagar,TabM_V5,consumption_mwh,14314.0,13477.830078125
+2022-01-01,DPDC,Paribag,TabM_V5,consumption_mwh,18598.0,20869.62890625
+2022-01-01,DPDC,Postogola,TabM_V5,consumption_mwh,9178.0,8051.3203125
+2022-01-01,DPDC,Tejgaon,TabM_V5,consumption_mwh,19370.0,20336.111328125
+2022-10-01,DPDC,Banglabazar,TabM_V5,consumption_mwh,13765.0,14230.72265625
+2022-10-01,DPDC,Demra,TabM_V5,consumption_mwh,17862.0,19726.216796875
+2022-10-01,DPDC,Dhanmondi,TabM_V5,consumption_mwh,20131.0,19631.369140625
+2022-10-01,DPDC,Mogbazar,TabM_V5,consumption_mwh,16686.0,16661.921875
+2022-10-01,DPDC,Narayanganj (West),TabM_V5,consumption_mwh,26890.0,26857.36328125
+2022-10-01,DPDC,Narinda,TabM_V5,consumption_mwh,12324.0,11808.375
+2022-10-01,DPDC,Postogola,TabM_V5,consumption_mwh,13777.0,13554.11328125
+2022-10-01,DPDC,Tejgaon,TabM_V5,consumption_mwh,27243.0,28313.638671875
+2024-04-01,DPDC,Banasree,TabM_V5,consumption_mwh,26076.0,21119.9453125
+2024-04-01,DPDC,Fatulla,TabM_V5,consumption_mwh,29099.0,33806.55078125
+2024-04-01,DPDC,Kazla,TabM_V5,consumption_mwh,33512.0,32747.853515625
+2024-04-01,DPDC,Lalbag,TabM_V5,consumption_mwh,26719.0,33161.2578125
+2024-04-01,DPDC,Sher-e-Bangla Nagar,TabM_V5,consumption_mwh,22644.0,19476.400390625
+2024-06-01,DPDC,Azimpur,TabM_V5,consumption_mwh,18227.0,19182.828125
+2024-06-01,DPDC,Bangshal,TabM_V5,consumption_mwh,17162.0,18164.541015625
+2024-06-01,DPDC,Fatulla,TabM_V5,consumption_mwh,30305.0,35185.87109375
+2024-06-01,DPDC,Motijheel,TabM_V5,consumption_mwh,22123.0,21726.06640625
+2024-06-01,DPDC,Narayanganj (West),TabM_V5,consumption_mwh,27005.0,27730.48828125
+2024-06-01,DPDC,Narinda,TabM_V5,consumption_mwh,14223.0,13102.2880859375
+2024-08-01,DESCO,Dakshin Khan,TabM_V5,consumption_mwh,18157.0,19901.064453125
+2024-08-01,DESCO,Tongi (Central),TabM_V5,consumption_mwh,27578.0,29850.0
+2024-12-01,DESCO,Monipur,TabM_V5,consumption_mwh,14063.0,13952.2783203125
+2024-12-01,DESCO,Uttar Khan,TabM_V5,consumption_mwh,10135.0,9107.3603515625
+2025-07-01,DESCO,Dakshin Khan,TabM_V5,consumption_mwh,20031.0,19865.4921875
+2025-07-01,DPDC,Kamrangirchar,TabM_V5,consumption_mwh,48204.0,36264.921875
+2025-07-01,DPDC,Khilgaon,TabM_V5,consumption_mwh,17598.0,15497.298828125
+2025-07-01,DPDC,Narayanganj (East),TabM_V5,consumption_mwh,34703.0,29153.998046875
+2025-07-01,DPDC,Postogola,TabM_V5,consumption_mwh,16543.0,15014.958984375
+2025-07-01,DPDC,Ramna,TabM_V5,consumption_mwh,28258.0,23641.45703125
+2025-07-01,DPDC,Sitalakhya,TabM_V5,consumption_mwh,72022.0,55398.390625
+2025-08-01,DESCO,Tongi (Central),TabM_V5,consumption_mwh,28899.0,29850.0
+2025-08-01,DPDC,Kakrail,TabM_V5,consumption_mwh,27829.0,23664.87109375
+2025-08-01,DPDC,Motijheel,TabM_V5,consumption_mwh,25088.0,22092.423828125
+2025-08-01,DPDC,Mugdapara,TabM_V5,consumption_mwh,19947.0,17112.75
+2025-08-01,DPDC,Rajarbag,TabM_V5,consumption_mwh,19385.0,17389.259765625
+2025-11-01,DESCO,Agargaon,TabM_V5,consumption_mwh,14036.0,15134.376953125
+2025-11-01,DESCO,Uttara (East),TabM_V5,consumption_mwh,32765.0,30009.28515625
+2025-12-01,DESCO,Badda,TabM_V5,consumption_mwh,19818.0,20211.87890625
+2025-12-01,DESCO,Kafrul,TabM_V5,consumption_mwh,17841.0,17492.48046875
+2025-12-01,DESCO,Monipur,TabM_V5,consumption_mwh,14735.0,13952.2783203125
+2025-12-01,DESCO,Tongi (Central),TabM_V5,consumption_mwh,23474.0,21343.423828125
+2025-12-01,DESCO,Uttara (East),TabM_V5,consumption_mwh,27117.0,25964.78125
+2026-05-01,DPDC,Azimpur,TabM_V5,consumption_mwh,18524.0,17621.185546875
+2026-05-01,DPDC,Bangshal,TabM_V5,consumption_mwh,18784.0,17451.740234375
+2026-05-01,DPDC,Matuail,TabM_V5,consumption_mwh,25957.0,20525.736328125
+2026-05-01,DPDC,Sher-e-Bangla Nagar,TabM_V5,consumption_mwh,22207.0,19494.48828125
+2026-05-01,DPDC,Sitalakhya,TabM_V5,consumption_mwh,74123.0,54182.25
+2026-06-01,DPDC,Banglabazar,TabM_V5,consumption_mwh,16207.0,14961.205078125
+2026-06-01,DPDC,Jigatola,TabM_V5,consumption_mwh,29614.0,24687.033203125
+2026-06-01,DPDC,Mugdapara,TabM_V5,consumption_mwh,21079.0,17029.65234375
+2026-06-01,DPDC,Narayanganj (West),TabM_V5,consumption_mwh,28698.0,27730.48828125
+2026-06-01,DPDC,Narinda,TabM_V5,consumption_mwh,14721.0,13102.2880859375
+2026-06-01,DPDC,Postogola,TabM_V5,consumption_mwh,15421.0,14358.3896484375
+2021-01-01,DPDC,Azimpur,TabM_V5,system_loss_percent,4.56,3.2062344551086426
+2021-01-01,DPDC,Bashaboo,TabM_V5,system_loss_percent,9.53,3.2548489570617676
+2021-01-01,DPDC,Jurain,TabM_V5,system_loss_percent,8.42,6.391883850097656
+2021-01-01,DPDC,Kazla,TabM_V5,system_loss_percent,4.47,3.6248228549957275
+2021-01-01,DPDC,Matuail,TabM_V5,system_loss_percent,4.84,6.91726016998291
+2021-01-01,DPDC,Narayanganj (East),TabM_V5,system_loss_percent,5.81,6.78259801864624
+2021-03-01,DPDC,Banglabazar,TabM_V5,system_loss_percent,3.42,7.213312149047852
+2021-03-01,DPDC,Demra,TabM_V5,system_loss_percent,12.22,9.11614990234375
+2021-03-01,DPDC,Ramna,TabM_V5,system_loss_percent,2.35,4.018679141998291
+2021-03-01,DPDC,Shamoli,TabM_V5,system_loss_percent,7.59,6.7487664222717285
+2021-03-01,DPDC,Sitalakhya,TabM_V5,system_loss_percent,6.33,4.696464538574219
+2021-03-01,DPDC,Tejgaon,TabM_V5,system_loss_percent,9.17,6.82411003112793
+2021-04-01,DPDC,Banasree,TabM_V5,system_loss_percent,7.44,7.231997489929199
+2021-04-01,DPDC,Demra,TabM_V5,system_loss_percent,13.74,10.316402435302734
+2021-04-01,DPDC,Kazla,TabM_V5,system_loss_percent,7.37,6.729856967926025
+2021-04-01,DPDC,Lalbag,TabM_V5,system_loss_percent,4.75,5.974248886108398
+2021-04-01,DPDC,Mogbazar,TabM_V5,system_loss_percent,7.51,6.049211502075195
+2021-04-01,DPDC,Ramna,TabM_V5,system_loss_percent,5.83,5.010140419006348
+2021-04-01,DPDC,Shyampur,TabM_V5,system_loss_percent,5.24,4.870981216430664
+2021-05-01,DPDC,Banglabazar,TabM_V5,system_loss_percent,6.3,7.472770690917969
+2021-05-01,DPDC,Demra,TabM_V5,system_loss_percent,5.45,9.42529582977295
+2021-05-01,DPDC,Fatulla,TabM_V5,system_loss_percent,4.17,6.538196563720703
+2021-05-01,DPDC,Jigatola,TabM_V5,system_loss_percent,2.03,5.215612888336182
+2021-05-01,DPDC,Khilgaon,TabM_V5,system_loss_percent,7.14,6.442471981048584
+2021-05-01,DPDC,Lalbag,TabM_V5,system_loss_percent,3.9,5.2035698890686035
+2021-05-01,DPDC,Matuail,TabM_V5,system_loss_percent,9.79,9.195781707763672
+2021-05-01,DPDC,Swamibag,TabM_V5,system_loss_percent,9.78,8.92651653289795
+2021-06-01,DPDC,Kazla,TabM_V5,system_loss_percent,5.06,7.065898418426514
+2021-06-01,DPDC,Narinda,TabM_V5,system_loss_percent,2.24,9.055253982543945
+2021-06-01,DPDC,Rajarbag,TabM_V5,system_loss_percent,3.49,7.060528755187988
+2021-06-01,DPDC,Sitalakhya,TabM_V5,system_loss_percent,9.98,5.755548000335693
+2021-07-01,DPDC,Dhanmondi,TabM_V5,system_loss_percent,7.85,5.8782830238342285
+2021-07-01,DPDC,Fatulla,TabM_V5,system_loss_percent,5.32,6.059769630432129
+2021-07-01,DPDC,Jigatola,TabM_V5,system_loss_percent,6.57,4.799077987670898
+2021-07-01,DPDC,Motijheel,TabM_V5,system_loss_percent,2.17,3.941958427429199
+2021-07-01,DPDC,Rajarbag,TabM_V5,system_loss_percent,7.51,5.7535552978515625
+2021-08-01,DPDC,Banasree,TabM_V5,system_loss_percent,5.61,5.052033424377441
+2021-08-01,DPDC,Bangshal,TabM_V5,system_loss_percent,9.64,5.363276958465576
+2021-08-01,DPDC,Bashaboo,TabM_V5,system_loss_percent,3.74,4.526453018188477
+2021-08-01,DPDC,Dhanmondi,TabM_V5,system_loss_percent,7.37,5.36265230178833
+2021-08-01,DPDC,Fatulla,TabM_V5,system_loss_percent,8.97,5.351942539215088
+2021-09-01,DPDC,Khilgaon,TabM_V5,system_loss_percent,4.7,5.165582656860352
+2021-09-01,DPDC,Narayanganj (West),TabM_V5,system_loss_percent,6.57,8.324854850769043
+2021-09-01,DPDC,Postogola,TabM_V5,system_loss_percent,4.38,6.293190002441406
+2021-09-01,DPDC,Rajarbag,TabM_V5,system_loss_percent,3.91,4.666407108306885
+2021-09-01,DPDC,Siddhirganj,TabM_V5,system_loss_percent,8.36,6.934688568115234
+2021-10-01,DPDC,Maniknagar,TabM_V5,system_loss_percent,12.22,6.532627582550049
+2021-10-01,DPDC,Narinda,TabM_V5,system_loss_percent,4.02,5.520169258117676
+2021-11-01,DPDC,Bashaboo,TabM_V5,system_loss_percent,3.03,2.9971861839294434
+2021-11-01,DPDC,Kazla,TabM_V5,system_loss_percent,3.48,3.3544461727142334
+2021-11-01,DPDC,Narayanganj (West),TabM_V5,system_loss_percent,5.75,6.857261657714844
+2021-11-01,DPDC,Shyampur,TabM_V5,system_loss_percent,0.67,1.5731048583984375
+2021-11-01,DPDC,Tejgaon,TabM_V5,system_loss_percent,3.65,4.469189167022705
+2021-12-01,DPDC,Adabor,TabM_V5,system_loss_percent,5.47,4.996127605438232
+2021-12-01,DPDC,Banasree,TabM_V5,system_loss_percent,-1.51,3.6073787212371826
+2021-12-01,DPDC,Lalbag,TabM_V5,system_loss_percent,1.58,2.403041362762451
+2021-12-01,DPDC,Narinda,TabM_V5,system_loss_percent,4.95,5.037609577178955
+2021-12-01,DPDC,Rajarbag,TabM_V5,system_loss_percent,1.02,3.045955181121826
+2021-12-01,DPDC,Sher-e-Bangla Nagar,TabM_V5,system_loss_percent,4.25,2.7812161445617676
+2022-01-01,DPDC,Paribag,TabM_V5,system_loss_percent,2.0,3.5004045963287354
+2022-01-01,DPDC,Postogola,TabM_V5,system_loss_percent,3.95,5.1109819412231445
+2022-01-01,DPDC,Tejgaon,TabM_V5,system_loss_percent,2.59,4.667588710784912
+2022-10-01,DPDC,Banglabazar,TabM_V5,system_loss_percent,8.72,5.028388977050781
+2022-10-01,DPDC,Demra,TabM_V5,system_loss_percent,8.94,7.105702877044678
+2022-10-01,DPDC,Dhanmondi,TabM_V5,system_loss_percent,0.1,4.485410690307617
+2022-10-01,DPDC,Mogbazar,TabM_V5,system_loss_percent,3.22,3.2405364513397217
+2022-10-01,DPDC,Narayanganj (West),TabM_V5,system_loss_percent,6.2,6.838192939758301
+2022-10-01,DPDC,Narinda,TabM_V5,system_loss_percent,4.13,5.520169258117676
+2022-10-01,DPDC,Postogola,TabM_V5,system_loss_percent,5.2,4.862783432006836
+2022-10-01,DPDC,Tejgaon,TabM_V5,system_loss_percent,3.93,4.810190677642822
+2024-04-01,DPDC,Banasree,TabM_V5,system_loss_percent,1.46,7.231997489929199
+2024-04-01,DPDC,Fatulla,TabM_V5,system_loss_percent,7.85,7.139007091522217
+2024-04-01,DPDC,Kazla,TabM_V5,system_loss_percent,4.36,6.729856967926025
+2024-04-01,DPDC,Lalbag,TabM_V5,system_loss_percent,9.87,5.974248886108398
+2024-04-01,DPDC,Sher-e-Bangla Nagar,TabM_V5,system_loss_percent,7.84,6.317128658294678
+2024-06-01,DPDC,Azimpur,TabM_V5,system_loss_percent,9.91,6.896528244018555
+2024-06-01,DPDC,Bangshal,TabM_V5,system_loss_percent,12.19,7.618288040161133
+2024-06-01,DPDC,Fatulla,TabM_V5,system_loss_percent,13.24,7.202643394470215
+2024-06-01,DPDC,Motijheel,TabM_V5,system_loss_percent,2.15,4.762450695037842
+2024-06-01,DPDC,Narayanganj (West),TabM_V5,system_loss_percent,12.55,10.519882202148438
+2024-06-01,DPDC,Narinda,TabM_V5,system_loss_percent,3.76,9.055253982543945
+2024-08-01,DESCO,Dakshin Khan,TabM_V5,system_loss_percent,5.27,3.1548123359680176
+2024-08-01,DESCO,Tongi (Central),TabM_V5,system_loss_percent,7.66,6.718346118927002
+2024-12-01,DESCO,Monipur,TabM_V5,system_loss_percent,1.49,1.649911880493164
+2024-12-01,DESCO,Uttar Khan,TabM_V5,system_loss_percent,3.15,3.4977314472198486
+2025-07-01,DESCO,Dakshin Khan,TabM_V5,system_loss_percent,3.14,4.074560165405273
+2025-07-01,DPDC,Kamrangirchar,TabM_V5,system_loss_percent,3.45,6.841933250427246
+2025-07-01,DPDC,Khilgaon,TabM_V5,system_loss_percent,2.43,6.1710591316223145
+2025-07-01,DPDC,Narayanganj (East),TabM_V5,system_loss_percent,1.12,9.196346282958984
+2025-07-01,DPDC,Postogola,TabM_V5,system_loss_percent,2.25,7.313106536865234
+2025-07-01,DPDC,Ramna,TabM_V5,system_loss_percent,3.57,3.883511781692505
+2025-07-01,DPDC,Sitalakhya,TabM_V5,system_loss_percent,2.42,4.773073673248291
+2025-08-01,DESCO,Tongi (Central),TabM_V5,system_loss_percent,6.64,6.718346118927002
+2025-08-01,DPDC,Kakrail,TabM_V5,system_loss_percent,1.05,3.4144091606140137
+2025-08-01,DPDC,Motijheel,TabM_V5,system_loss_percent,3.19,3.1817708015441895
+2025-08-01,DPDC,Mugdapara,TabM_V5,system_loss_percent,8.78,5.556851863861084
+2025-08-01,DPDC,Rajarbag,TabM_V5,system_loss_percent,4.27,5.050088882446289
+2025-11-01,DESCO,Agargaon,TabM_V5,system_loss_percent,2.62,2.577277421951294
+2025-11-01,DESCO,Uttara (East),TabM_V5,system_loss_percent,1.32,1.3420100212097168
+2025-12-01,DESCO,Badda,TabM_V5,system_loss_percent,1.46,2.1944081783294678
+2025-12-01,DESCO,Kafrul,TabM_V5,system_loss_percent,6.97,5.566603183746338
+2025-12-01,DESCO,Monipur,TabM_V5,system_loss_percent,1.38,1.649911880493164
+2025-12-01,DESCO,Tongi (Central),TabM_V5,system_loss_percent,5.93,5.110307216644287
+2025-12-01,DESCO,Uttara (East),TabM_V5,system_loss_percent,1.28,1.271456241607666
+2026-05-01,DPDC,Azimpur,TabM_V5,system_loss_percent,7.69,5.768816947937012
+2026-05-01,DPDC,Bangshal,TabM_V5,system_loss_percent,4.59,6.562117099761963
+2026-05-01,DPDC,Matuail,TabM_V5,system_loss_percent,8.92,9.195781707763672
+2026-05-01,DPDC,Sher-e-Bangla Nagar,TabM_V5,system_loss_percent,8.85,5.473471164703369
+2026-05-01,DPDC,Sitalakhya,TabM_V5,system_loss_percent,1.57,4.94198751449585
+2026-06-01,DPDC,Banglabazar,TabM_V5,system_loss_percent,9.62,8.606607437133789
+2026-06-01,DPDC,Jigatola,TabM_V5,system_loss_percent,5.26,5.889930248260498
+2026-06-01,DPDC,Mugdapara,TabM_V5,system_loss_percent,9.72,6.96872615814209
+2026-06-01,DPDC,Narayanganj (West),TabM_V5,system_loss_percent,9.92,10.519882202148438
+2026-06-01,DPDC,Narinda,TabM_V5,system_loss_percent,7.6,9.055253982543945
+2026-06-01,DPDC,Postogola,TabM_V5,system_loss_percent,9.82,8.893781661987305

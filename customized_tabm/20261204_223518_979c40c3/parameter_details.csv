@@ -1,0 +1,129 @@
+Parameter,Shape,Count,Trainable,Dtype,Bytes,Model,Target
+backbone.blocks.0.0.weight,"(256, 73)",18688,True,torch.float32,74752,Original_TabM,consumption_mwh
+backbone.blocks.0.0.r,"(16, 73)",1168,True,torch.float32,4672,Original_TabM,consumption_mwh
+backbone.blocks.0.0.s,"(16, 256)",4096,True,torch.float32,16384,Original_TabM,consumption_mwh
+backbone.blocks.0.0.bias,"(16, 256)",4096,True,torch.float32,16384,Original_TabM,consumption_mwh
+backbone.blocks.1.0.weight,"(256, 256)",65536,True,torch.float32,262144,Original_TabM,consumption_mwh
+backbone.blocks.1.0.r,"(16, 256)",4096,True,torch.float32,16384,Original_TabM,consumption_mwh
+backbone.blocks.1.0.s,"(16, 256)",4096,True,torch.float32,16384,Original_TabM,consumption_mwh
+backbone.blocks.1.0.bias,"(16, 256)",4096,True,torch.float32,16384,Original_TabM,consumption_mwh
+backbone.blocks.2.0.weight,"(256, 256)",65536,True,torch.float32,262144,Original_TabM,consumption_mwh
+backbone.blocks.2.0.r,"(16, 256)",4096,True,torch.float32,16384,Original_TabM,consumption_mwh
+backbone.blocks.2.0.s,"(16, 256)",4096,True,torch.float32,16384,Original_TabM,consumption_mwh
+backbone.blocks.2.0.bias,"(16, 256)",4096,True,torch.float32,16384,Original_TabM,consumption_mwh
+output.weight,"(16, 256, 1)",4096,True,torch.float32,16384,Original_TabM,consumption_mwh
+output.bias,"(16, 1)",16,True,torch.float32,64,Original_TabM,consumption_mwh
+backbone.blocks.0.0.weight,"(256, 73)",18688,True,torch.float32,74752,Original_TabM,system_loss_percent
+backbone.blocks.0.0.r,"(16, 73)",1168,True,torch.float32,4672,Original_TabM,system_loss_percent
+backbone.blocks.0.0.s,"(16, 256)",4096,True,torch.float32,16384,Original_TabM,system_loss_percent
+backbone.blocks.0.0.bias,"(16, 256)",4096,True,torch.float32,16384,Original_TabM,system_loss_percent
+backbone.blocks.1.0.weight,"(256, 256)",65536,True,torch.float32,262144,Original_TabM,system_loss_percent
+backbone.blocks.1.0.r,"(16, 256)",4096,True,torch.float32,16384,Original_TabM,system_loss_percent
+backbone.blocks.1.0.s,"(16, 256)",4096,True,torch.float32,16384,Original_TabM,system_loss_percent
+backbone.blocks.1.0.bias,"(16, 256)",4096,True,torch.float32,16384,Original_TabM,system_loss_percent
+backbone.blocks.2.0.weight,"(256, 256)",65536,True,torch.float32,262144,Original_TabM,system_loss_percent
+backbone.blocks.2.0.r,"(16, 256)",4096,True,torch.float32,16384,Original_TabM,system_loss_percent
+backbone.blocks.2.0.s,"(16, 256)",4096,True,torch.float32,16384,Original_TabM,system_loss_percent
+backbone.blocks.2.0.bias,"(16, 256)",4096,True,torch.float32,16384,Original_TabM,system_loss_percent
+output.weight,"(16, 256, 1)",4096,True,torch.float32,16384,Original_TabM,system_loss_percent
+output.bias,"(16, 1)",16,True,torch.float32,64,Original_TabM,system_loss_percent
+backbone.blocks.0.0.weight,"(128, 73)",9344,True,torch.float32,37376,TabM_V1,consumption_mwh
+backbone.blocks.0.0.r,"(16, 73)",1168,True,torch.float32,4672,TabM_V1,consumption_mwh
+backbone.blocks.0.0.s,"(16, 128)",2048,True,torch.float32,8192,TabM_V1,consumption_mwh
+backbone.blocks.0.0.bias,"(16, 128)",2048,True,torch.float32,8192,TabM_V1,consumption_mwh
+backbone.blocks.1.0.weight,"(128, 128)",16384,True,torch.float32,65536,TabM_V1,consumption_mwh
+backbone.blocks.1.0.r,"(16, 128)",2048,True,torch.float32,8192,TabM_V1,consumption_mwh
+backbone.blocks.1.0.s,"(16, 128)",2048,True,torch.float32,8192,TabM_V1,consumption_mwh
+backbone.blocks.1.0.bias,"(16, 128)",2048,True,torch.float32,8192,TabM_V1,consumption_mwh
+backbone.blocks.2.0.weight,"(128, 128)",16384,True,torch.float32,65536,TabM_V1,consumption_mwh
+backbone.blocks.2.0.r,"(16, 128)",2048,True,torch.float32,8192,TabM_V1,consumption_mwh
+backbone.blocks.2.0.s,"(16, 128)",2048,True,torch.float32,8192,TabM_V1,consumption_mwh
+backbone.blocks.2.0.bias,"(16, 128)",2048,True,torch.float32,8192,TabM_V1,consumption_mwh
+output.weight,"(16, 128, 1)",2048,True,torch.float32,8192,TabM_V1,consumption_mwh
+output.bias,"(16, 1)",16,True,torch.float32,64,TabM_V1,consumption_mwh
+backbone.blocks.0.0.weight,"(128, 73)",9344,True,torch.float32,37376,TabM_V1,system_loss_percent
+backbone.blocks.0.0.r,"(16, 73)",1168,True,torch.float32,4672,TabM_V1,system_loss_percent
+backbone.blocks.0.0.s,"(16, 128)",2048,True,torch.float32,8192,TabM_V1,system_loss_percent
+backbone.blocks.0.0.bias,"(16, 128)",2048,True,torch.float32,8192,TabM_V1,system_loss_percent
+backbone.blocks.1.0.weight,"(128, 128)",16384,True,torch.float32,65536,TabM_V1,system_loss_percent
+backbone.blocks.1.0.r,"(16, 128)",2048,True,torch.float32,8192,TabM_V1,system_loss_percent
+backbone.blocks.1.0.s,"(16, 128)",2048,True,torch.float32,8192,TabM_V1,system_loss_percent
+backbone.blocks.1.0.bias,"(16, 128)",2048,True,torch.float32,8192,TabM_V1,system_loss_percent
+backbone.blocks.2.0.weight,"(128, 128)",16384,True,torch.float32,65536,TabM_V1,system_loss_percent
+backbone.blocks.2.0.r,"(16, 128)",2048,True,torch.float32,8192,TabM_V1,system_loss_percent
+backbone.blocks.2.0.s,"(16, 128)",2048,True,torch.float32,8192,TabM_V1,system_loss_percent
+backbone.blocks.2.0.bias,"(16, 128)",2048,True,torch.float32,8192,TabM_V1,system_loss_percent
+output.weight,"(16, 128, 1)",2048,True,torch.float32,8192,TabM_V1,system_loss_percent
+output.bias,"(16, 1)",16,True,torch.float32,64,TabM_V1,system_loss_percent
+backbone.blocks.0.0.weight,"(128, 73)",9344,True,torch.float32,37376,TabM_V2,consumption_mwh
+backbone.blocks.0.0.r,"(16, 73)",1168,True,torch.float32,4672,TabM_V2,consumption_mwh
+backbone.blocks.0.0.s,"(16, 128)",2048,True,torch.float32,8192,TabM_V2,consumption_mwh
+backbone.blocks.0.0.bias,"(16, 128)",2048,True,torch.float32,8192,TabM_V2,consumption_mwh
+backbone.blocks.1.0.weight,"(128, 128)",16384,True,torch.float32,65536,TabM_V2,consumption_mwh
+backbone.blocks.1.0.r,"(16, 128)",2048,True,torch.float32,8192,TabM_V2,consumption_mwh
+backbone.blocks.1.0.s,"(16, 128)",2048,True,torch.float32,8192,TabM_V2,consumption_mwh
+backbone.blocks.1.0.bias,"(16, 128)",2048,True,torch.float32,8192,TabM_V2,consumption_mwh
+output.weight,"(16, 128, 1)",2048,True,torch.float32,8192,TabM_V2,consumption_mwh
+output.bias,"(16, 1)",16,True,torch.float32,64,TabM_V2,consumption_mwh
+backbone.blocks.0.0.weight,"(128, 73)",9344,True,torch.float32,37376,TabM_V2,system_loss_percent
+backbone.blocks.0.0.r,"(16, 73)",1168,True,torch.float32,4672,TabM_V2,system_loss_percent
+backbone.blocks.0.0.s,"(16, 128)",2048,True,torch.float32,8192,TabM_V2,system_loss_percent
+backbone.blocks.0.0.bias,"(16, 128)",2048,True,torch.float32,8192,TabM_V2,system_loss_percent
+backbone.blocks.1.0.weight,"(128, 128)",16384,True,torch.float32,65536,TabM_V2,system_loss_percent
+backbone.blocks.1.0.r,"(16, 128)",2048,True,torch.float32,8192,TabM_V2,system_loss_percent
+backbone.blocks.1.0.s,"(16, 128)",2048,True,torch.float32,8192,TabM_V2,system_loss_percent
+backbone.blocks.1.0.bias,"(16, 128)",2048,True,torch.float32,8192,TabM_V2,system_loss_percent
+output.weight,"(16, 128, 1)",2048,True,torch.float32,8192,TabM_V2,system_loss_percent
+output.bias,"(16, 1)",16,True,torch.float32,64,TabM_V2,system_loss_percent
+backbone.blocks.0.0.weight,"(128, 73)",9344,True,torch.float32,37376,TabM_V3,consumption_mwh
+backbone.blocks.0.0.r,"(8, 73)",584,True,torch.float32,2336,TabM_V3,consumption_mwh
+backbone.blocks.0.0.s,"(8, 128)",1024,True,torch.float32,4096,TabM_V3,consumption_mwh
+backbone.blocks.0.0.bias,"(8, 128)",1024,True,torch.float32,4096,TabM_V3,consumption_mwh
+backbone.blocks.1.0.weight,"(128, 128)",16384,True,torch.float32,65536,TabM_V3,consumption_mwh
+backbone.blocks.1.0.r,"(8, 128)",1024,True,torch.float32,4096,TabM_V3,consumption_mwh
+backbone.blocks.1.0.s,"(8, 128)",1024,True,torch.float32,4096,TabM_V3,consumption_mwh
+backbone.blocks.1.0.bias,"(8, 128)",1024,True,torch.float32,4096,TabM_V3,consumption_mwh
+output.weight,"(8, 128, 1)",1024,True,torch.float32,4096,TabM_V3,consumption_mwh
+output.bias,"(8, 1)",8,True,torch.float32,32,TabM_V3,consumption_mwh
+backbone.blocks.0.0.weight,"(128, 73)",9344,True,torch.float32,37376,TabM_V3,system_loss_percent
+backbone.blocks.0.0.r,"(8, 73)",584,True,torch.float32,2336,TabM_V3,system_loss_percent
+backbone.blocks.0.0.s,"(8, 128)",1024,True,torch.float32,4096,TabM_V3,system_loss_percent
+backbone.blocks.0.0.bias,"(8, 128)",1024,True,torch.float32,4096,TabM_V3,system_loss_percent
+backbone.blocks.1.0.weight,"(128, 128)",16384,True,torch.float32,65536,TabM_V3,system_loss_percent
+backbone.blocks.1.0.r,"(8, 128)",1024,True,torch.float32,4096,TabM_V3,system_loss_percent
+backbone.blocks.1.0.s,"(8, 128)",1024,True,torch.float32,4096,TabM_V3,system_loss_percent
+backbone.blocks.1.0.bias,"(8, 128)",1024,True,torch.float32,4096,TabM_V3,system_loss_percent
+output.weight,"(8, 128, 1)",1024,True,torch.float32,4096,TabM_V3,system_loss_percent
+output.bias,"(8, 1)",8,True,torch.float32,32,TabM_V3,system_loss_percent
+backbone.blocks.0.0.weight,"(64, 73)",4672,True,torch.float32,18688,TabM_V4,consumption_mwh
+backbone.blocks.0.0.r,"(8, 73)",584,True,torch.float32,2336,TabM_V4,consumption_mwh
+backbone.blocks.0.0.s,"(8, 64)",512,True,torch.float32,2048,TabM_V4,consumption_mwh
+backbone.blocks.0.0.bias,"(8, 64)",512,True,torch.float32,2048,TabM_V4,consumption_mwh
+backbone.blocks.1.0.weight,"(64, 64)",4096,True,torch.float32,16384,TabM_V4,consumption_mwh
+backbone.blocks.1.0.r,"(8, 64)",512,True,torch.float32,2048,TabM_V4,consumption_mwh
+backbone.blocks.1.0.s,"(8, 64)",512,True,torch.float32,2048,TabM_V4,consumption_mwh
+backbone.blocks.1.0.bias,"(8, 64)",512,True,torch.float32,2048,TabM_V4,consumption_mwh
+output.weight,"(8, 64, 1)",512,True,torch.float32,2048,TabM_V4,consumption_mwh
+output.bias,"(8, 1)",8,True,torch.float32,32,TabM_V4,consumption_mwh
+backbone.blocks.0.0.weight,"(64, 73)",4672,True,torch.float32,18688,TabM_V4,system_loss_percent
+backbone.blocks.0.0.r,"(8, 73)",584,True,torch.float32,2336,TabM_V4,system_loss_percent
+backbone.blocks.0.0.s,"(8, 64)",512,True,torch.float32,2048,TabM_V4,system_loss_percent
+backbone.blocks.0.0.bias,"(8, 64)",512,True,torch.float32,2048,TabM_V4,system_loss_percent
+backbone.blocks.1.0.weight,"(64, 64)",4096,True,torch.float32,16384,TabM_V4,system_loss_percent
+backbone.blocks.1.0.r,"(8, 64)",512,True,torch.float32,2048,TabM_V4,system_loss_percent
+backbone.blocks.1.0.s,"(8, 64)",512,True,torch.float32,2048,TabM_V4,system_loss_percent
+backbone.blocks.1.0.bias,"(8, 64)",512,True,torch.float32,2048,TabM_V4,system_loss_percent
+output.weight,"(8, 64, 1)",512,True,torch.float32,2048,TabM_V4,system_loss_percent
+output.bias,"(8, 1)",8,True,torch.float32,32,TabM_V4,system_loss_percent
+backbone.blocks.0.0.weight,"(64, 73)",4672,True,torch.float32,18688,TabM_V5,consumption_mwh
+backbone.blocks.0.0.r,"(8, 73)",584,True,torch.float32,2336,TabM_V5,consumption_mwh
+backbone.blocks.0.0.s,"(8, 64)",512,True,torch.float32,2048,TabM_V5,consumption_mwh
+backbone.blocks.0.0.bias,"(8, 64)",512,True,torch.float32,2048,TabM_V5,consumption_mwh
+output.weight,"(8, 64, 1)",512,True,torch.float32,2048,TabM_V5,consumption_mwh
+output.bias,"(8, 1)",8,True,torch.float32,32,TabM_V5,consumption_mwh
+backbone.blocks.0.0.weight,"(64, 73)",4672,True,torch.float32,18688,TabM_V5,system_loss_percent
+backbone.blocks.0.0.r,"(8, 73)",584,True,torch.float32,2336,TabM_V5,system_loss_percent
+backbone.blocks.0.0.s,"(8, 64)",512,True,torch.float32,2048,TabM_V5,system_loss_percent
+backbone.blocks.0.0.bias,"(8, 64)",512,True,torch.float32,2048,TabM_V5,system_loss_percent
+output.weight,"(8, 64, 1)",512,True,torch.float32,2048,TabM_V5,system_loss_percent
+output.bias,"(8, 1)",8,True,torch.float32,32,TabM_V5,system_loss_percent
