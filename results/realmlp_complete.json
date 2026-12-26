@@ -1,0 +1,9 @@
+{
+  "manifest_sha256": "45838a7edbd1338967c8f9e8e9be6bb841d9b1c9ba58f661bb02e33293e6b7d4",
+  "artifacts": {
+    "checkpoints/realmlp_consumption_mwh.joblib": "e1cc6fd88c047f05d9c5d3dd819727f738d70400d7d9167520c223f637fc0765",
+    "checkpoints/realmlp_system_loss_percent.joblib": "70817ebe06390b7c9d14d426e3151a4d92e6d638645df8112b1dee91b80e0e61",
+    "results/realmlp_validation.csv": "80e6f45f2ff8a15d5611a752b1935022491e73278efefea42fed994bc32f4809",
+    "results/realmlp_validation_metrics.csv": "a79d1c08f3c59257abf07d89911ed156c89c1df3cd3349e3560caa376f4d6d56"
+  }
+}

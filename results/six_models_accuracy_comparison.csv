@@ -1,0 +1,13 @@
+Model,Target,Tolerance,Total_Predictions,Correct_Predictions,Accuracy (%)
+Fine-tuned TabICLv2,consumption_mwh,Within 10%,115,63,54.78260869565217
+Fine-tuned TabICLv2,system_loss_percent,Within 1 percentage point,115,40,34.78260869565217
+TabPFN 3.5,consumption_mwh,Within 10%,115,65,56.52173913043478
+TabPFN 3.5,system_loss_percent,Within 1 percentage point,115,39,33.91304347826087
+TabICLv2,consumption_mwh,Within 10%,115,57,49.56521739130435
+TabICLv2,system_loss_percent,Within 1 percentage point,115,34,29.565217391304348
+TabPFN 3.5-Fast,consumption_mwh,Within 10%,115,64,55.65217391304348
+TabPFN 3.5-Fast,system_loss_percent,Within 1 percentage point,115,45,39.130434782608695
+TabM,consumption_mwh,Within 10%,115,69,60.0
+TabM,system_loss_percent,Within 1 percentage point,115,44,38.26086956521739
+RealMLP,consumption_mwh,Within 10%,115,66,57.391304347826086
+RealMLP,system_loss_percent,Within 1 percentage point,115,42,36.52173913043478

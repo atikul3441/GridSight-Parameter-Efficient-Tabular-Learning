@@ -1,0 +1,231 @@
+date,utility,division,model,training_mode,split,target,actual,predicted
+2021-01-01,DPDC,Azimpur,TabM,Training from scratch,Validation,consumption_mwh,10319.0,11006.5
+2021-01-01,DPDC,Bashaboo,TabM,Training from scratch,Validation,consumption_mwh,6751.0,8074.892578125
+2021-01-01,DPDC,Jurain,TabM,Training from scratch,Validation,consumption_mwh,19858.0,18713.697265625
+2021-01-01,DPDC,Kazla,TabM,Training from scratch,Validation,consumption_mwh,25765.0,25344.75
+2021-01-01,DPDC,Matuail,TabM,Training from scratch,Validation,consumption_mwh,13534.0,12549.59765625
+2021-01-01,DPDC,Narayanganj (East),TabM,Training from scratch,Validation,consumption_mwh,21975.0,21094.978515625
+2021-03-01,DPDC,Banglabazar,TabM,Training from scratch,Validation,consumption_mwh,14850.0,13465.4228515625
+2021-03-01,DPDC,Demra,TabM,Training from scratch,Validation,consumption_mwh,17608.0,18837.375
+2021-03-01,DPDC,Ramna,TabM,Training from scratch,Validation,consumption_mwh,21674.0,21235.578125
+2021-03-01,DPDC,Shamoli,TabM,Training from scratch,Validation,consumption_mwh,14082.0,14391.6416015625
+2021-03-01,DPDC,Sitalakhya,TabM,Training from scratch,Validation,consumption_mwh,55936.0,54551.84765625
+2021-03-01,DPDC,Tejgaon,TabM,Training from scratch,Validation,consumption_mwh,26512.0,28110.279296875
+2021-04-01,DPDC,Banasree,TabM,Training from scratch,Validation,consumption_mwh,19225.0,22019.4296875
+2021-04-01,DPDC,Demra,TabM,Training from scratch,Validation,consumption_mwh,18573.0,20280.193359375
+2021-04-01,DPDC,Kazla,TabM,Training from scratch,Validation,consumption_mwh,30619.0,33305.12109375
+2021-04-01,DPDC,Lalbag,TabM,Training from scratch,Validation,consumption_mwh,31456.0,34709.765625
+2021-04-01,DPDC,Mogbazar,TabM,Training from scratch,Validation,consumption_mwh,17076.0,16872.8828125
+2021-04-01,DPDC,Ramna,TabM,Training from scratch,Validation,consumption_mwh,18718.0,22995.119140625
+2021-04-01,DPDC,Shyampur,TabM,Training from scratch,Validation,consumption_mwh,73625.0,65860.96875
+2021-05-01,DPDC,Banglabazar,TabM,Training from scratch,Validation,consumption_mwh,13698.0,14659.630859375
+2021-05-01,DPDC,Demra,TabM,Training from scratch,Validation,consumption_mwh,19589.0,20315.517578125
+2021-05-01,DPDC,Fatulla,TabM,Training from scratch,Validation,consumption_mwh,29124.0,35100.86328125
+2021-05-01,DPDC,Jigatola,TabM,Training from scratch,Validation,consumption_mwh,24460.0,23745.34765625
+2021-05-01,DPDC,Khilgaon,TabM,Training from scratch,Validation,consumption_mwh,13251.0,14801.13671875
+2021-05-01,DPDC,Lalbag,TabM,Training from scratch,Validation,consumption_mwh,25258.0,34661.34375
+2021-05-01,DPDC,Matuail,TabM,Training from scratch,Validation,consumption_mwh,17646.0,19421.111328125
+2021-05-01,DPDC,Swamibag,TabM,Training from scratch,Validation,consumption_mwh,12323.0,13849.3876953125
+2021-06-01,DPDC,Kazla,TabM,Training from scratch,Validation,consumption_mwh,29533.0,34577.89453125
+2021-06-01,DPDC,Narinda,TabM,Training from scratch,Validation,consumption_mwh,12673.0,14048.5517578125
+2021-06-01,DPDC,Rajarbag,TabM,Training from scratch,Validation,consumption_mwh,14937.0,16987.0390625
+2021-06-01,DPDC,Sitalakhya,TabM,Training from scratch,Validation,consumption_mwh,46707.0,56854.671875
+2021-07-01,DPDC,Dhanmondi,TabM,Training from scratch,Validation,consumption_mwh,19301.0,21880.62890625
+2021-07-01,DPDC,Fatulla,TabM,Training from scratch,Validation,consumption_mwh,25169.0,35974.9375
+2021-07-01,DPDC,Jigatola,TabM,Training from scratch,Validation,consumption_mwh,21837.0,25750.50390625
+2021-07-01,DPDC,Motijheel,TabM,Training from scratch,Validation,consumption_mwh,17124.0,21576.53125
+2021-07-01,DPDC,Rajarbag,TabM,Training from scratch,Validation,consumption_mwh,14755.0,17752.12890625
+2021-08-01,DPDC,Banasree,TabM,Training from scratch,Validation,consumption_mwh,20236.0,23762.80078125
+2021-08-01,DPDC,Bangshal,TabM,Training from scratch,Validation,consumption_mwh,16746.0,17647.109375
+2021-08-01,DPDC,Bashaboo,TabM,Training from scratch,Validation,consumption_mwh,13079.0,14008.060546875
+2021-08-01,DPDC,Dhanmondi,TabM,Training from scratch,Validation,consumption_mwh,20478.0,21242.03125
+2021-08-01,DPDC,Fatulla,TabM,Training from scratch,Validation,consumption_mwh,31362.0,36253.640625
+2021-09-01,DPDC,Khilgaon,TabM,Training from scratch,Validation,consumption_mwh,14532.0,15369.203125
+2021-09-01,DPDC,Narayanganj (West),TabM,Training from scratch,Validation,consumption_mwh,29365.0,28685.556640625
+2021-09-01,DPDC,Postogola,TabM,Training from scratch,Validation,consumption_mwh,15326.0,14994.970703125
+2021-09-01,DPDC,Rajarbag,TabM,Training from scratch,Validation,consumption_mwh,16809.0,16368.11328125
+2021-09-01,DPDC,Siddhirganj,TabM,Training from scratch,Validation,consumption_mwh,43999.0,40697.8125
+2021-10-01,DPDC,Maniknagar,TabM,Training from scratch,Validation,consumption_mwh,16873.0,15962.765625
+2021-10-01,DPDC,Narinda,TabM,Training from scratch,Validation,consumption_mwh,13816.0,13011.1943359375
+2021-11-01,DPDC,Bashaboo,TabM,Training from scratch,Validation,consumption_mwh,9176.0,11262.7060546875
+2021-11-01,DPDC,Kazla,TabM,Training from scratch,Validation,consumption_mwh,31327.0,30852.712890625
+2021-11-01,DPDC,Narayanganj (West),TabM,Training from scratch,Validation,consumption_mwh,24033.0,24878.7109375
+2021-11-01,DPDC,Shyampur,TabM,Training from scratch,Validation,consumption_mwh,67851.0,63645.2421875
+2021-11-01,DPDC,Tejgaon,TabM,Training from scratch,Validation,consumption_mwh,22927.0,26220.13671875
+2021-12-01,DPDC,Adabor,TabM,Training from scratch,Validation,consumption_mwh,16944.0,21109.552734375
+2021-12-01,DPDC,Banasree,TabM,Training from scratch,Validation,consumption_mwh,12563.0,14690.578125
+2021-12-01,DPDC,Lalbag,TabM,Training from scratch,Validation,consumption_mwh,29978.0,26892.625
+2021-12-01,DPDC,Narinda,TabM,Training from scratch,Validation,consumption_mwh,8266.0,9141.65234375
+2021-12-01,DPDC,Rajarbag,TabM,Training from scratch,Validation,consumption_mwh,10016.0,10763.205078125
+2021-12-01,DPDC,Sher-e-Bangla Nagar,TabM,Training from scratch,Validation,consumption_mwh,14314.0,13878.16015625
+2022-01-01,DPDC,Paribag,TabM,Training from scratch,Validation,consumption_mwh,18598.0,20440.9921875
+2022-01-01,DPDC,Postogola,TabM,Training from scratch,Validation,consumption_mwh,9178.0,9108.83984375
+2022-01-01,DPDC,Tejgaon,TabM,Training from scratch,Validation,consumption_mwh,19370.0,21111.498046875
+2022-10-01,DPDC,Banglabazar,TabM,Training from scratch,Validation,consumption_mwh,13765.0,13788.310546875
+2022-10-01,DPDC,Demra,TabM,Training from scratch,Validation,consumption_mwh,17862.0,19460.45703125
+2022-10-01,DPDC,Dhanmondi,TabM,Training from scratch,Validation,consumption_mwh,20131.0,19097.5703125
+2022-10-01,DPDC,Mogbazar,TabM,Training from scratch,Validation,consumption_mwh,16686.0,15897.59375
+2022-10-01,DPDC,Narayanganj (West),TabM,Training from scratch,Validation,consumption_mwh,26890.0,27644.25
+2022-10-01,DPDC,Narinda,TabM,Training from scratch,Validation,consumption_mwh,12324.0,13011.1943359375
+2022-10-01,DPDC,Postogola,TabM,Training from scratch,Validation,consumption_mwh,13777.0,14113.6201171875
+2022-10-01,DPDC,Tejgaon,TabM,Training from scratch,Validation,consumption_mwh,27243.0,28842.9296875
+2024-04-01,DPDC,Banasree,TabM,Training from scratch,Validation,consumption_mwh,26076.0,22019.4296875
+2024-04-01,DPDC,Fatulla,TabM,Training from scratch,Validation,consumption_mwh,29099.0,34480.9921875
+2024-04-01,DPDC,Kazla,TabM,Training from scratch,Validation,consumption_mwh,33512.0,33305.12109375
+2024-04-01,DPDC,Lalbag,TabM,Training from scratch,Validation,consumption_mwh,26719.0,34709.765625
+2024-04-01,DPDC,Sher-e-Bangla Nagar,TabM,Training from scratch,Validation,consumption_mwh,22644.0,19787.283203125
+2024-06-01,DPDC,Azimpur,TabM,Training from scratch,Validation,consumption_mwh,18227.0,18629.611328125
+2024-06-01,DPDC,Bangshal,TabM,Training from scratch,Validation,consumption_mwh,17162.0,17720.72265625
+2024-06-01,DPDC,Fatulla,TabM,Training from scratch,Validation,consumption_mwh,30305.0,35835.015625
+2024-06-01,DPDC,Motijheel,TabM,Training from scratch,Validation,consumption_mwh,22123.0,20979.283203125
+2024-06-01,DPDC,Narayanganj (West),TabM,Training from scratch,Validation,consumption_mwh,27005.0,28797.681640625
+2024-06-01,DPDC,Narinda,TabM,Training from scratch,Validation,consumption_mwh,14223.0,14048.55078125
+2024-08-01,DESCO,Dakshin Khan,TabM,Training from scratch,Validation,consumption_mwh,18157.0,19575.5859375
+2024-08-01,DESCO,Tongi (Central),TabM,Training from scratch,Validation,consumption_mwh,27578.0,29130.64453125
+2024-12-01,DESCO,Monipur,TabM,Training from scratch,Validation,consumption_mwh,14063.0,14496.9931640625
+2024-12-01,DESCO,Uttar Khan,TabM,Training from scratch,Validation,consumption_mwh,10135.0,10188.10546875
+2025-07-01,DESCO,Dakshin Khan,TabM,Training from scratch,Validation,consumption_mwh,20031.0,20633.0546875
+2025-07-01,DPDC,Kamrangirchar,TabM,Training from scratch,Validation,consumption_mwh,48204.0,37851.8046875
+2025-07-01,DPDC,Khilgaon,TabM,Training from scratch,Validation,consumption_mwh,17598.0,16668.412109375
+2025-07-01,DPDC,Narayanganj (East),TabM,Training from scratch,Validation,consumption_mwh,34703.0,30638.724609375
+2025-07-01,DPDC,Postogola,TabM,Training from scratch,Validation,consumption_mwh,16543.0,15862.423828125
+2025-07-01,DPDC,Ramna,TabM,Training from scratch,Validation,consumption_mwh,28258.0,24191.998046875
+2025-07-01,DPDC,Sitalakhya,TabM,Training from scratch,Validation,consumption_mwh,72022.0,57495.296875
+2025-08-01,DESCO,Tongi (Central),TabM,Training from scratch,Validation,consumption_mwh,28899.0,29130.64453125
+2025-08-01,DPDC,Kakrail,TabM,Training from scratch,Validation,consumption_mwh,27829.0,23269.974609375
+2025-08-01,DPDC,Motijheel,TabM,Training from scratch,Validation,consumption_mwh,25088.0,21011.662109375
+2025-08-01,DPDC,Mugdapara,TabM,Training from scratch,Validation,consumption_mwh,19947.0,16512.79296875
+2025-08-01,DPDC,Rajarbag,TabM,Training from scratch,Validation,consumption_mwh,19385.0,16852.21484375
+2025-11-01,DESCO,Agargaon,TabM,Training from scratch,Validation,consumption_mwh,14036.0,14135.6826171875
+2025-11-01,DESCO,Uttara (East),TabM,Training from scratch,Validation,consumption_mwh,32765.0,30500.5234375
+2025-12-01,DESCO,Badda,TabM,Training from scratch,Validation,consumption_mwh,19818.0,19503.486328125
+2025-12-01,DESCO,Kafrul,TabM,Training from scratch,Validation,consumption_mwh,17841.0,17488.42578125
+2025-12-01,DESCO,Monipur,TabM,Training from scratch,Validation,consumption_mwh,14735.0,14496.9931640625
+2025-12-01,DESCO,Tongi (Central),TabM,Training from scratch,Validation,consumption_mwh,23474.0,21657.51171875
+2025-12-01,DESCO,Uttara (East),TabM,Training from scratch,Validation,consumption_mwh,27117.0,25713.373046875
+2026-05-01,DPDC,Azimpur,TabM,Training from scratch,Validation,consumption_mwh,18524.0,17764.05078125
+2026-05-01,DPDC,Bangshal,TabM,Training from scratch,Validation,consumption_mwh,18784.0,16515.787109375
+2026-05-01,DPDC,Matuail,TabM,Training from scratch,Validation,consumption_mwh,25957.0,19421.111328125
+2026-05-01,DPDC,Sher-e-Bangla Nagar,TabM,Training from scratch,Validation,consumption_mwh,22207.0,19914.41796875
+2026-05-01,DPDC,Sitalakhya,TabM,Training from scratch,Validation,consumption_mwh,74123.0,54913.10546875
+2026-06-01,DPDC,Banglabazar,TabM,Training from scratch,Validation,consumption_mwh,16207.0,15132.916015625
+2026-06-01,DPDC,Jigatola,TabM,Training from scratch,Validation,consumption_mwh,29614.0,24683.92578125
+2026-06-01,DPDC,Mugdapara,TabM,Training from scratch,Validation,consumption_mwh,21079.0,16714.0234375
+2026-06-01,DPDC,Narayanganj (West),TabM,Training from scratch,Validation,consumption_mwh,28698.0,28797.681640625
+2026-06-01,DPDC,Narinda,TabM,Training from scratch,Validation,consumption_mwh,14721.0,14048.5517578125
+2026-06-01,DPDC,Postogola,TabM,Training from scratch,Validation,consumption_mwh,15421.0,15299.630859375
+2021-01-01,DPDC,Azimpur,TabM,Training from scratch,Validation,system_loss_percent,4.56,3.0997471809387207
+2021-01-01,DPDC,Bashaboo,TabM,Training from scratch,Validation,system_loss_percent,9.53,2.821021795272827
+2021-01-01,DPDC,Jurain,TabM,Training from scratch,Validation,system_loss_percent,8.42,7.111079216003418
+2021-01-01,DPDC,Kazla,TabM,Training from scratch,Validation,system_loss_percent,4.47,3.4752957820892334
+2021-01-01,DPDC,Matuail,TabM,Training from scratch,Validation,system_loss_percent,4.84,7.931920528411865
+2021-01-01,DPDC,Narayanganj (East),TabM,Training from scratch,Validation,system_loss_percent,5.81,7.942610740661621
+2021-03-01,DPDC,Banglabazar,TabM,Training from scratch,Validation,system_loss_percent,3.42,7.551521301269531
+2021-03-01,DPDC,Demra,TabM,Training from scratch,Validation,system_loss_percent,12.22,9.63266372680664
+2021-03-01,DPDC,Ramna,TabM,Training from scratch,Validation,system_loss_percent,2.35,3.9008450508117676
+2021-03-01,DPDC,Shamoli,TabM,Training from scratch,Validation,system_loss_percent,7.59,7.120908260345459
+2021-03-01,DPDC,Sitalakhya,TabM,Training from scratch,Validation,system_loss_percent,6.33,5.113794326782227
+2021-03-01,DPDC,Tejgaon,TabM,Training from scratch,Validation,system_loss_percent,9.17,6.718621730804443
+2021-04-01,DPDC,Banasree,TabM,Training from scratch,Validation,system_loss_percent,7.44,6.93649959564209
+2021-04-01,DPDC,Demra,TabM,Training from scratch,Validation,system_loss_percent,13.74,10.208110809326172
+2021-04-01,DPDC,Kazla,TabM,Training from scratch,Validation,system_loss_percent,7.37,6.545217514038086
+2021-04-01,DPDC,Lalbag,TabM,Training from scratch,Validation,system_loss_percent,4.75,5.934630870819092
+2021-04-01,DPDC,Mogbazar,TabM,Training from scratch,Validation,system_loss_percent,7.51,6.013058662414551
+2021-04-01,DPDC,Ramna,TabM,Training from scratch,Validation,system_loss_percent,5.83,4.455174446105957
+2021-04-01,DPDC,Shyampur,TabM,Training from scratch,Validation,system_loss_percent,5.24,4.259289264678955
+2021-05-01,DPDC,Banglabazar,TabM,Training from scratch,Validation,system_loss_percent,6.3,7.558231830596924
+2021-05-01,DPDC,Demra,TabM,Training from scratch,Validation,system_loss_percent,5.45,9.732667922973633
+2021-05-01,DPDC,Fatulla,TabM,Training from scratch,Validation,system_loss_percent,4.17,6.734287738800049
+2021-05-01,DPDC,Jigatola,TabM,Training from scratch,Validation,system_loss_percent,2.03,5.489415645599365
+2021-05-01,DPDC,Khilgaon,TabM,Training from scratch,Validation,system_loss_percent,7.14,6.264425754547119
+2021-05-01,DPDC,Lalbag,TabM,Training from scratch,Validation,system_loss_percent,3.9,5.492130279541016
+2021-05-01,DPDC,Matuail,TabM,Training from scratch,Validation,system_loss_percent,9.79,9.491861343383789
+2021-05-01,DPDC,Swamibag,TabM,Training from scratch,Validation,system_loss_percent,9.78,8.8658447265625
+2021-06-01,DPDC,Kazla,TabM,Training from scratch,Validation,system_loss_percent,5.06,7.976375579833984
+2021-06-01,DPDC,Narinda,TabM,Training from scratch,Validation,system_loss_percent,2.24,9.22026252746582
+2021-06-01,DPDC,Rajarbag,TabM,Training from scratch,Validation,system_loss_percent,3.49,7.736861705780029
+2021-06-01,DPDC,Sitalakhya,TabM,Training from scratch,Validation,system_loss_percent,9.98,6.221136093139648
+2021-07-01,DPDC,Dhanmondi,TabM,Training from scratch,Validation,system_loss_percent,7.85,4.955864906311035
+2021-07-01,DPDC,Fatulla,TabM,Training from scratch,Validation,system_loss_percent,5.32,5.633627414703369
+2021-07-01,DPDC,Jigatola,TabM,Training from scratch,Validation,system_loss_percent,6.57,4.221056938171387
+2021-07-01,DPDC,Motijheel,TabM,Training from scratch,Validation,system_loss_percent,2.17,2.9569144248962402
+2021-07-01,DPDC,Rajarbag,TabM,Training from scratch,Validation,system_loss_percent,7.51,5.091701507568359
+2021-08-01,DPDC,Banasree,TabM,Training from scratch,Validation,system_loss_percent,5.61,4.8016533851623535
+2021-08-01,DPDC,Bangshal,TabM,Training from scratch,Validation,system_loss_percent,9.64,5.174927711486816
+2021-08-01,DPDC,Bashaboo,TabM,Training from scratch,Validation,system_loss_percent,3.74,3.994753360748291
+2021-08-01,DPDC,Dhanmondi,TabM,Training from scratch,Validation,system_loss_percent,7.37,4.863606929779053
+2021-08-01,DPDC,Fatulla,TabM,Training from scratch,Validation,system_loss_percent,8.97,5.252291202545166
+2021-09-01,DPDC,Khilgaon,TabM,Training from scratch,Validation,system_loss_percent,4.7,4.682578086853027
+2021-09-01,DPDC,Narayanganj (West),TabM,Training from scratch,Validation,system_loss_percent,6.57,8.255264282226562
+2021-09-01,DPDC,Postogola,TabM,Training from scratch,Validation,system_loss_percent,4.38,5.392045497894287
+2021-09-01,DPDC,Rajarbag,TabM,Training from scratch,Validation,system_loss_percent,3.91,4.263680934906006
+2021-09-01,DPDC,Siddhirganj,TabM,Training from scratch,Validation,system_loss_percent,8.36,6.486658573150635
+2021-10-01,DPDC,Maniknagar,TabM,Training from scratch,Validation,system_loss_percent,12.22,7.600917816162109
+2021-10-01,DPDC,Narinda,TabM,Training from scratch,Validation,system_loss_percent,4.02,6.198888778686523
+2021-11-01,DPDC,Bashaboo,TabM,Training from scratch,Validation,system_loss_percent,3.03,2.3389015197753906
+2021-11-01,DPDC,Kazla,TabM,Training from scratch,Validation,system_loss_percent,3.48,2.735063076019287
+2021-11-01,DPDC,Narayanganj (West),TabM,Training from scratch,Validation,system_loss_percent,5.75,6.896629810333252
+2021-11-01,DPDC,Shyampur,TabM,Training from scratch,Validation,system_loss_percent,0.67,1.1739182472229004
+2021-11-01,DPDC,Tejgaon,TabM,Training from scratch,Validation,system_loss_percent,3.65,3.3373794555664062
+2021-12-01,DPDC,Adabor,TabM,Training from scratch,Validation,system_loss_percent,5.47,5.397022247314453
+2021-12-01,DPDC,Banasree,TabM,Training from scratch,Validation,system_loss_percent,-1.51,4.148059844970703
+2021-12-01,DPDC,Lalbag,TabM,Training from scratch,Validation,system_loss_percent,1.58,3.0515389442443848
+2021-12-01,DPDC,Narinda,TabM,Training from scratch,Validation,system_loss_percent,4.95,5.862026214599609
+2021-12-01,DPDC,Rajarbag,TabM,Training from scratch,Validation,system_loss_percent,1.02,3.5526230335235596
+2021-12-01,DPDC,Sher-e-Bangla Nagar,TabM,Training from scratch,Validation,system_loss_percent,4.25,3.6986026763916016
+2022-01-01,DPDC,Paribag,TabM,Training from scratch,Validation,system_loss_percent,2.0,3.678905725479126
+2022-01-01,DPDC,Postogola,TabM,Training from scratch,Validation,system_loss_percent,3.95,4.4407830238342285
+2022-01-01,DPDC,Tejgaon,TabM,Training from scratch,Validation,system_loss_percent,2.59,3.893967866897583
+2022-10-01,DPDC,Banglabazar,TabM,Training from scratch,Validation,system_loss_percent,8.72,5.508024215698242
+2022-10-01,DPDC,Demra,TabM,Training from scratch,Validation,system_loss_percent,8.94,8.307263374328613
+2022-10-01,DPDC,Dhanmondi,TabM,Training from scratch,Validation,system_loss_percent,0.1,4.951821327209473
+2022-10-01,DPDC,Mogbazar,TabM,Training from scratch,Validation,system_loss_percent,3.22,3.7612109184265137
+2022-10-01,DPDC,Narayanganj (West),TabM,Training from scratch,Validation,system_loss_percent,6.2,7.663569450378418
+2022-10-01,DPDC,Narinda,TabM,Training from scratch,Validation,system_loss_percent,4.13,6.198888778686523
+2022-10-01,DPDC,Postogola,TabM,Training from scratch,Validation,system_loss_percent,5.2,5.089193820953369
+2022-10-01,DPDC,Tejgaon,TabM,Training from scratch,Validation,system_loss_percent,3.93,4.868701934814453
+2024-04-01,DPDC,Banasree,TabM,Training from scratch,Validation,system_loss_percent,1.46,6.93649959564209
+2024-04-01,DPDC,Fatulla,TabM,Training from scratch,Validation,system_loss_percent,7.85,7.124233722686768
+2024-04-01,DPDC,Kazla,TabM,Training from scratch,Validation,system_loss_percent,4.36,6.545217514038086
+2024-04-01,DPDC,Lalbag,TabM,Training from scratch,Validation,system_loss_percent,9.87,5.934630870819092
+2024-04-01,DPDC,Sher-e-Bangla Nagar,TabM,Training from scratch,Validation,system_loss_percent,7.84,6.420719146728516
+2024-06-01,DPDC,Azimpur,TabM,Training from scratch,Validation,system_loss_percent,9.91,7.786737442016602
+2024-06-01,DPDC,Bangshal,TabM,Training from scratch,Validation,system_loss_percent,12.19,8.348028182983398
+2024-06-01,DPDC,Fatulla,TabM,Training from scratch,Validation,system_loss_percent,13.24,8.280516624450684
+2024-06-01,DPDC,Motijheel,TabM,Training from scratch,Validation,system_loss_percent,2.15,4.611740589141846
+2024-06-01,DPDC,Narayanganj (West),TabM,Training from scratch,Validation,system_loss_percent,12.55,10.21672248840332
+2024-06-01,DPDC,Narinda,TabM,Training from scratch,Validation,system_loss_percent,3.76,9.22026252746582
+2024-08-01,DESCO,Dakshin Khan,TabM,Training from scratch,Validation,system_loss_percent,5.27,3.0863773822784424
+2024-08-01,DESCO,Tongi (Central),TabM,Training from scratch,Validation,system_loss_percent,7.66,7.140497207641602
+2024-12-01,DESCO,Monipur,TabM,Training from scratch,Validation,system_loss_percent,1.49,1.9171903133392334
+2024-12-01,DESCO,Uttar Khan,TabM,Training from scratch,Validation,system_loss_percent,3.15,4.179624080657959
+2025-07-01,DESCO,Dakshin Khan,TabM,Training from scratch,Validation,system_loss_percent,3.14,3.527600049972534
+2025-07-01,DPDC,Kamrangirchar,TabM,Training from scratch,Validation,system_loss_percent,3.45,6.277577877044678
+2025-07-01,DPDC,Khilgaon,TabM,Training from scratch,Validation,system_loss_percent,2.43,5.298523902893066
+2025-07-01,DPDC,Narayanganj (East),TabM,Training from scratch,Validation,system_loss_percent,1.12,9.523652076721191
+2025-07-01,DPDC,Postogola,TabM,Training from scratch,Validation,system_loss_percent,2.25,5.959857940673828
+2025-07-01,DPDC,Ramna,TabM,Training from scratch,Validation,system_loss_percent,3.57,3.1298840045928955
+2025-07-01,DPDC,Sitalakhya,TabM,Training from scratch,Validation,system_loss_percent,2.42,4.186854362487793
+2025-08-01,DESCO,Tongi (Central),TabM,Training from scratch,Validation,system_loss_percent,6.64,7.140497207641602
+2025-08-01,DPDC,Kakrail,TabM,Training from scratch,Validation,system_loss_percent,1.05,3.340280294418335
+2025-08-01,DPDC,Motijheel,TabM,Training from scratch,Validation,system_loss_percent,3.19,2.732769012451172
+2025-08-01,DPDC,Mugdapara,TabM,Training from scratch,Validation,system_loss_percent,8.78,5.35714054107666
+2025-08-01,DPDC,Rajarbag,TabM,Training from scratch,Validation,system_loss_percent,4.27,4.7444329261779785
+2025-11-01,DESCO,Agargaon,TabM,Training from scratch,Validation,system_loss_percent,2.62,2.1671695709228516
+2025-11-01,DESCO,Uttara (East),TabM,Training from scratch,Validation,system_loss_percent,1.32,0.5797328948974609
+2025-12-01,DESCO,Badda,TabM,Training from scratch,Validation,system_loss_percent,1.46,3.0271191596984863
+2025-12-01,DESCO,Kafrul,TabM,Training from scratch,Validation,system_loss_percent,6.97,6.781923770904541
+2025-12-01,DESCO,Monipur,TabM,Training from scratch,Validation,system_loss_percent,1.38,1.9171903133392334
+2025-12-01,DESCO,Tongi (Central),TabM,Training from scratch,Validation,system_loss_percent,5.93,5.8334221839904785
+2025-12-01,DESCO,Uttara (East),TabM,Training from scratch,Validation,system_loss_percent,1.28,1.1034326553344727
+2026-05-01,DPDC,Azimpur,TabM,Training from scratch,Validation,system_loss_percent,7.69,6.103815078735352
+2026-05-01,DPDC,Bangshal,TabM,Training from scratch,Validation,system_loss_percent,4.59,6.764015197753906
+2026-05-01,DPDC,Matuail,TabM,Training from scratch,Validation,system_loss_percent,8.92,9.491861343383789
+2026-05-01,DPDC,Sher-e-Bangla Nagar,TabM,Training from scratch,Validation,system_loss_percent,8.85,5.9292168617248535
+2026-05-01,DPDC,Sitalakhya,TabM,Training from scratch,Validation,system_loss_percent,1.57,5.178770065307617
+2026-06-01,DPDC,Banglabazar,TabM,Training from scratch,Validation,system_loss_percent,9.62,8.877626419067383
+2026-06-01,DPDC,Jigatola,TabM,Training from scratch,Validation,system_loss_percent,5.26,6.559760093688965
+2026-06-01,DPDC,Mugdapara,TabM,Training from scratch,Validation,system_loss_percent,9.72,7.840606689453125
+2026-06-01,DPDC,Narayanganj (West),TabM,Training from scratch,Validation,system_loss_percent,9.92,10.21672248840332
+2026-06-01,DPDC,Narinda,TabM,Training from scratch,Validation,system_loss_percent,7.6,9.22026252746582
+2026-06-01,DPDC,Postogola,TabM,Training from scratch,Validation,system_loss_percent,9.82,8.842681884765625

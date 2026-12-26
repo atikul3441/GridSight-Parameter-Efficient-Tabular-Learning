@@ -1,0 +1,13 @@
+Model,Target,Matched,Maximum_Difference
+Fine-tuned TabICLv2,consumption_mwh,True,0.003125000002910383
+Fine-tuned TabICLv2,system_loss_percent,True,4.705810550120759e-07
+TabPFN 3.5,consumption_mwh,True,0.0
+TabPFN 3.5,system_loss_percent,True,0.0
+TabICLv2,consumption_mwh,True,0.0018750000017462298
+TabICLv2,system_loss_percent,True,4.437255860523237e-07
+TabPFN 3.5-Fast,consumption_mwh,True,0.0
+TabPFN 3.5-Fast,system_loss_percent,True,0.0
+TabM,consumption_mwh,True,0.0
+TabM,system_loss_percent,True,0.0
+RealMLP,consumption_mwh,True,0.0
+RealMLP,system_loss_percent,True,0.0

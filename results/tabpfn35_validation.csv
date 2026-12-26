@@ -1,0 +1,231 @@
+date,utility,division,model,training_mode,split,target,actual,predicted
+2021-01-01,DPDC,Azimpur,TabPFN 3.5,In-context learning,Validation,consumption_mwh,10319.0,11100.837985911561
+2021-01-01,DPDC,Bashaboo,TabPFN 3.5,In-context learning,Validation,consumption_mwh,6751.0,7079.4976406576225
+2021-01-01,DPDC,Jurain,TabPFN 3.5,In-context learning,Validation,consumption_mwh,19858.0,19244.8167948149
+2021-01-01,DPDC,Kazla,TabPFN 3.5,In-context learning,Validation,consumption_mwh,25765.0,29813.61506043435
+2021-01-01,DPDC,Matuail,TabPFN 3.5,In-context learning,Validation,consumption_mwh,13534.0,13355.691315958242
+2021-01-01,DPDC,Narayanganj (East),TabPFN 3.5,In-context learning,Validation,consumption_mwh,21975.0,21907.04218604157
+2021-03-01,DPDC,Banglabazar,TabPFN 3.5,In-context learning,Validation,consumption_mwh,14850.0,13465.557643192664
+2021-03-01,DPDC,Demra,TabPFN 3.5,In-context learning,Validation,consumption_mwh,17608.0,18925.945247213862
+2021-03-01,DPDC,Ramna,TabPFN 3.5,In-context learning,Validation,consumption_mwh,21674.0,22275.08975373008
+2021-03-01,DPDC,Shamoli,TabPFN 3.5,In-context learning,Validation,consumption_mwh,14082.0,14363.177122784677
+2021-03-01,DPDC,Sitalakhya,TabPFN 3.5,In-context learning,Validation,consumption_mwh,55936.0,57941.089240394394
+2021-03-01,DPDC,Tejgaon,TabPFN 3.5,In-context learning,Validation,consumption_mwh,26512.0,26113.03889683284
+2021-04-01,DPDC,Banasree,TabPFN 3.5,In-context learning,Validation,consumption_mwh,19225.0,20614.668750788507
+2021-04-01,DPDC,Demra,TabPFN 3.5,In-context learning,Validation,consumption_mwh,18573.0,22339.940028652458
+2021-04-01,DPDC,Kazla,TabPFN 3.5,In-context learning,Validation,consumption_mwh,30619.0,31894.46970373804
+2021-04-01,DPDC,Lalbag,TabPFN 3.5,In-context learning,Validation,consumption_mwh,31456.0,32501.26662938147
+2021-04-01,DPDC,Mogbazar,TabPFN 3.5,In-context learning,Validation,consumption_mwh,17076.0,19946.067477482997
+2021-04-01,DPDC,Ramna,TabPFN 3.5,In-context learning,Validation,consumption_mwh,18718.0,25750.465362620238
+2021-04-01,DPDC,Shyampur,TabPFN 3.5,In-context learning,Validation,consumption_mwh,73625.0,55938.23624173221
+2021-05-01,DPDC,Banglabazar,TabPFN 3.5,In-context learning,Validation,consumption_mwh,13698.0,14600.161336166517
+2021-05-01,DPDC,Demra,TabPFN 3.5,In-context learning,Validation,consumption_mwh,19589.0,21427.554094545474
+2021-05-01,DPDC,Fatulla,TabPFN 3.5,In-context learning,Validation,consumption_mwh,29124.0,36031.78998328146
+2021-05-01,DPDC,Jigatola,TabPFN 3.5,In-context learning,Validation,consumption_mwh,24460.0,25869.720934205034
+2021-05-01,DPDC,Khilgaon,TabPFN 3.5,In-context learning,Validation,consumption_mwh,13251.0,14441.295871295933
+2021-05-01,DPDC,Lalbag,TabPFN 3.5,In-context learning,Validation,consumption_mwh,25258.0,35022.90939740298
+2021-05-01,DPDC,Matuail,TabPFN 3.5,In-context learning,Validation,consumption_mwh,17646.0,21108.793599357236
+2021-05-01,DPDC,Swamibag,TabPFN 3.5,In-context learning,Validation,consumption_mwh,12323.0,13218.913341873422
+2021-06-01,DPDC,Kazla,TabPFN 3.5,In-context learning,Validation,consumption_mwh,29533.0,32309.294788371633
+2021-06-01,DPDC,Narinda,TabPFN 3.5,In-context learning,Validation,consumption_mwh,12673.0,12800.6719644585
+2021-06-01,DPDC,Rajarbag,TabPFN 3.5,In-context learning,Validation,consumption_mwh,14937.0,18346.71287156058
+2021-06-01,DPDC,Sitalakhya,TabPFN 3.5,In-context learning,Validation,consumption_mwh,46707.0,71919.59368532847
+2021-07-01,DPDC,Dhanmondi,TabPFN 3.5,In-context learning,Validation,consumption_mwh,19301.0,23878.65813632897
+2021-07-01,DPDC,Fatulla,TabPFN 3.5,In-context learning,Validation,consumption_mwh,25169.0,35760.19143610794
+2021-07-01,DPDC,Jigatola,TabPFN 3.5,In-context learning,Validation,consumption_mwh,21837.0,29582.868100092954
+2021-07-01,DPDC,Motijheel,TabPFN 3.5,In-context learning,Validation,consumption_mwh,17124.0,19621.090827577216
+2021-07-01,DPDC,Rajarbag,TabPFN 3.5,In-context learning,Validation,consumption_mwh,14755.0,16516.640744817094
+2021-08-01,DPDC,Banasree,TabPFN 3.5,In-context learning,Validation,consumption_mwh,20236.0,27939.84781630071
+2021-08-01,DPDC,Bangshal,TabPFN 3.5,In-context learning,Validation,consumption_mwh,16746.0,19084.687393204844
+2021-08-01,DPDC,Bashaboo,TabPFN 3.5,In-context learning,Validation,consumption_mwh,13079.0,14369.818024359412
+2021-08-01,DPDC,Dhanmondi,TabPFN 3.5,In-context learning,Validation,consumption_mwh,20478.0,24660.451748454554
+2021-08-01,DPDC,Fatulla,TabPFN 3.5,In-context learning,Validation,consumption_mwh,31362.0,36656.1799662737
+2021-09-01,DPDC,Khilgaon,TabPFN 3.5,In-context learning,Validation,consumption_mwh,14532.0,15050.803195444352
+2021-09-01,DPDC,Narayanganj (West),TabPFN 3.5,In-context learning,Validation,consumption_mwh,29365.0,29727.560725665426
+2021-09-01,DPDC,Postogola,TabPFN 3.5,In-context learning,Validation,consumption_mwh,15326.0,15523.929651926614
+2021-09-01,DPDC,Rajarbag,TabPFN 3.5,In-context learning,Validation,consumption_mwh,16809.0,16898.45889346899
+2021-09-01,DPDC,Siddhirganj,TabPFN 3.5,In-context learning,Validation,consumption_mwh,43999.0,42104.62134005104
+2021-10-01,DPDC,Maniknagar,TabPFN 3.5,In-context learning,Validation,consumption_mwh,16873.0,16713.55319154976
+2021-10-01,DPDC,Narinda,TabPFN 3.5,In-context learning,Validation,consumption_mwh,13816.0,12950.6964142684
+2021-11-01,DPDC,Bashaboo,TabPFN 3.5,In-context learning,Validation,consumption_mwh,9176.0,9454.139070501276
+2021-11-01,DPDC,Kazla,TabPFN 3.5,In-context learning,Validation,consumption_mwh,31327.0,30175.995275130124
+2021-11-01,DPDC,Narayanganj (West),TabPFN 3.5,In-context learning,Validation,consumption_mwh,24033.0,24632.45967120807
+2021-11-01,DPDC,Shyampur,TabPFN 3.5,In-context learning,Validation,consumption_mwh,67851.0,58512.42266563753
+2021-11-01,DPDC,Tejgaon,TabPFN 3.5,In-context learning,Validation,consumption_mwh,22927.0,23487.875735513237
+2021-12-01,DPDC,Adabor,TabPFN 3.5,In-context learning,Validation,consumption_mwh,16944.0,19184.049045374195
+2021-12-01,DPDC,Banasree,TabPFN 3.5,In-context learning,Validation,consumption_mwh,12563.0,13655.710776057711
+2021-12-01,DPDC,Lalbag,TabPFN 3.5,In-context learning,Validation,consumption_mwh,29978.0,29168.193484118823
+2021-12-01,DPDC,Narinda,TabPFN 3.5,In-context learning,Validation,consumption_mwh,8266.0,7979.953127374694
+2021-12-01,DPDC,Rajarbag,TabPFN 3.5,In-context learning,Validation,consumption_mwh,10016.0,9601.582655695636
+2021-12-01,DPDC,Sher-e-Bangla Nagar,TabPFN 3.5,In-context learning,Validation,consumption_mwh,14314.0,14292.460123895777
+2022-01-01,DPDC,Paribag,TabPFN 3.5,In-context learning,Validation,consumption_mwh,18598.0,17627.936842440424
+2022-01-01,DPDC,Postogola,TabPFN 3.5,In-context learning,Validation,consumption_mwh,9178.0,9262.790038899295
+2022-01-01,DPDC,Tejgaon,TabPFN 3.5,In-context learning,Validation,consumption_mwh,19370.0,18382.664740892556
+2022-10-01,DPDC,Banglabazar,TabPFN 3.5,In-context learning,Validation,consumption_mwh,13765.0,15143.496469153324
+2022-10-01,DPDC,Demra,TabPFN 3.5,In-context learning,Validation,consumption_mwh,17862.0,19317.634794137968
+2022-10-01,DPDC,Dhanmondi,TabPFN 3.5,In-context learning,Validation,consumption_mwh,20131.0,20831.43259318503
+2022-10-01,DPDC,Mogbazar,TabPFN 3.5,In-context learning,Validation,consumption_mwh,16686.0,17096.557425765146
+2022-10-01,DPDC,Narayanganj (West),TabPFN 3.5,In-context learning,Validation,consumption_mwh,26890.0,29813.108700684686
+2022-10-01,DPDC,Narinda,TabPFN 3.5,In-context learning,Validation,consumption_mwh,12324.0,12950.695760056835
+2022-10-01,DPDC,Postogola,TabPFN 3.5,In-context learning,Validation,consumption_mwh,13777.0,14522.003989173048
+2022-10-01,DPDC,Tejgaon,TabPFN 3.5,In-context learning,Validation,consumption_mwh,27243.0,29905.441503822512
+2024-04-01,DPDC,Banasree,TabPFN 3.5,In-context learning,Validation,consumption_mwh,26076.0,20614.668914341397
+2024-04-01,DPDC,Fatulla,TabPFN 3.5,In-context learning,Validation,consumption_mwh,29099.0,34337.0667054637
+2024-04-01,DPDC,Kazla,TabPFN 3.5,In-context learning,Validation,consumption_mwh,33512.0,31894.46970373804
+2024-04-01,DPDC,Lalbag,TabPFN 3.5,In-context learning,Validation,consumption_mwh,26719.0,32501.26662938147
+2024-04-01,DPDC,Sher-e-Bangla Nagar,TabPFN 3.5,In-context learning,Validation,consumption_mwh,22644.0,20925.340083554693
+2024-06-01,DPDC,Azimpur,TabPFN 3.5,In-context learning,Validation,consumption_mwh,18227.0,20940.782420390562
+2024-06-01,DPDC,Bangshal,TabPFN 3.5,In-context learning,Validation,consumption_mwh,17162.0,17635.70462343221
+2024-06-01,DPDC,Fatulla,TabPFN 3.5,In-context learning,Validation,consumption_mwh,30305.0,33428.61937029455
+2024-06-01,DPDC,Motijheel,TabPFN 3.5,In-context learning,Validation,consumption_mwh,22123.0,24049.541631162443
+2024-06-01,DPDC,Narayanganj (West),TabPFN 3.5,In-context learning,Validation,consumption_mwh,27005.0,26221.158806300173
+2024-06-01,DPDC,Narinda,TabPFN 3.5,In-context learning,Validation,consumption_mwh,14223.0,12800.673272881624
+2024-08-01,DESCO,Dakshin Khan,TabPFN 3.5,In-context learning,Validation,consumption_mwh,18157.0,20348.002141034605
+2024-08-01,DESCO,Tongi (Central),TabPFN 3.5,In-context learning,Validation,consumption_mwh,27578.0,29379.250639052392
+2024-12-01,DESCO,Monipur,TabPFN 3.5,In-context learning,Validation,consumption_mwh,14063.0,14023.872258334604
+2024-12-01,DESCO,Uttar Khan,TabPFN 3.5,In-context learning,Validation,consumption_mwh,10135.0,10615.352818795041
+2025-07-01,DESCO,Dakshin Khan,TabPFN 3.5,In-context learning,Validation,consumption_mwh,20031.0,19516.94590756591
+2025-07-01,DPDC,Kamrangirchar,TabPFN 3.5,In-context learning,Validation,consumption_mwh,48204.0,26766.689146186203
+2025-07-01,DPDC,Khilgaon,TabPFN 3.5,In-context learning,Validation,consumption_mwh,17598.0,13913.921537808572
+2025-07-01,DPDC,Narayanganj (East),TabPFN 3.5,In-context learning,Validation,consumption_mwh,34703.0,24914.293031176978
+2025-07-01,DPDC,Postogola,TabPFN 3.5,In-context learning,Validation,consumption_mwh,16543.0,13515.38632109055
+2025-07-01,DPDC,Ramna,TabPFN 3.5,In-context learning,Validation,consumption_mwh,28258.0,18126.710027716268
+2025-07-01,DPDC,Sitalakhya,TabPFN 3.5,In-context learning,Validation,consumption_mwh,72022.0,39294.698938425834
+2025-08-01,DESCO,Tongi (Central),TabPFN 3.5,In-context learning,Validation,consumption_mwh,28899.0,29379.250639052392
+2025-08-01,DPDC,Kakrail,TabPFN 3.5,In-context learning,Validation,consumption_mwh,27829.0,23142.809025387818
+2025-08-01,DPDC,Motijheel,TabPFN 3.5,In-context learning,Validation,consumption_mwh,25088.0,20097.79745683731
+2025-08-01,DPDC,Mugdapara,TabPFN 3.5,In-context learning,Validation,consumption_mwh,19947.0,15281.062768171407
+2025-08-01,DPDC,Rajarbag,TabPFN 3.5,In-context learning,Validation,consumption_mwh,19385.0,16267.914088093225
+2025-11-01,DESCO,Agargaon,TabPFN 3.5,In-context learning,Validation,consumption_mwh,14036.0,15480.793558316935
+2025-11-01,DESCO,Uttara (East),TabPFN 3.5,In-context learning,Validation,consumption_mwh,32765.0,30480.41757904774
+2025-12-01,DESCO,Badda,TabPFN 3.5,In-context learning,Validation,consumption_mwh,19818.0,18810.09909918899
+2025-12-01,DESCO,Kafrul,TabPFN 3.5,In-context learning,Validation,consumption_mwh,17841.0,17470.52536276833
+2025-12-01,DESCO,Monipur,TabPFN 3.5,In-context learning,Validation,consumption_mwh,14735.0,14023.873566757731
+2025-12-01,DESCO,Tongi (Central),TabPFN 3.5,In-context learning,Validation,consumption_mwh,23474.0,21585.604984243833
+2025-12-01,DESCO,Uttara (East),TabPFN 3.5,In-context learning,Validation,consumption_mwh,27117.0,25971.878032382545
+2026-05-01,DPDC,Azimpur,TabPFN 3.5,In-context learning,Validation,consumption_mwh,18524.0,18328.54705198847
+2026-05-01,DPDC,Bangshal,TabPFN 3.5,In-context learning,Validation,consumption_mwh,18784.0,16749.57669704787
+2026-05-01,DPDC,Matuail,TabPFN 3.5,In-context learning,Validation,consumption_mwh,25957.0,21108.797851732394
+2026-05-01,DPDC,Sher-e-Bangla Nagar,TabPFN 3.5,In-context learning,Validation,consumption_mwh,22207.0,18435.029469913923
+2026-05-01,DPDC,Sitalakhya,TabPFN 3.5,In-context learning,Validation,consumption_mwh,74123.0,50544.343028067335
+2026-06-01,DPDC,Banglabazar,TabPFN 3.5,In-context learning,Validation,consumption_mwh,16207.0,14110.751553884313
+2026-06-01,DPDC,Jigatola,TabPFN 3.5,In-context learning,Validation,consumption_mwh,29614.0,23046.276102239888
+2026-06-01,DPDC,Mugdapara,TabPFN 3.5,In-context learning,Validation,consumption_mwh,21079.0,17215.57846250465
+2026-06-01,DPDC,Narayanganj (West),TabPFN 3.5,In-context learning,Validation,consumption_mwh,28698.0,26221.15815208861
+2026-06-01,DPDC,Narinda,TabPFN 3.5,In-context learning,Validation,consumption_mwh,14721.0,12800.676543939438
+2026-06-01,DPDC,Postogola,TabPFN 3.5,In-context learning,Validation,consumption_mwh,15421.0,13473.214535324545
+2021-01-01,DPDC,Azimpur,TabPFN 3.5,In-context learning,Validation,system_loss_percent,4.56,0.20112132137652416
+2021-01-01,DPDC,Bashaboo,TabPFN 3.5,In-context learning,Validation,system_loss_percent,9.53,4.529605027980413
+2021-01-01,DPDC,Jurain,TabPFN 3.5,In-context learning,Validation,system_loss_percent,8.42,7.3284781951161335
+2021-01-01,DPDC,Kazla,TabPFN 3.5,In-context learning,Validation,system_loss_percent,4.47,3.4765272079081377
+2021-01-01,DPDC,Matuail,TabPFN 3.5,In-context learning,Validation,system_loss_percent,4.84,6.788158232358245
+2021-01-01,DPDC,Narayanganj (East),TabPFN 3.5,In-context learning,Validation,system_loss_percent,5.81,6.114268600372092
+2021-03-01,DPDC,Banglabazar,TabPFN 3.5,In-context learning,Validation,system_loss_percent,3.42,8.860560233274668
+2021-03-01,DPDC,Demra,TabPFN 3.5,In-context learning,Validation,system_loss_percent,12.22,8.851783515855878
+2021-03-01,DPDC,Ramna,TabPFN 3.5,In-context learning,Validation,system_loss_percent,2.35,5.997287492493096
+2021-03-01,DPDC,Shamoli,TabPFN 3.5,In-context learning,Validation,system_loss_percent,7.59,7.401292902126219
+2021-03-01,DPDC,Sitalakhya,TabPFN 3.5,In-context learning,Validation,system_loss_percent,6.33,6.2049587663114485
+2021-03-01,DPDC,Tejgaon,TabPFN 3.5,In-context learning,Validation,system_loss_percent,9.17,6.871141148511377
+2021-04-01,DPDC,Banasree,TabPFN 3.5,In-context learning,Validation,system_loss_percent,7.44,7.00389339502202
+2021-04-01,DPDC,Demra,TabPFN 3.5,In-context learning,Validation,system_loss_percent,13.74,7.015971071665783
+2021-04-01,DPDC,Kazla,TabPFN 3.5,In-context learning,Validation,system_loss_percent,7.37,6.555907084893244
+2021-04-01,DPDC,Lalbag,TabPFN 3.5,In-context learning,Validation,system_loss_percent,4.75,5.857724064319832
+2021-04-01,DPDC,Mogbazar,TabPFN 3.5,In-context learning,Validation,system_loss_percent,7.51,3.4675057381938177
+2021-04-01,DPDC,Ramna,TabPFN 3.5,In-context learning,Validation,system_loss_percent,5.83,2.569492383286029
+2021-04-01,DPDC,Shyampur,TabPFN 3.5,In-context learning,Validation,system_loss_percent,5.24,2.234678435722225
+2021-05-01,DPDC,Banglabazar,TabPFN 3.5,In-context learning,Validation,system_loss_percent,6.3,10.022167414916275
+2021-05-01,DPDC,Demra,TabPFN 3.5,In-context learning,Validation,system_loss_percent,5.45,7.3187024887359975
+2021-05-01,DPDC,Fatulla,TabPFN 3.5,In-context learning,Validation,system_loss_percent,4.17,5.64473138858955
+2021-05-01,DPDC,Jigatola,TabPFN 3.5,In-context learning,Validation,system_loss_percent,2.03,7.127730564142726
+2021-05-01,DPDC,Khilgaon,TabPFN 3.5,In-context learning,Validation,system_loss_percent,7.14,6.365148094797082
+2021-05-01,DPDC,Lalbag,TabPFN 3.5,In-context learning,Validation,system_loss_percent,3.9,5.973652412656639
+2021-05-01,DPDC,Matuail,TabPFN 3.5,In-context learning,Validation,system_loss_percent,9.79,7.357874444292666
+2021-05-01,DPDC,Swamibag,TabPFN 3.5,In-context learning,Validation,system_loss_percent,9.78,9.809303646224093
+2021-06-01,DPDC,Kazla,TabPFN 3.5,In-context learning,Validation,system_loss_percent,5.06,11.33432982534865
+2021-06-01,DPDC,Narinda,TabPFN 3.5,In-context learning,Validation,system_loss_percent,2.24,8.057159724311301
+2021-06-01,DPDC,Rajarbag,TabPFN 3.5,In-context learning,Validation,system_loss_percent,3.49,9.319371487889683
+2021-06-01,DPDC,Sitalakhya,TabPFN 3.5,In-context learning,Validation,system_loss_percent,9.98,3.5540143860882245
+2021-07-01,DPDC,Dhanmondi,TabPFN 3.5,In-context learning,Validation,system_loss_percent,7.85,1.478775056723789
+2021-07-01,DPDC,Fatulla,TabPFN 3.5,In-context learning,Validation,system_loss_percent,5.32,6.352556138636019
+2021-07-01,DPDC,Jigatola,TabPFN 3.5,In-context learning,Validation,system_loss_percent,6.57,3.823870475025128
+2021-07-01,DPDC,Motijheel,TabPFN 3.5,In-context learning,Validation,system_loss_percent,2.17,4.003195586913666
+2021-07-01,DPDC,Rajarbag,TabPFN 3.5,In-context learning,Validation,system_loss_percent,7.51,4.7118075277743126
+2021-08-01,DPDC,Banasree,TabPFN 3.5,In-context learning,Validation,system_loss_percent,5.61,2.9323085908297046
+2021-08-01,DPDC,Bangshal,TabPFN 3.5,In-context learning,Validation,system_loss_percent,9.64,5.021428122570305
+2021-08-01,DPDC,Bashaboo,TabPFN 3.5,In-context learning,Validation,system_loss_percent,3.74,3.426384155780189
+2021-08-01,DPDC,Dhanmondi,TabPFN 3.5,In-context learning,Validation,system_loss_percent,7.37,1.2124066380487317
+2021-08-01,DPDC,Fatulla,TabPFN 3.5,In-context learning,Validation,system_loss_percent,8.97,6.342737026185513
+2021-09-01,DPDC,Khilgaon,TabPFN 3.5,In-context learning,Validation,system_loss_percent,4.7,4.414806411285267
+2021-09-01,DPDC,Narayanganj (West),TabPFN 3.5,In-context learning,Validation,system_loss_percent,6.57,6.591713246841349
+2021-09-01,DPDC,Postogola,TabPFN 3.5,In-context learning,Validation,system_loss_percent,4.38,5.369609916046724
+2021-09-01,DPDC,Rajarbag,TabPFN 3.5,In-context learning,Validation,system_loss_percent,3.91,3.633470571511122
+2021-09-01,DPDC,Siddhirganj,TabPFN 3.5,In-context learning,Validation,system_loss_percent,8.36,6.510345995535399
+2021-10-01,DPDC,Maniknagar,TabPFN 3.5,In-context learning,Validation,system_loss_percent,12.22,7.700667716286315
+2021-10-01,DPDC,Narinda,TabPFN 3.5,In-context learning,Validation,system_loss_percent,4.02,6.011378181843416
+2021-11-01,DPDC,Bashaboo,TabPFN 3.5,In-context learning,Validation,system_loss_percent,3.03,5.383875902985037
+2021-11-01,DPDC,Kazla,TabPFN 3.5,In-context learning,Validation,system_loss_percent,3.48,2.958181006343989
+2021-11-01,DPDC,Narayanganj (West),TabPFN 3.5,In-context learning,Validation,system_loss_percent,5.75,6.118358561078733
+2021-11-01,DPDC,Shyampur,TabPFN 3.5,In-context learning,Validation,system_loss_percent,0.67,2.232295247656041
+2021-11-01,DPDC,Tejgaon,TabPFN 3.5,In-context learning,Validation,system_loss_percent,3.65,3.1773887545362953
+2021-12-01,DPDC,Adabor,TabPFN 3.5,In-context learning,Validation,system_loss_percent,5.47,5.567570143045464
+2021-12-01,DPDC,Banasree,TabPFN 3.5,In-context learning,Validation,system_loss_percent,-1.51,4.83670862013885
+2021-12-01,DPDC,Lalbag,TabPFN 3.5,In-context learning,Validation,system_loss_percent,1.58,2.5949977702559157
+2021-12-01,DPDC,Narinda,TabPFN 3.5,In-context learning,Validation,system_loss_percent,4.95,5.7044030471780465
+2021-12-01,DPDC,Rajarbag,TabPFN 3.5,In-context learning,Validation,system_loss_percent,1.02,2.785790875825107
+2021-12-01,DPDC,Sher-e-Bangla Nagar,TabPFN 3.5,In-context learning,Validation,system_loss_percent,4.25,5.1710001963747665
+2022-01-01,DPDC,Paribag,TabPFN 3.5,In-context learning,Validation,system_loss_percent,2.0,4.742940319462351
+2022-01-01,DPDC,Postogola,TabPFN 3.5,In-context learning,Validation,system_loss_percent,3.95,3.9231168315700584
+2022-01-01,DPDC,Tejgaon,TabPFN 3.5,In-context learning,Validation,system_loss_percent,2.59,3.763772897492963
+2022-10-01,DPDC,Banglabazar,TabPFN 3.5,In-context learning,Validation,system_loss_percent,8.72,8.260708320534528
+2022-10-01,DPDC,Demra,TabPFN 3.5,In-context learning,Validation,system_loss_percent,8.94,11.960853744367736
+2022-10-01,DPDC,Dhanmondi,TabPFN 3.5,In-context learning,Validation,system_loss_percent,0.1,7.457810103220924
+2022-10-01,DPDC,Mogbazar,TabPFN 3.5,In-context learning,Validation,system_loss_percent,3.22,7.808159927515978
+2022-10-01,DPDC,Narayanganj (West),TabPFN 3.5,In-context learning,Validation,system_loss_percent,6.2,6.013122416569924
+2022-10-01,DPDC,Narinda,TabPFN 3.5,In-context learning,Validation,system_loss_percent,4.13,6.011378156868692
+2022-10-01,DPDC,Postogola,TabPFN 3.5,In-context learning,Validation,system_loss_percent,5.2,5.169451763484682
+2022-10-01,DPDC,Tejgaon,TabPFN 3.5,In-context learning,Validation,system_loss_percent,3.93,5.729475762663252
+2024-04-01,DPDC,Banasree,TabPFN 3.5,In-context learning,Validation,system_loss_percent,1.46,7.00389339502202
+2024-04-01,DPDC,Fatulla,TabPFN 3.5,In-context learning,Validation,system_loss_percent,7.85,7.112926846421246
+2024-04-01,DPDC,Kazla,TabPFN 3.5,In-context learning,Validation,system_loss_percent,4.36,6.555907084893244
+2024-04-01,DPDC,Lalbag,TabPFN 3.5,In-context learning,Validation,system_loss_percent,9.87,5.857724064319832
+2024-04-01,DPDC,Sher-e-Bangla Nagar,TabPFN 3.5,In-context learning,Validation,system_loss_percent,7.84,6.320212921972968
+2024-06-01,DPDC,Azimpur,TabPFN 3.5,In-context learning,Validation,system_loss_percent,9.91,8.22939021639416
+2024-06-01,DPDC,Bangshal,TabPFN 3.5,In-context learning,Validation,system_loss_percent,12.19,10.023427339794324
+2024-06-01,DPDC,Fatulla,TabPFN 3.5,In-context learning,Validation,system_loss_percent,13.24,7.917212159907676
+2024-06-01,DPDC,Motijheel,TabPFN 3.5,In-context learning,Validation,system_loss_percent,2.15,5.512604309370917
+2024-06-01,DPDC,Narayanganj (West),TabPFN 3.5,In-context learning,Validation,system_loss_percent,12.55,10.487614753403708
+2024-06-01,DPDC,Narinda,TabPFN 3.5,In-context learning,Validation,system_loss_percent,3.76,8.057159724311301
+2024-08-01,DESCO,Dakshin Khan,TabPFN 3.5,In-context learning,Validation,system_loss_percent,5.27,2.3749680539462146
+2024-08-01,DESCO,Tongi (Central),TabPFN 3.5,In-context learning,Validation,system_loss_percent,7.66,6.2007924828481595
+2024-12-01,DESCO,Monipur,TabPFN 3.5,In-context learning,Validation,system_loss_percent,1.49,2.4883892646614587
+2024-12-01,DESCO,Uttar Khan,TabPFN 3.5,In-context learning,Validation,system_loss_percent,3.15,2.998282421230292
+2025-07-01,DESCO,Dakshin Khan,TabPFN 3.5,In-context learning,Validation,system_loss_percent,3.14,3.966611612160258
+2025-07-01,DPDC,Kamrangirchar,TabPFN 3.5,In-context learning,Validation,system_loss_percent,3.45,5.618921453591117
+2025-07-01,DPDC,Khilgaon,TabPFN 3.5,In-context learning,Validation,system_loss_percent,2.43,4.689727374256188
+2025-07-01,DPDC,Narayanganj (East),TabPFN 3.5,In-context learning,Validation,system_loss_percent,1.12,12.526697475492401
+2025-07-01,DPDC,Postogola,TabPFN 3.5,In-context learning,Validation,system_loss_percent,2.25,2.8704322135529683
+2025-07-01,DPDC,Ramna,TabPFN 3.5,In-context learning,Validation,system_loss_percent,3.57,0.2703112968392656
+2025-07-01,DPDC,Sitalakhya,TabPFN 3.5,In-context learning,Validation,system_loss_percent,2.42,3.366400662787409
+2025-08-01,DESCO,Tongi (Central),TabPFN 3.5,In-context learning,Validation,system_loss_percent,6.64,6.2007924828481595
+2025-08-01,DPDC,Kakrail,TabPFN 3.5,In-context learning,Validation,system_loss_percent,1.05,6.226754307874485
+2025-08-01,DPDC,Motijheel,TabPFN 3.5,In-context learning,Validation,system_loss_percent,3.19,3.980431825249294
+2025-08-01,DPDC,Mugdapara,TabPFN 3.5,In-context learning,Validation,system_loss_percent,8.78,5.490992831524008
+2025-08-01,DPDC,Rajarbag,TabPFN 3.5,In-context learning,Validation,system_loss_percent,4.27,6.109700973093584
+2025-11-01,DESCO,Agargaon,TabPFN 3.5,In-context learning,Validation,system_loss_percent,2.62,2.5225906507420595
+2025-11-01,DESCO,Uttara (East),TabPFN 3.5,In-context learning,Validation,system_loss_percent,1.32,1.4727175872577787
+2025-12-01,DESCO,Badda,TabPFN 3.5,In-context learning,Validation,system_loss_percent,1.46,3.7289739162156854
+2025-12-01,DESCO,Kafrul,TabPFN 3.5,In-context learning,Validation,system_loss_percent,6.97,7.937271059060311
+2025-12-01,DESCO,Monipur,TabPFN 3.5,In-context learning,Validation,system_loss_percent,1.38,2.4883900638526275
+2025-12-01,DESCO,Tongi (Central),TabPFN 3.5,In-context learning,Validation,system_loss_percent,5.93,5.848829865799187
+2025-12-01,DESCO,Uttara (East),TabPFN 3.5,In-context learning,Validation,system_loss_percent,1.28,0.3240772823344278
+2026-05-01,DPDC,Azimpur,TabPFN 3.5,In-context learning,Validation,system_loss_percent,7.69,5.608760512092762
+2026-05-01,DPDC,Bangshal,TabPFN 3.5,In-context learning,Validation,system_loss_percent,4.59,4.249633076922036
+2026-05-01,DPDC,Matuail,TabPFN 3.5,In-context learning,Validation,system_loss_percent,8.92,7.357872246516951
+2026-05-01,DPDC,Sher-e-Bangla Nagar,TabPFN 3.5,In-context learning,Validation,system_loss_percent,8.85,5.998116528457392
+2026-05-01,DPDC,Sitalakhya,TabPFN 3.5,In-context learning,Validation,system_loss_percent,1.57,5.7094254142317595
+2026-06-01,DPDC,Banglabazar,TabPFN 3.5,In-context learning,Validation,system_loss_percent,9.62,10.912354090907511
+2026-06-01,DPDC,Jigatola,TabPFN 3.5,In-context learning,Validation,system_loss_percent,5.26,4.043823868578182
+2026-06-01,DPDC,Mugdapara,TabPFN 3.5,In-context learning,Validation,system_loss_percent,9.72,3.316892168447706
+2026-06-01,DPDC,Narayanganj (West),TabPFN 3.5,In-context learning,Validation,system_loss_percent,9.92,10.487615952190463
+2026-06-01,DPDC,Narinda,TabPFN 3.5,In-context learning,Validation,system_loss_percent,7.6,8.057151332804025
+2026-06-01,DPDC,Postogola,TabPFN 3.5,In-context learning,Validation,system_loss_percent,9.82,13.68917857267739

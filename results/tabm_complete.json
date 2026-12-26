@@ -1,0 +1,9 @@
+{
+  "manifest_sha256": "45838a7edbd1338967c8f9e8e9be6bb841d9b1c9ba58f661bb02e33293e6b7d4",
+  "artifacts": {
+    "checkpoints/tabm_consumption_mwh.joblib": "6f174418efc909c29a876470e2b3d366af2775af599b159587450ac38fcd7010",
+    "checkpoints/tabm_system_loss_percent.joblib": "f73fa4c091a9a3aa97f2e0ed03e342ada2108d1db2a3105b42b649f4bfa7ed6f",
+    "results/tabm_validation.csv": "594635232abfb0ee96ea6cfd4460375b83460f05907deb59f63a8201f486c49b",
+    "results/tabm_validation_metrics.csv": "a18492898fe501b19a38779df6fa216677b5a918018dd8a8b9994a137ddc46eb"
+  }
+}

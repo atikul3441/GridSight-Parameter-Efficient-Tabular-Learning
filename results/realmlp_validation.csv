@@ -1,0 +1,231 @@
+date,utility,division,model,training_mode,split,target,actual,predicted
+2021-01-01,DPDC,Azimpur,RealMLP,Training from scratch,Validation,consumption_mwh,10319.0,11588.94921875
+2021-01-01,DPDC,Bashaboo,RealMLP,Training from scratch,Validation,consumption_mwh,6751.0,8045.900390625
+2021-01-01,DPDC,Jurain,RealMLP,Training from scratch,Validation,consumption_mwh,19858.0,19344.095703125
+2021-01-01,DPDC,Kazla,RealMLP,Training from scratch,Validation,consumption_mwh,25765.0,29221.296875
+2021-01-01,DPDC,Matuail,RealMLP,Training from scratch,Validation,consumption_mwh,13534.0,13284.1435546875
+2021-01-01,DPDC,Narayanganj (East),RealMLP,Training from scratch,Validation,consumption_mwh,21975.0,21465.943359375
+2021-03-01,DPDC,Banglabazar,RealMLP,Training from scratch,Validation,consumption_mwh,14850.0,14972.861328125
+2021-03-01,DPDC,Demra,RealMLP,Training from scratch,Validation,consumption_mwh,17608.0,19556.625
+2021-03-01,DPDC,Ramna,RealMLP,Training from scratch,Validation,consumption_mwh,21674.0,21606.689453125
+2021-03-01,DPDC,Shamoli,RealMLP,Training from scratch,Validation,consumption_mwh,14082.0,15725.0703125
+2021-03-01,DPDC,Sitalakhya,RealMLP,Training from scratch,Validation,consumption_mwh,55936.0,59726.609375
+2021-03-01,DPDC,Tejgaon,RealMLP,Training from scratch,Validation,consumption_mwh,26512.0,25788.990234375
+2021-04-01,DPDC,Banasree,RealMLP,Training from scratch,Validation,consumption_mwh,19225.0,20075.169921875
+2021-04-01,DPDC,Demra,RealMLP,Training from scratch,Validation,consumption_mwh,18573.0,21117.8203125
+2021-04-01,DPDC,Kazla,RealMLP,Training from scratch,Validation,consumption_mwh,30619.0,32034.5234375
+2021-04-01,DPDC,Lalbag,RealMLP,Training from scratch,Validation,consumption_mwh,31456.0,31660.572265625
+2021-04-01,DPDC,Mogbazar,RealMLP,Training from scratch,Validation,consumption_mwh,17076.0,17704.99609375
+2021-04-01,DPDC,Ramna,RealMLP,Training from scratch,Validation,consumption_mwh,18718.0,23145.548828125
+2021-04-01,DPDC,Shyampur,RealMLP,Training from scratch,Validation,consumption_mwh,73625.0,61642.453125
+2021-05-01,DPDC,Banglabazar,RealMLP,Training from scratch,Validation,consumption_mwh,13698.0,15854.326171875
+2021-05-01,DPDC,Demra,RealMLP,Training from scratch,Validation,consumption_mwh,19589.0,22156.798828125
+2021-05-01,DPDC,Fatulla,RealMLP,Training from scratch,Validation,consumption_mwh,29124.0,31634.69140625
+2021-05-01,DPDC,Jigatola,RealMLP,Training from scratch,Validation,consumption_mwh,24460.0,25937.1640625
+2021-05-01,DPDC,Khilgaon,RealMLP,Training from scratch,Validation,consumption_mwh,13251.0,15342.90625
+2021-05-01,DPDC,Lalbag,RealMLP,Training from scratch,Validation,consumption_mwh,25258.0,32468.140625
+2021-05-01,DPDC,Matuail,RealMLP,Training from scratch,Validation,consumption_mwh,17646.0,21415.75
+2021-05-01,DPDC,Swamibag,RealMLP,Training from scratch,Validation,consumption_mwh,12323.0,14835.173828125
+2021-06-01,DPDC,Kazla,RealMLP,Training from scratch,Validation,consumption_mwh,29533.0,32928.75
+2021-06-01,DPDC,Narinda,RealMLP,Training from scratch,Validation,consumption_mwh,12673.0,14223.4052734375
+2021-06-01,DPDC,Rajarbag,RealMLP,Training from scratch,Validation,consumption_mwh,14937.0,17293.052734375
+2021-06-01,DPDC,Sitalakhya,RealMLP,Training from scratch,Validation,consumption_mwh,46707.0,63117.9375
+2021-07-01,DPDC,Dhanmondi,RealMLP,Training from scratch,Validation,consumption_mwh,19301.0,21297.056640625
+2021-07-01,DPDC,Fatulla,RealMLP,Training from scratch,Validation,consumption_mwh,25169.0,32480.1328125
+2021-07-01,DPDC,Jigatola,RealMLP,Training from scratch,Validation,consumption_mwh,21837.0,26228.14453125
+2021-07-01,DPDC,Motijheel,RealMLP,Training from scratch,Validation,consumption_mwh,17124.0,20699.728515625
+2021-07-01,DPDC,Rajarbag,RealMLP,Training from scratch,Validation,consumption_mwh,14755.0,17284.0546875
+2021-08-01,DPDC,Banasree,RealMLP,Training from scratch,Validation,consumption_mwh,20236.0,25891.943359375
+2021-08-01,DPDC,Bangshal,RealMLP,Training from scratch,Validation,consumption_mwh,16746.0,17075.162109375
+2021-08-01,DPDC,Bashaboo,RealMLP,Training from scratch,Validation,consumption_mwh,13079.0,14535.3544921875
+2021-08-01,DPDC,Dhanmondi,RealMLP,Training from scratch,Validation,consumption_mwh,20478.0,21741.751953125
+2021-08-01,DPDC,Fatulla,RealMLP,Training from scratch,Validation,consumption_mwh,31362.0,34314.8984375
+2021-09-01,DPDC,Khilgaon,RealMLP,Training from scratch,Validation,consumption_mwh,14532.0,13975.4541015625
+2021-09-01,DPDC,Narayanganj (West),RealMLP,Training from scratch,Validation,consumption_mwh,29365.0,28061.48828125
+2021-09-01,DPDC,Postogola,RealMLP,Training from scratch,Validation,consumption_mwh,15326.0,15650.283203125
+2021-09-01,DPDC,Rajarbag,RealMLP,Training from scratch,Validation,consumption_mwh,16809.0,15858.099609375
+2021-09-01,DPDC,Siddhirganj,RealMLP,Training from scratch,Validation,consumption_mwh,43999.0,43631.65234375
+2021-10-01,DPDC,Maniknagar,RealMLP,Training from scratch,Validation,consumption_mwh,16873.0,16171.15234375
+2021-10-01,DPDC,Narinda,RealMLP,Training from scratch,Validation,consumption_mwh,13816.0,13125.322265625
+2021-11-01,DPDC,Bashaboo,RealMLP,Training from scratch,Validation,consumption_mwh,9176.0,10676.9560546875
+2021-11-01,DPDC,Kazla,RealMLP,Training from scratch,Validation,consumption_mwh,31327.0,32157.64453125
+2021-11-01,DPDC,Narayanganj (West),RealMLP,Training from scratch,Validation,consumption_mwh,24033.0,26362.06640625
+2021-11-01,DPDC,Shyampur,RealMLP,Training from scratch,Validation,consumption_mwh,67851.0,62339.703125
+2021-11-01,DPDC,Tejgaon,RealMLP,Training from scratch,Validation,consumption_mwh,22927.0,22379.458984375
+2021-12-01,DPDC,Adabor,RealMLP,Training from scratch,Validation,consumption_mwh,16944.0,20348.81640625
+2021-12-01,DPDC,Banasree,RealMLP,Training from scratch,Validation,consumption_mwh,12563.0,12145.1796875
+2021-12-01,DPDC,Lalbag,RealMLP,Training from scratch,Validation,consumption_mwh,29978.0,28534.3359375
+2021-12-01,DPDC,Narinda,RealMLP,Training from scratch,Validation,consumption_mwh,8266.0,8734.4716796875
+2021-12-01,DPDC,Rajarbag,RealMLP,Training from scratch,Validation,consumption_mwh,10016.0,10262.2158203125
+2021-12-01,DPDC,Sher-e-Bangla Nagar,RealMLP,Training from scratch,Validation,consumption_mwh,14314.0,14128.7646484375
+2022-01-01,DPDC,Paribag,RealMLP,Training from scratch,Validation,consumption_mwh,18598.0,20340.6640625
+2022-01-01,DPDC,Postogola,RealMLP,Training from scratch,Validation,consumption_mwh,9178.0,10649.3505859375
+2022-01-01,DPDC,Tejgaon,RealMLP,Training from scratch,Validation,consumption_mwh,19370.0,19524.009765625
+2022-10-01,DPDC,Banglabazar,RealMLP,Training from scratch,Validation,consumption_mwh,13765.0,14485.37109375
+2022-10-01,DPDC,Demra,RealMLP,Training from scratch,Validation,consumption_mwh,17862.0,19273.107421875
+2022-10-01,DPDC,Dhanmondi,RealMLP,Training from scratch,Validation,consumption_mwh,20131.0,18759.0546875
+2022-10-01,DPDC,Mogbazar,RealMLP,Training from scratch,Validation,consumption_mwh,16686.0,16652.166015625
+2022-10-01,DPDC,Narayanganj (West),RealMLP,Training from scratch,Validation,consumption_mwh,26890.0,27743.62109375
+2022-10-01,DPDC,Narinda,RealMLP,Training from scratch,Validation,consumption_mwh,12324.0,13125.322265625
+2022-10-01,DPDC,Postogola,RealMLP,Training from scratch,Validation,consumption_mwh,13777.0,15325.9169921875
+2022-10-01,DPDC,Tejgaon,RealMLP,Training from scratch,Validation,consumption_mwh,27243.0,27104.8984375
+2024-04-01,DPDC,Banasree,RealMLP,Training from scratch,Validation,consumption_mwh,26076.0,20075.169921875
+2024-04-01,DPDC,Fatulla,RealMLP,Training from scratch,Validation,consumption_mwh,29099.0,30700.41015625
+2024-04-01,DPDC,Kazla,RealMLP,Training from scratch,Validation,consumption_mwh,33512.0,32034.5234375
+2024-04-01,DPDC,Lalbag,RealMLP,Training from scratch,Validation,consumption_mwh,26719.0,31660.572265625
+2024-04-01,DPDC,Sher-e-Bangla Nagar,RealMLP,Training from scratch,Validation,consumption_mwh,22644.0,21014.830078125
+2024-06-01,DPDC,Azimpur,RealMLP,Training from scratch,Validation,consumption_mwh,18227.0,18794.90234375
+2024-06-01,DPDC,Bangshal,RealMLP,Training from scratch,Validation,consumption_mwh,17162.0,16431.984375
+2024-06-01,DPDC,Fatulla,RealMLP,Training from scratch,Validation,consumption_mwh,30305.0,31179.50390625
+2024-06-01,DPDC,Motijheel,RealMLP,Training from scratch,Validation,consumption_mwh,22123.0,21183.8125
+2024-06-01,DPDC,Narayanganj (West),RealMLP,Training from scratch,Validation,consumption_mwh,27005.0,26312.265625
+2024-06-01,DPDC,Narinda,RealMLP,Training from scratch,Validation,consumption_mwh,14223.0,14223.4052734375
+2024-08-01,DESCO,Dakshin Khan,RealMLP,Training from scratch,Validation,consumption_mwh,18157.0,19855.0
+2024-08-01,DESCO,Tongi (Central),RealMLP,Training from scratch,Validation,consumption_mwh,27578.0,30209.775390625
+2024-12-01,DESCO,Monipur,RealMLP,Training from scratch,Validation,consumption_mwh,14063.0,16509.3515625
+2024-12-01,DESCO,Uttar Khan,RealMLP,Training from scratch,Validation,consumption_mwh,10135.0,10553.974609375
+2025-07-01,DESCO,Dakshin Khan,RealMLP,Training from scratch,Validation,consumption_mwh,20031.0,19656.857421875
+2025-07-01,DPDC,Kamrangirchar,RealMLP,Training from scratch,Validation,consumption_mwh,48204.0,38784.234375
+2025-07-01,DPDC,Khilgaon,RealMLP,Training from scratch,Validation,consumption_mwh,17598.0,15281.474609375
+2025-07-01,DPDC,Narayanganj (East),RealMLP,Training from scratch,Validation,consumption_mwh,34703.0,27432.671875
+2025-07-01,DPDC,Postogola,RealMLP,Training from scratch,Validation,consumption_mwh,16543.0,15606.90625
+2025-07-01,DPDC,Ramna,RealMLP,Training from scratch,Validation,consumption_mwh,28258.0,22419.27734375
+2025-07-01,DPDC,Sitalakhya,RealMLP,Training from scratch,Validation,consumption_mwh,72022.0,59787.1484375
+2025-08-01,DESCO,Tongi (Central),RealMLP,Training from scratch,Validation,consumption_mwh,28899.0,30209.775390625
+2025-08-01,DPDC,Kakrail,RealMLP,Training from scratch,Validation,consumption_mwh,27829.0,24062.314453125
+2025-08-01,DPDC,Motijheel,RealMLP,Training from scratch,Validation,consumption_mwh,25088.0,21399.23828125
+2025-08-01,DPDC,Mugdapara,RealMLP,Training from scratch,Validation,consumption_mwh,19947.0,16613.318359375
+2025-08-01,DPDC,Rajarbag,RealMLP,Training from scratch,Validation,consumption_mwh,19385.0,17326.03515625
+2025-11-01,DESCO,Agargaon,RealMLP,Training from scratch,Validation,consumption_mwh,14036.0,14426.08203125
+2025-11-01,DESCO,Uttara (East),RealMLP,Training from scratch,Validation,consumption_mwh,32765.0,40713.203125
+2025-12-01,DESCO,Badda,RealMLP,Training from scratch,Validation,consumption_mwh,19818.0,21717.95703125
+2025-12-01,DESCO,Kafrul,RealMLP,Training from scratch,Validation,consumption_mwh,17841.0,17423.4765625
+2025-12-01,DESCO,Monipur,RealMLP,Training from scratch,Validation,consumption_mwh,14735.0,16509.3515625
+2025-12-01,DESCO,Tongi (Central),RealMLP,Training from scratch,Validation,consumption_mwh,23474.0,22686.3046875
+2025-12-01,DESCO,Uttara (East),RealMLP,Training from scratch,Validation,consumption_mwh,27117.0,35815.6171875
+2026-05-01,DPDC,Azimpur,RealMLP,Training from scratch,Validation,consumption_mwh,18524.0,18750.189453125
+2026-05-01,DPDC,Bangshal,RealMLP,Training from scratch,Validation,consumption_mwh,18784.0,16264.76953125
+2026-05-01,DPDC,Matuail,RealMLP,Training from scratch,Validation,consumption_mwh,25957.0,21415.75
+2026-05-01,DPDC,Sher-e-Bangla Nagar,RealMLP,Training from scratch,Validation,consumption_mwh,22207.0,21935.494140625
+2026-05-01,DPDC,Sitalakhya,RealMLP,Training from scratch,Validation,consumption_mwh,74123.0,61594.2578125
+2026-06-01,DPDC,Banglabazar,RealMLP,Training from scratch,Validation,consumption_mwh,16207.0,15700.39453125
+2026-06-01,DPDC,Jigatola,RealMLP,Training from scratch,Validation,consumption_mwh,29614.0,26105.439453125
+2026-06-01,DPDC,Mugdapara,RealMLP,Training from scratch,Validation,consumption_mwh,21079.0,16796.345703125
+2026-06-01,DPDC,Narayanganj (West),RealMLP,Training from scratch,Validation,consumption_mwh,28698.0,26312.265625
+2026-06-01,DPDC,Narinda,RealMLP,Training from scratch,Validation,consumption_mwh,14721.0,14223.4052734375
+2026-06-01,DPDC,Postogola,RealMLP,Training from scratch,Validation,consumption_mwh,15421.0,15369.7685546875
+2021-01-01,DPDC,Azimpur,RealMLP,Training from scratch,Validation,system_loss_percent,4.56,1.536573886871338
+2021-01-01,DPDC,Bashaboo,RealMLP,Training from scratch,Validation,system_loss_percent,9.53,4.754632949829102
+2021-01-01,DPDC,Jurain,RealMLP,Training from scratch,Validation,system_loss_percent,8.42,6.554038047790527
+2021-01-01,DPDC,Kazla,RealMLP,Training from scratch,Validation,system_loss_percent,4.47,3.4818363189697266
+2021-01-01,DPDC,Matuail,RealMLP,Training from scratch,Validation,system_loss_percent,4.84,5.793819427490234
+2021-01-01,DPDC,Narayanganj (East),RealMLP,Training from scratch,Validation,system_loss_percent,5.81,4.490226745605469
+2021-03-01,DPDC,Banglabazar,RealMLP,Training from scratch,Validation,system_loss_percent,3.42,8.936147689819336
+2021-03-01,DPDC,Demra,RealMLP,Training from scratch,Validation,system_loss_percent,12.22,10.048606872558594
+2021-03-01,DPDC,Ramna,RealMLP,Training from scratch,Validation,system_loss_percent,2.35,3.236941337585449
+2021-03-01,DPDC,Shamoli,RealMLP,Training from scratch,Validation,system_loss_percent,7.59,8.441099166870117
+2021-03-01,DPDC,Sitalakhya,RealMLP,Training from scratch,Validation,system_loss_percent,6.33,6.327098846435547
+2021-03-01,DPDC,Tejgaon,RealMLP,Training from scratch,Validation,system_loss_percent,9.17,6.57627534866333
+2021-04-01,DPDC,Banasree,RealMLP,Training from scratch,Validation,system_loss_percent,7.44,6.863340377807617
+2021-04-01,DPDC,Demra,RealMLP,Training from scratch,Validation,system_loss_percent,13.74,8.255167007446289
+2021-04-01,DPDC,Kazla,RealMLP,Training from scratch,Validation,system_loss_percent,7.37,7.974352836608887
+2021-04-01,DPDC,Lalbag,RealMLP,Training from scratch,Validation,system_loss_percent,4.75,5.908657073974609
+2021-04-01,DPDC,Mogbazar,RealMLP,Training from scratch,Validation,system_loss_percent,7.51,6.425246238708496
+2021-04-01,DPDC,Ramna,RealMLP,Training from scratch,Validation,system_loss_percent,5.83,5.249693393707275
+2021-04-01,DPDC,Shyampur,RealMLP,Training from scratch,Validation,system_loss_percent,5.24,5.626890659332275
+2021-05-01,DPDC,Banglabazar,RealMLP,Training from scratch,Validation,system_loss_percent,6.3,8.813626289367676
+2021-05-01,DPDC,Demra,RealMLP,Training from scratch,Validation,system_loss_percent,5.45,9.80240249633789
+2021-05-01,DPDC,Fatulla,RealMLP,Training from scratch,Validation,system_loss_percent,4.17,7.169284820556641
+2021-05-01,DPDC,Jigatola,RealMLP,Training from scratch,Validation,system_loss_percent,2.03,6.292782306671143
+2021-05-01,DPDC,Khilgaon,RealMLP,Training from scratch,Validation,system_loss_percent,7.14,6.480039119720459
+2021-05-01,DPDC,Lalbag,RealMLP,Training from scratch,Validation,system_loss_percent,3.9,6.854246139526367
+2021-05-01,DPDC,Matuail,RealMLP,Training from scratch,Validation,system_loss_percent,9.79,7.30976676940918
+2021-05-01,DPDC,Swamibag,RealMLP,Training from scratch,Validation,system_loss_percent,9.78,10.994686126708984
+2021-06-01,DPDC,Kazla,RealMLP,Training from scratch,Validation,system_loss_percent,5.06,9.634397506713867
+2021-06-01,DPDC,Narinda,RealMLP,Training from scratch,Validation,system_loss_percent,2.24,8.261361122131348
+2021-06-01,DPDC,Rajarbag,RealMLP,Training from scratch,Validation,system_loss_percent,3.49,8.883968353271484
+2021-06-01,DPDC,Sitalakhya,RealMLP,Training from scratch,Validation,system_loss_percent,9.98,5.328396320343018
+2021-07-01,DPDC,Dhanmondi,RealMLP,Training from scratch,Validation,system_loss_percent,7.85,4.789848327636719
+2021-07-01,DPDC,Fatulla,RealMLP,Training from scratch,Validation,system_loss_percent,5.32,6.113247394561768
+2021-07-01,DPDC,Jigatola,RealMLP,Training from scratch,Validation,system_loss_percent,6.57,4.783513069152832
+2021-07-01,DPDC,Motijheel,RealMLP,Training from scratch,Validation,system_loss_percent,2.17,3.916287422180176
+2021-07-01,DPDC,Rajarbag,RealMLP,Training from scratch,Validation,system_loss_percent,7.51,5.301855564117432
+2021-08-01,DPDC,Banasree,RealMLP,Training from scratch,Validation,system_loss_percent,5.61,4.526151180267334
+2021-08-01,DPDC,Bangshal,RealMLP,Training from scratch,Validation,system_loss_percent,9.64,5.716742038726807
+2021-08-01,DPDC,Bashaboo,RealMLP,Training from scratch,Validation,system_loss_percent,3.74,5.725433826446533
+2021-08-01,DPDC,Dhanmondi,RealMLP,Training from scratch,Validation,system_loss_percent,7.37,4.35725212097168
+2021-08-01,DPDC,Fatulla,RealMLP,Training from scratch,Validation,system_loss_percent,8.97,5.6038360595703125
+2021-09-01,DPDC,Khilgaon,RealMLP,Training from scratch,Validation,system_loss_percent,4.7,4.977636814117432
+2021-09-01,DPDC,Narayanganj (West),RealMLP,Training from scratch,Validation,system_loss_percent,6.57,8.035049438476562
+2021-09-01,DPDC,Postogola,RealMLP,Training from scratch,Validation,system_loss_percent,4.38,5.841981887817383
+2021-09-01,DPDC,Rajarbag,RealMLP,Training from scratch,Validation,system_loss_percent,3.91,4.339462757110596
+2021-09-01,DPDC,Siddhirganj,RealMLP,Training from scratch,Validation,system_loss_percent,8.36,5.760869026184082
+2021-10-01,DPDC,Maniknagar,RealMLP,Training from scratch,Validation,system_loss_percent,12.22,7.870109558105469
+2021-10-01,DPDC,Narinda,RealMLP,Training from scratch,Validation,system_loss_percent,4.02,7.392876625061035
+2021-11-01,DPDC,Bashaboo,RealMLP,Training from scratch,Validation,system_loss_percent,3.03,3.956696033477783
+2021-11-01,DPDC,Kazla,RealMLP,Training from scratch,Validation,system_loss_percent,3.48,2.4459822177886963
+2021-11-01,DPDC,Narayanganj (West),RealMLP,Training from scratch,Validation,system_loss_percent,5.75,6.719922065734863
+2021-11-01,DPDC,Shyampur,RealMLP,Training from scratch,Validation,system_loss_percent,0.67,0.8284454345703125
+2021-11-01,DPDC,Tejgaon,RealMLP,Training from scratch,Validation,system_loss_percent,3.65,3.1638128757476807
+2021-12-01,DPDC,Adabor,RealMLP,Training from scratch,Validation,system_loss_percent,5.47,5.264187812805176
+2021-12-01,DPDC,Banasree,RealMLP,Training from scratch,Validation,system_loss_percent,-1.51,5.143909931182861
+2021-12-01,DPDC,Lalbag,RealMLP,Training from scratch,Validation,system_loss_percent,1.58,2.2416086196899414
+2021-12-01,DPDC,Narinda,RealMLP,Training from scratch,Validation,system_loss_percent,4.95,7.290793418884277
+2021-12-01,DPDC,Rajarbag,RealMLP,Training from scratch,Validation,system_loss_percent,1.02,0.4189300537109375
+2021-12-01,DPDC,Sher-e-Bangla Nagar,RealMLP,Training from scratch,Validation,system_loss_percent,4.25,2.9946353435516357
+2022-01-01,DPDC,Paribag,RealMLP,Training from scratch,Validation,system_loss_percent,2.0,4.578660488128662
+2022-01-01,DPDC,Postogola,RealMLP,Training from scratch,Validation,system_loss_percent,3.95,3.2404913902282715
+2022-01-01,DPDC,Tejgaon,RealMLP,Training from scratch,Validation,system_loss_percent,2.59,2.5998494625091553
+2022-10-01,DPDC,Banglabazar,RealMLP,Training from scratch,Validation,system_loss_percent,8.72,4.76281213760376
+2022-10-01,DPDC,Demra,RealMLP,Training from scratch,Validation,system_loss_percent,8.94,8.06393814086914
+2022-10-01,DPDC,Dhanmondi,RealMLP,Training from scratch,Validation,system_loss_percent,0.1,5.201817989349365
+2022-10-01,DPDC,Mogbazar,RealMLP,Training from scratch,Validation,system_loss_percent,3.22,4.882235527038574
+2022-10-01,DPDC,Narayanganj (West),RealMLP,Training from scratch,Validation,system_loss_percent,6.2,7.8284592628479
+2022-10-01,DPDC,Narinda,RealMLP,Training from scratch,Validation,system_loss_percent,4.13,7.392876625061035
+2022-10-01,DPDC,Postogola,RealMLP,Training from scratch,Validation,system_loss_percent,5.2,3.88771390914917
+2022-10-01,DPDC,Tejgaon,RealMLP,Training from scratch,Validation,system_loss_percent,3.93,4.3858113288879395
+2024-04-01,DPDC,Banasree,RealMLP,Training from scratch,Validation,system_loss_percent,1.46,6.863340377807617
+2024-04-01,DPDC,Fatulla,RealMLP,Training from scratch,Validation,system_loss_percent,7.85,7.600141525268555
+2024-04-01,DPDC,Kazla,RealMLP,Training from scratch,Validation,system_loss_percent,4.36,7.974352836608887
+2024-04-01,DPDC,Lalbag,RealMLP,Training from scratch,Validation,system_loss_percent,9.87,5.908657073974609
+2024-04-01,DPDC,Sher-e-Bangla Nagar,RealMLP,Training from scratch,Validation,system_loss_percent,7.84,6.721317768096924
+2024-06-01,DPDC,Azimpur,RealMLP,Training from scratch,Validation,system_loss_percent,9.91,9.027633666992188
+2024-06-01,DPDC,Bangshal,RealMLP,Training from scratch,Validation,system_loss_percent,12.19,8.870828628540039
+2024-06-01,DPDC,Fatulla,RealMLP,Training from scratch,Validation,system_loss_percent,13.24,8.511991500854492
+2024-06-01,DPDC,Motijheel,RealMLP,Training from scratch,Validation,system_loss_percent,2.15,6.575659275054932
+2024-06-01,DPDC,Narayanganj (West),RealMLP,Training from scratch,Validation,system_loss_percent,12.55,9.489495277404785
+2024-06-01,DPDC,Narinda,RealMLP,Training from scratch,Validation,system_loss_percent,3.76,8.261361122131348
+2024-08-01,DESCO,Dakshin Khan,RealMLP,Training from scratch,Validation,system_loss_percent,5.27,4.568993091583252
+2024-08-01,DESCO,Tongi (Central),RealMLP,Training from scratch,Validation,system_loss_percent,7.66,7.121996879577637
+2024-12-01,DESCO,Monipur,RealMLP,Training from scratch,Validation,system_loss_percent,1.49,2.4435291290283203
+2024-12-01,DESCO,Uttar Khan,RealMLP,Training from scratch,Validation,system_loss_percent,3.15,3.4701952934265137
+2025-07-01,DESCO,Dakshin Khan,RealMLP,Training from scratch,Validation,system_loss_percent,3.14,4.8125529289245605
+2025-07-01,DPDC,Kamrangirchar,RealMLP,Training from scratch,Validation,system_loss_percent,3.45,7.006875038146973
+2025-07-01,DPDC,Khilgaon,RealMLP,Training from scratch,Validation,system_loss_percent,2.43,5.845880508422852
+2025-07-01,DPDC,Narayanganj (East),RealMLP,Training from scratch,Validation,system_loss_percent,1.12,8.09889030456543
+2025-07-01,DPDC,Postogola,RealMLP,Training from scratch,Validation,system_loss_percent,2.25,6.518010139465332
+2025-07-01,DPDC,Ramna,RealMLP,Training from scratch,Validation,system_loss_percent,3.57,2.916461706161499
+2025-07-01,DPDC,Sitalakhya,RealMLP,Training from scratch,Validation,system_loss_percent,2.42,5.597799777984619
+2025-08-01,DESCO,Tongi (Central),RealMLP,Training from scratch,Validation,system_loss_percent,6.64,7.121996879577637
+2025-08-01,DPDC,Kakrail,RealMLP,Training from scratch,Validation,system_loss_percent,1.05,4.386518478393555
+2025-08-01,DPDC,Motijheel,RealMLP,Training from scratch,Validation,system_loss_percent,3.19,3.517906665802002
+2025-08-01,DPDC,Mugdapara,RealMLP,Training from scratch,Validation,system_loss_percent,8.78,7.231668949127197
+2025-08-01,DPDC,Rajarbag,RealMLP,Training from scratch,Validation,system_loss_percent,4.27,4.453186988830566
+2025-11-01,DESCO,Agargaon,RealMLP,Training from scratch,Validation,system_loss_percent,2.62,2.5961973667144775
+2025-11-01,DESCO,Uttara (East),RealMLP,Training from scratch,Validation,system_loss_percent,1.32,0.4612560272216797
+2025-12-01,DESCO,Badda,RealMLP,Training from scratch,Validation,system_loss_percent,1.46,3.282500982284546
+2025-12-01,DESCO,Kafrul,RealMLP,Training from scratch,Validation,system_loss_percent,6.97,6.783746719360352
+2025-12-01,DESCO,Monipur,RealMLP,Training from scratch,Validation,system_loss_percent,1.38,2.4435291290283203
+2025-12-01,DESCO,Tongi (Central),RealMLP,Training from scratch,Validation,system_loss_percent,5.93,5.816068172454834
+2025-12-01,DESCO,Uttara (East),RealMLP,Training from scratch,Validation,system_loss_percent,1.28,0.7892217636108398
+2026-05-01,DPDC,Azimpur,RealMLP,Training from scratch,Validation,system_loss_percent,7.69,5.32224178314209
+2026-05-01,DPDC,Bangshal,RealMLP,Training from scratch,Validation,system_loss_percent,4.59,8.271308898925781
+2026-05-01,DPDC,Matuail,RealMLP,Training from scratch,Validation,system_loss_percent,8.92,7.30976676940918
+2026-05-01,DPDC,Sher-e-Bangla Nagar,RealMLP,Training from scratch,Validation,system_loss_percent,8.85,5.116554260253906
+2026-05-01,DPDC,Sitalakhya,RealMLP,Training from scratch,Validation,system_loss_percent,1.57,5.925159931182861
+2026-06-01,DPDC,Banglabazar,RealMLP,Training from scratch,Validation,system_loss_percent,9.62,9.772045135498047
+2026-06-01,DPDC,Jigatola,RealMLP,Training from scratch,Validation,system_loss_percent,5.26,6.421840667724609
+2026-06-01,DPDC,Mugdapara,RealMLP,Training from scratch,Validation,system_loss_percent,9.72,5.974295616149902
+2026-06-01,DPDC,Narayanganj (West),RealMLP,Training from scratch,Validation,system_loss_percent,9.92,9.489496231079102
+2026-06-01,DPDC,Narinda,RealMLP,Training from scratch,Validation,system_loss_percent,7.6,8.261361122131348
+2026-06-01,DPDC,Postogola,RealMLP,Training from scratch,Validation,system_loss_percent,9.82,11.99224853515625

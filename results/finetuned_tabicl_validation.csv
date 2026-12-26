@@ -1,0 +1,231 @@
+date,utility,division,model,training_mode,split,target,actual,predicted
+2021-01-01,DPDC,Azimpur,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,10319.0,11232.877
+2021-01-01,DPDC,Bashaboo,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,6751.0,7116.84
+2021-01-01,DPDC,Jurain,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,19858.0,19552.746
+2021-01-01,DPDC,Kazla,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,25765.0,29872.754
+2021-01-01,DPDC,Matuail,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,13534.0,14885.857
+2021-01-01,DPDC,Narayanganj (East),Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,21975.0,20060.457
+2021-03-01,DPDC,Banglabazar,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,14850.0,13887.002
+2021-03-01,DPDC,Demra,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,17608.0,17599.824
+2021-03-01,DPDC,Ramna,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,21674.0,22762.568
+2021-03-01,DPDC,Shamoli,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,14082.0,13703.63
+2021-03-01,DPDC,Sitalakhya,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,55936.0,57870.098
+2021-03-01,DPDC,Tejgaon,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,26512.0,27569.455
+2021-04-01,DPDC,Banasree,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,19225.0,19914.596
+2021-04-01,DPDC,Demra,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,18573.0,22567.773
+2021-04-01,DPDC,Kazla,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,30619.0,33070.914
+2021-04-01,DPDC,Lalbag,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,31456.0,33820.895
+2021-04-01,DPDC,Mogbazar,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,17076.0,20032.959
+2021-04-01,DPDC,Ramna,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,18718.0,25853.734
+2021-04-01,DPDC,Shyampur,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,73625.0,54935.016
+2021-05-01,DPDC,Banglabazar,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,13698.0,14803.826
+2021-05-01,DPDC,Demra,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,19589.0,21445.713
+2021-05-01,DPDC,Fatulla,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,29124.0,35845.305
+2021-05-01,DPDC,Jigatola,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,24460.0,26032.21
+2021-05-01,DPDC,Khilgaon,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,13251.0,14208.068
+2021-05-01,DPDC,Lalbag,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,25258.0,34839.58
+2021-05-01,DPDC,Matuail,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,17646.0,20424.393
+2021-05-01,DPDC,Swamibag,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,12323.0,13351.77
+2021-06-01,DPDC,Kazla,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,29533.0,32311.484
+2021-06-01,DPDC,Narinda,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,12673.0,12402.515
+2021-06-01,DPDC,Rajarbag,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,14937.0,18403.125
+2021-06-01,DPDC,Sitalakhya,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,46707.0,70472.8
+2021-07-01,DPDC,Dhanmondi,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,19301.0,24005.957
+2021-07-01,DPDC,Fatulla,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,25169.0,35694.082
+2021-07-01,DPDC,Jigatola,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,21837.0,29664.922
+2021-07-01,DPDC,Motijheel,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,17124.0,21019.277
+2021-07-01,DPDC,Rajarbag,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,14755.0,16404.697
+2021-08-01,DPDC,Banasree,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,20236.0,27939.371
+2021-08-01,DPDC,Bangshal,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,16746.0,18422.418
+2021-08-01,DPDC,Bashaboo,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,13079.0,14446.672
+2021-08-01,DPDC,Dhanmondi,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,20478.0,24692.053
+2021-08-01,DPDC,Fatulla,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,31362.0,36368.633
+2021-09-01,DPDC,Khilgaon,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,14532.0,14951.346
+2021-09-01,DPDC,Narayanganj (West),Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,29365.0,29206.244
+2021-09-01,DPDC,Postogola,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,15326.0,14551.678
+2021-09-01,DPDC,Rajarbag,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,16809.0,16868.7
+2021-09-01,DPDC,Siddhirganj,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,43999.0,42160.96
+2021-10-01,DPDC,Maniknagar,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,16873.0,16934.43
+2021-10-01,DPDC,Narinda,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,13816.0,12617.097
+2021-11-01,DPDC,Bashaboo,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,9176.0,9653.303
+2021-11-01,DPDC,Kazla,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,31327.0,31153.902
+2021-11-01,DPDC,Narayanganj (West),Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,24033.0,24404.97
+2021-11-01,DPDC,Shyampur,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,67851.0,65422.73
+2021-11-01,DPDC,Tejgaon,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,22927.0,22915.072
+2021-12-01,DPDC,Adabor,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,16944.0,17161.422
+2021-12-01,DPDC,Banasree,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,12563.0,12496.111
+2021-12-01,DPDC,Lalbag,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,29978.0,29172.248
+2021-12-01,DPDC,Narinda,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,8266.0,10167.612
+2021-12-01,DPDC,Rajarbag,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,10016.0,10479.1875
+2021-12-01,DPDC,Sher-e-Bangla Nagar,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,14314.0,14352.275
+2022-01-01,DPDC,Paribag,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,18598.0,17874.654
+2022-01-01,DPDC,Postogola,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,9178.0,9388.719
+2022-01-01,DPDC,Tejgaon,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,19370.0,19927.068
+2022-10-01,DPDC,Banglabazar,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,13765.0,15330.338
+2022-10-01,DPDC,Demra,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,17862.0,19525.273
+2022-10-01,DPDC,Dhanmondi,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,20131.0,21094.178
+2022-10-01,DPDC,Mogbazar,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,16686.0,17348.324
+2022-10-01,DPDC,Narayanganj (West),Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,26890.0,29789.447
+2022-10-01,DPDC,Narinda,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,12324.0,12617.097
+2022-10-01,DPDC,Postogola,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,13777.0,14235.523
+2022-10-01,DPDC,Tejgaon,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,27243.0,30017.215
+2024-04-01,DPDC,Banasree,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,26076.0,19914.596
+2024-04-01,DPDC,Fatulla,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,29099.0,34190.94
+2024-04-01,DPDC,Kazla,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,33512.0,33070.914
+2024-04-01,DPDC,Lalbag,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,26719.0,33820.895
+2024-04-01,DPDC,Sher-e-Bangla Nagar,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,22644.0,19580.414
+2024-06-01,DPDC,Azimpur,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,18227.0,21122.096
+2024-06-01,DPDC,Bangshal,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,17162.0,17894.271
+2024-06-01,DPDC,Fatulla,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,30305.0,33402.062
+2024-06-01,DPDC,Motijheel,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,22123.0,24317.74
+2024-06-01,DPDC,Narayanganj (West),Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,27005.0,26435.236
+2024-06-01,DPDC,Narinda,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,14223.0,12402.515
+2024-08-01,DESCO,Dakshin Khan,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,18157.0,20503.713
+2024-08-01,DESCO,Tongi (Central),Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,27578.0,28440.611
+2024-12-01,DESCO,Monipur,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,14063.0,15755.145
+2024-12-01,DESCO,Uttar Khan,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,10135.0,10728.888
+2025-07-01,DESCO,Dakshin Khan,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,20031.0,18947.738
+2025-07-01,DPDC,Kamrangirchar,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,48204.0,27003.691
+2025-07-01,DPDC,Khilgaon,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,17598.0,14071.85
+2025-07-01,DPDC,Narayanganj (East),Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,34703.0,25144.113
+2025-07-01,DPDC,Postogola,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,16543.0,13659.513
+2025-07-01,DPDC,Ramna,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,28258.0,18174.373
+2025-07-01,DPDC,Sitalakhya,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,72022.0,39089.207
+2025-08-01,DESCO,Tongi (Central),Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,28899.0,28440.611
+2025-08-01,DPDC,Kakrail,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,27829.0,23424.697
+2025-08-01,DPDC,Motijheel,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,25088.0,20443.594
+2025-08-01,DPDC,Mugdapara,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,19947.0,15540.955
+2025-08-01,DPDC,Rajarbag,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,19385.0,16525.7
+2025-11-01,DESCO,Agargaon,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,14036.0,15412.32
+2025-11-01,DESCO,Uttara (East),Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,32765.0,28569.957
+2025-12-01,DESCO,Badda,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,19818.0,19205.64
+2025-12-01,DESCO,Kafrul,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,17841.0,17690.562
+2025-12-01,DESCO,Monipur,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,14735.0,15755.145
+2025-12-01,DESCO,Tongi (Central),Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,23474.0,21760.877
+2025-12-01,DESCO,Uttara (East),Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,27117.0,25999.475
+2026-05-01,DPDC,Azimpur,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,18524.0,17663.309
+2026-05-01,DPDC,Bangshal,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,18784.0,16924.586
+2026-05-01,DPDC,Matuail,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,25957.0,20424.393
+2026-05-01,DPDC,Sher-e-Bangla Nagar,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,22207.0,18450.45
+2026-05-01,DPDC,Sitalakhya,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,74123.0,60406.82
+2026-06-01,DPDC,Banglabazar,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,16207.0,14287.086
+2026-06-01,DPDC,Jigatola,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,29614.0,23173.77
+2026-06-01,DPDC,Mugdapara,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,21079.0,17461.504
+2026-06-01,DPDC,Narayanganj (West),Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,28698.0,26435.236
+2026-06-01,DPDC,Narinda,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,14721.0,12402.515
+2026-06-01,DPDC,Postogola,Fine-tuned TabICLv2,Fine-tuned,Validation,consumption_mwh,15421.0,13658.435
+2021-01-01,DPDC,Azimpur,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,4.56,0.21305323
+2021-01-01,DPDC,Bashaboo,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,9.53,4.5193987
+2021-01-01,DPDC,Jurain,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,8.42,7.310415
+2021-01-01,DPDC,Kazla,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,4.47,3.4768898
+2021-01-01,DPDC,Matuail,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,4.84,6.6980233
+2021-01-01,DPDC,Narayanganj (East),Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,5.81,6.5635905
+2021-03-01,DPDC,Banglabazar,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,3.42,10.515718
+2021-03-01,DPDC,Demra,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,12.22,9.411212
+2021-03-01,DPDC,Ramna,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,2.35,6.1188107
+2021-03-01,DPDC,Shamoli,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,7.59,7.560965
+2021-03-01,DPDC,Sitalakhya,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,6.33,4.608388
+2021-03-01,DPDC,Tejgaon,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,9.17,7.371814
+2021-04-01,DPDC,Banasree,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,7.44,6.2727184
+2021-04-01,DPDC,Demra,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,13.74,7.045689
+2021-04-01,DPDC,Kazla,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,7.37,6.5219955
+2021-04-01,DPDC,Lalbag,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,4.75,6.4839125
+2021-04-01,DPDC,Mogbazar,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,7.51,3.435262
+2021-04-01,DPDC,Ramna,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,5.83,2.545003
+2021-04-01,DPDC,Shyampur,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,5.24,2.1957343
+2021-05-01,DPDC,Banglabazar,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,6.3,9.895185
+2021-05-01,DPDC,Demra,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,5.45,9.034384
+2021-05-01,DPDC,Fatulla,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,4.17,5.674894
+2021-05-01,DPDC,Jigatola,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,2.03,7.0961885
+2021-05-01,DPDC,Khilgaon,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,7.14,5.709774
+2021-05-01,DPDC,Lalbag,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,3.9,5.955983
+2021-05-01,DPDC,Matuail,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,9.79,8.920592
+2021-05-01,DPDC,Swamibag,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,9.78,9.703165
+2021-06-01,DPDC,Kazla,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,5.06,11.3117485
+2021-06-01,DPDC,Narinda,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,2.24,7.8954124
+2021-06-01,DPDC,Rajarbag,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,3.49,9.297854
+2021-06-01,DPDC,Sitalakhya,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,9.98,3.5141525
+2021-07-01,DPDC,Dhanmondi,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,7.85,1.3806133
+2021-07-01,DPDC,Fatulla,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,5.32,6.3574905
+2021-07-01,DPDC,Jigatola,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,6.57,3.8398438
+2021-07-01,DPDC,Motijheel,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,2.17,3.6124954
+2021-07-01,DPDC,Rajarbag,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,7.51,5.256424
+2021-08-01,DPDC,Banasree,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,5.61,2.937127
+2021-08-01,DPDC,Bangshal,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,9.64,4.3876476
+2021-08-01,DPDC,Bashaboo,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,3.74,3.430855
+2021-08-01,DPDC,Dhanmondi,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,7.37,1.1582069
+2021-08-01,DPDC,Fatulla,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,8.97,6.3591986
+2021-09-01,DPDC,Khilgaon,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,4.7,3.6726687
+2021-09-01,DPDC,Narayanganj (West),Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,6.57,7.080794
+2021-09-01,DPDC,Postogola,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,4.38,3.1745455
+2021-09-01,DPDC,Rajarbag,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,3.91,4.2448535
+2021-09-01,DPDC,Siddhirganj,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,8.36,5.308149
+2021-10-01,DPDC,Maniknagar,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,12.22,7.6340857
+2021-10-01,DPDC,Narinda,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,4.02,5.7672815
+2021-11-01,DPDC,Bashaboo,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,3.03,4.7699633
+2021-11-01,DPDC,Kazla,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,3.48,3.1468894
+2021-11-01,DPDC,Narayanganj (West),Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,5.75,5.356523
+2021-11-01,DPDC,Shyampur,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,0.67,2.5283334
+2021-11-01,DPDC,Tejgaon,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,3.65,3.798927
+2021-12-01,DPDC,Adabor,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,5.47,5.064648
+2021-12-01,DPDC,Banasree,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,-1.51,4.5546865
+2021-12-01,DPDC,Lalbag,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,1.58,2.4351294
+2021-12-01,DPDC,Narinda,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,4.95,4.982905
+2021-12-01,DPDC,Rajarbag,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,1.02,1.4281478
+2021-12-01,DPDC,Sher-e-Bangla Nagar,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,4.25,4.2396364
+2022-01-01,DPDC,Paribag,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,2.0,4.7349825
+2022-01-01,DPDC,Postogola,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,3.95,3.9109726
+2022-01-01,DPDC,Tejgaon,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,2.59,3.29289
+2022-10-01,DPDC,Banglabazar,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,8.72,8.164063
+2022-10-01,DPDC,Demra,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,8.94,11.729905
+2022-10-01,DPDC,Dhanmondi,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,0.1,7.4055457
+2022-10-01,DPDC,Mogbazar,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,3.22,7.7125425
+2022-10-01,DPDC,Narayanganj (West),Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,6.2,6.0128307
+2022-10-01,DPDC,Narinda,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,4.13,5.7672815
+2022-10-01,DPDC,Postogola,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,5.2,4.5800123
+2022-10-01,DPDC,Tejgaon,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,3.93,5.733097
+2024-04-01,DPDC,Banasree,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,1.46,6.2727184
+2024-04-01,DPDC,Fatulla,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,7.85,7.0966578
+2024-04-01,DPDC,Kazla,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,4.36,6.5219955
+2024-04-01,DPDC,Lalbag,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,9.87,6.4839125
+2024-04-01,DPDC,Sher-e-Bangla Nagar,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,7.84,6.399119
+2024-06-01,DPDC,Azimpur,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,9.91,8.242938
+2024-06-01,DPDC,Bangshal,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,12.19,9.363609
+2024-06-01,DPDC,Fatulla,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,13.24,7.939558
+2024-06-01,DPDC,Motijheel,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,2.15,5.487339
+2024-06-01,DPDC,Narayanganj (West),Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,12.55,10.345974
+2024-06-01,DPDC,Narinda,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,3.76,7.8954124
+2024-08-01,DESCO,Dakshin Khan,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,5.27,2.37687
+2024-08-01,DESCO,Tongi (Central),Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,7.66,6.436266
+2024-12-01,DESCO,Monipur,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,1.49,1.5514979
+2024-12-01,DESCO,Uttar Khan,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,3.15,2.9954984
+2025-07-01,DESCO,Dakshin Khan,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,3.14,3.160252
+2025-07-01,DPDC,Kamrangirchar,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,3.45,5.633598
+2025-07-01,DPDC,Khilgaon,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,2.43,4.830521
+2025-07-01,DPDC,Narayanganj (East),Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,1.12,12.238579
+2025-07-01,DPDC,Postogola,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,2.25,2.837257
+2025-07-01,DPDC,Ramna,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,3.57,0.23668718
+2025-07-01,DPDC,Sitalakhya,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,2.42,3.304957
+2025-08-01,DESCO,Tongi (Central),Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,6.64,6.436266
+2025-08-01,DPDC,Kakrail,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,1.05,6.202453
+2025-08-01,DPDC,Motijheel,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,3.19,3.9910932
+2025-08-01,DPDC,Mugdapara,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,8.78,5.47628
+2025-08-01,DPDC,Rajarbag,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,4.27,6.1175795
+2025-11-01,DESCO,Agargaon,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,2.62,2.3713613
+2025-11-01,DESCO,Uttara (East),Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,1.32,1.1858678
+2025-12-01,DESCO,Badda,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,1.46,2.7762146
+2025-12-01,DESCO,Kafrul,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,6.97,7.9044833
+2025-12-01,DESCO,Monipur,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,1.38,1.5514979
+2025-12-01,DESCO,Tongi (Central),Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,5.93,5.8315616
+2025-12-01,DESCO,Uttara (East),Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,1.28,0.3194542
+2026-05-01,DPDC,Azimpur,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,7.69,5.376365
+2026-05-01,DPDC,Bangshal,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,4.59,4.2538147
+2026-05-01,DPDC,Matuail,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,8.92,8.920592
+2026-05-01,DPDC,Sher-e-Bangla Nagar,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,8.85,5.9994373
+2026-05-01,DPDC,Sitalakhya,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,1.57,5.506416
+2026-06-01,DPDC,Banglabazar,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,9.62,10.745861
+2026-06-01,DPDC,Jigatola,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,5.26,4.058689
+2026-06-01,DPDC,Mugdapara,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,9.72,3.8179853
+2026-06-01,DPDC,Narayanganj (West),Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,9.92,10.345974
+2026-06-01,DPDC,Narinda,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,7.6,7.8954124
+2026-06-01,DPDC,Postogola,Fine-tuned TabICLv2,Fine-tuned,Validation,system_loss_percent,9.82,13.379782

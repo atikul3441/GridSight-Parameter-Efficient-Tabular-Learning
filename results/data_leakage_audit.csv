@@ -1,0 +1,24 @@
+Check,Status,Details
+Original row count,PASS,768 rows
+Real Training row count,PASS,538 rows
+Synthetic Training row count,PASS,12000 rows
+Validation row count,PASS,115 rows
+Testing row count,PASS,115 rows
+Real Training vs Validation,PASS,0 overlapping keys
+Real Training vs Testing,PASS,0 overlapping keys
+Synthetic Training vs Validation,PASS,0 overlapping keys
+Synthetic Training vs Testing,PASS,0 overlapping keys
+Validation vs Testing,PASS,0 overlapping keys
+Synthetic keys belong to training source,PASS,0 unexpected keys
+Original dataset partition,PASS,768 unique keys
+Original duplicate keys,PASS,0 duplicates
+Real Training duplicate keys,PASS,0 duplicates
+Validation duplicate keys,PASS,0 duplicates
+Testing duplicate keys,PASS,0 duplicates
+Synthetic vs Validation exact rows,PASS,0 matching rows
+Synthetic vs Testing exact rows,PASS,0 matching rows
+Target and direct energy-derived proxies excluded,PASS,set()
+processed_train_synthetic.csv,PASS,Dataset integrity
+processed_validation.csv,PASS,Dataset integrity
+processed_test.csv,PASS,Dataset integrity
+train_real.csv,PASS,Dataset integrity

@@ -1,0 +1,109 @@
+Model,Target,Level,Feature,Mean_Abs_SHAP,Relative_Importance_Pct
+Fine-tuned TabICLv2,consumption_mwh,Grouped,Calendar,2861.052532196045,21.97095995838052
+Fine-tuned TabICLv2,consumption_mwh,Grouped,Location,10160.920734405518,78.02904004161948
+Fine-tuned TabICLv2,consumption_mwh,Individual,days_in_month,100.83346557617188,0.7390607911195726
+Fine-tuned TabICLv2,consumption_mwh,Individual,division,9904.608804702759,72.59601737484397
+Fine-tuned TabICLv2,consumption_mwh,Individual,month_cos,1615.3238487243652,11.83954666965901
+Fine-tuned TabICLv2,consumption_mwh,Individual,month_number,270.6561279296875,1.983779203522137
+Fine-tuned TabICLv2,consumption_mwh,Individual,month_sin,745.5026264190674,5.464175586098234
+Fine-tuned TabICLv2,consumption_mwh,Individual,season,769.4048118591309,5.639367105896544
+Fine-tuned TabICLv2,consumption_mwh,Individual,utility,237.13060760498047,1.7380532688605355
+Fine-tuned TabICLv2,system_loss_percent,Grouped,Calendar,1.186931579373777,46.29959819600079
+Fine-tuned TabICLv2,system_loss_percent,Grouped,Location,1.3766577942296863,53.700401803999206
+Fine-tuned TabICLv2,system_loss_percent,Individual,days_in_month,0.0987300225533545,3.036889777761815
+Fine-tuned TabICLv2,system_loss_percent,Individual,division,1.1643653572537005,35.81533924103823
+Fine-tuned TabICLv2,system_loss_percent,Individual,month_cos,0.3565190345980227,10.966360421554054
+Fine-tuned TabICLv2,system_loss_percent,Individual,month_number,0.37894620606675744,11.656209831248106
+Fine-tuned TabICLv2,system_loss_percent,Individual,month_sin,0.4575073318555951,14.072713683545413
+Fine-tuned TabICLv2,system_loss_percent,Individual,season,0.44387949723750353,13.65352780092956
+Fine-tuned TabICLv2,system_loss_percent,Individual,utility,0.35107678174972534,10.798959243922825
+RealMLP,consumption_mwh,Grouped,Calendar,2547.5897178649902,20.257877271501783
+RealMLP,consumption_mwh,Grouped,Location,10028.208248138428,79.74212272849822
+RealMLP,consumption_mwh,Individual,days_in_month,99.09862518310547,0.7504797253341116
+RealMLP,consumption_mwh,Individual,division,9830.154916763306,74.44434217218581
+RealMLP,consumption_mwh,Individual,month_cos,1221.867519378662,9.253274691184115
+RealMLP,consumption_mwh,Individual,month_number,52.02917289733887,0.3940199908243799
+RealMLP,consumption_mwh,Individual,month_sin,402.99552726745605,3.0519088640809566
+RealMLP,consumption_mwh,Individual,season,1434.9714260101318,10.867123127738175
+RealMLP,consumption_mwh,Individual,utility,163.58666229248047,1.2388514286524595
+RealMLP,system_loss_percent,Grouped,Calendar,1.195384131744504,52.88169659371016
+RealMLP,system_loss_percent,Grouped,Location,1.0651033502072096,47.11830340628983
+RealMLP,system_loss_percent,Individual,days_in_month,0.08949783816933632,2.863469800523857
+RealMLP,system_loss_percent,Individual,division,1.1333098425529897,36.26007706070828
+RealMLP,system_loss_percent,Individual,month_cos,0.12354336399585009,3.9527512518000574
+RealMLP,system_loss_percent,Individual,month_number,0.030728544108569622,0.9831551227245349
+RealMLP,system_loss_percent,Individual,month_sin,0.8735016789287329,27.947554147473113
+RealMLP,system_loss_percent,Individual,season,0.6114361849613488,19.56280829120864
+RealMLP,system_loss_percent,Individual,utility,0.26348567474633455,8.43018432556152
+TabICLv2,consumption_mwh,Grouped,Calendar,2999.1647186279297,22.09301918776913
+TabICLv2,consumption_mwh,Grouped,Location,10576.004402160645,77.90698081223087
+TabICLv2,consumption_mwh,Individual,days_in_month,187.96568489074707,1.2218727752129905
+TabICLv2,consumption_mwh,Individual,division,10613.628993988037,68.99399920524334
+TabICLv2,consumption_mwh,Individual,month_cos,1836.3508625030518,11.937216763450992
+TabICLv2,consumption_mwh,Individual,month_number,487.41588592529297,3.168451739287407
+TabICLv2,consumption_mwh,Individual,month_sin,1034.2248363494873,6.72298867593335
+TabICLv2,consumption_mwh,Individual,season,935.1471424102783,6.078933156301831
+TabICLv2,consumption_mwh,Individual,utility,288.67546463012695,1.876537684570085
+TabICLv2,system_loss_percent,Grouped,Calendar,1.3414681311696768,45.66301036018095
+TabICLv2,system_loss_percent,Grouped,Location,1.5962885357439518,54.33698963981905
+TabICLv2,system_loss_percent,Individual,days_in_month,0.05740648787468672,1.60530325806621
+TabICLv2,system_loss_percent,Individual,division,1.2942485776729882,36.192101893105836
+TabICLv2,system_loss_percent,Individual,month_cos,0.42546448623761535,11.897601668989708
+TabICLv2,system_loss_percent,Individual,month_number,0.31505500292405486,8.810133512575641
+TabICLv2,system_loss_percent,Individual,month_sin,0.6235068133100867,17.435616702733615
+TabICLv2,system_loss_percent,Individual,season,0.4047239893116057,11.317618664944675
+TabICLv2,system_loss_percent,Individual,utility,0.4556471789255738,12.741624299584323
+TabM,consumption_mwh,Grouped,Calendar,2688.603931427002,20.717351819622735
+TabM,consumption_mwh,Grouped,Location,10288.942401885986,79.28264818037727
+TabM,consumption_mwh,Individual,days_in_month,75.994384765625,0.5716311050730437
+TabM,consumption_mwh,Individual,division,10204.552066802979,76.75882096700101
+TabM,consumption_mwh,Individual,month_cos,1220.8184432983398,9.183017903078666
+TabM,consumption_mwh,Individual,month_number,81.59553909301758,0.6137630868994216
+TabM,consumption_mwh,Individual,month_sin,350.6057662963867,2.6372627694940003
+TabM,consumption_mwh,Individual,season,1284.8514137268066,9.664675038142294
+TabM,consumption_mwh,Individual,utility,75.88776779174805,0.5708291303115559
+TabM,system_loss_percent,Grouped,Calendar,1.023007600568235,41.78365569388505
+TabM,system_loss_percent,Grouped,Location,1.425336335785687,58.21634430611494
+TabM,system_loss_percent,Individual,days_in_month,0.09294152492657304,2.728885434399871
+TabM,system_loss_percent,Individual,division,1.3792939586564898,40.49788505737419
+TabM,system_loss_percent,Individual,month_cos,0.3720758450217545,10.924636267524688
+TabM,system_loss_percent,Individual,month_number,0.18923598108813167,5.556217340567073
+TabM,system_loss_percent,Individual,month_sin,0.6753205680288374,19.828300246853857
+TabM,system_loss_percent,Individual,season,0.2758739357814193,8.10002166070807
+TabM,system_loss_percent,Individual,utility,0.4211001377552748,12.364053992572249
+TabPFN 3.5,consumption_mwh,Grouped,Calendar,3106.270802413804,23.468405741313504
+TabPFN 3.5,consumption_mwh,Grouped,Location,10129.697744633948,76.5315942586865
+TabPFN 3.5,consumption_mwh,Individual,days_in_month,166.2645560771651,1.2271643295689345
+TabPFN 3.5,consumption_mwh,Individual,division,9764.77590526629,72.07179305020107
+TabPFN 3.5,consumption_mwh,Individual,month_cos,1339.324660626308,9.88527854649806
+TabPFN 3.5,consumption_mwh,Individual,month_number,489.18562841360546,3.6105780323277643
+TabPFN 3.5,consumption_mwh,Individual,month_sin,400.3806976544572,2.955127190075566
+TabPFN 3.5,consumption_mwh,Individual,season,981.6096185579931,7.2450577433777985
+TabPFN 3.5,consumption_mwh,Individual,utility,407.1379547027222,3.0050011079508256
+TabPFN 3.5,system_loss_percent,Grouped,Calendar,1.12332994027485,46.62005689353799
+TabPFN 3.5,system_loss_percent,Grouped,Location,1.286212250632589,53.379943106462
+TabPFN 3.5,system_loss_percent,Individual,days_in_month,0.046323770084711904,1.7250761577101752
+TabPFN 3.5,system_loss_percent,Individual,division,1.0545319752018578,39.2702917883644
+TabPFN 3.5,system_loss_percent,Individual,month_cos,0.17128786204768257,6.378682183752671
+TabPFN 3.5,system_loss_percent,Individual,month_number,0.23158261283162088,8.624031317086185
+TabPFN 3.5,system_loss_percent,Individual,month_sin,0.3842901551447754,14.31079083310149
+TabPFN 3.5,system_loss_percent,Individual,season,0.39775048766628607,14.812047502522969
+TabPFN 3.5,system_loss_percent,Individual,utility,0.39955052881873976,14.879080217462114
+TabPFN 3.5-Fast,consumption_mwh,Grouped,Calendar,3202.551364409669,23.557232382980096
+TabPFN 3.5-Fast,consumption_mwh,Grouped,Location,10392.217801782732,76.44276761701991
+TabPFN 3.5-Fast,consumption_mwh,Individual,days_in_month,255.49686895493295,1.737064667229712
+TabPFN 3.5-Fast,consumption_mwh,Individual,division,10798.514884775546,73.41662831964645
+TabPFN 3.5-Fast,consumption_mwh,Individual,month_cos,1245.5292903202296,8.46806824312434
+TabPFN 3.5-Fast,consumption_mwh,Individual,month_number,951.6876928582168,6.470306553122452
+TabPFN 3.5-Fast,consumption_mwh,Individual,month_sin,250.26264354742707,1.7014783680594538
+TabPFN 3.5-Fast,consumption_mwh,Individual,season,817.5588988444196,5.558395617021718
+TabPFN 3.5-Fast,consumption_mwh,Individual,utility,389.4907310003511,2.648058231795875
+TabPFN 3.5-Fast,system_loss_percent,Grouped,Calendar,1.3488517559732238,48.898668300433826
+TabPFN 3.5-Fast,system_loss_percent,Grouped,Location,1.4096114146102108,51.101331699566174
+TabPFN 3.5-Fast,system_loss_percent,Individual,days_in_month,0.052969458629463124,1.879871305713226
+TabPFN 3.5-Fast,system_loss_percent,Individual,division,1.2601209665252426,44.72134146715235
+TabPFN 3.5-Fast,system_loss_percent,Individual,month_cos,0.17606754974797456,6.248588209175133
+TabPFN 3.5-Fast,system_loss_percent,Individual,month_number,0.37585270081281424,13.338907470725436
+TabPFN 3.5-Fast,system_loss_percent,Individual,month_sin,0.3852375279410576,13.671972366685134
+TabPFN 3.5-Fast,system_loss_percent,Individual,season,0.43272772219159633,15.357386108570678
+TabPFN 3.5-Fast,system_loss_percent,Individual,utility,0.13474135450399988,4.7819330719780515

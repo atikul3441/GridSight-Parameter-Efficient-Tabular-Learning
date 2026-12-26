@@ -1,0 +1,9 @@
+{
+  "manifest_sha256": "45838a7edbd1338967c8f9e8e9be6bb841d9b1c9ba58f661bb02e33293e6b7d4",
+  "artifacts": {
+    "checkpoints/tabpfn35fast_consumption_mwh.tabpfn_fit": "2984a771b8630d5b6a010263056f5ea7df8a7ba1b936fc0ee4f17cae88d05c05",
+    "checkpoints/tabpfn35fast_system_loss_percent.tabpfn_fit": "9d5eab6ff08fc89456781beb996c2f7694a8e04e0f23f602b24b9c4e1eb1cbfa",
+    "results/tabpfn35fast_validation.csv": "0368efbb3d06a7a3ca6e67599145b879d0aaee02c96a22abc54064c297ddd24e",
+    "results/tabpfn35fast_validation_metrics.csv": "e539331bd2cef58692a15f4f8d8197cf48f2a6c179240b98db22fec0508919da"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "manifest_sha256": "45838a7edbd1338967c8f9e8e9be6bb841d9b1c9ba58f661bb02e33293e6b7d4",
+  "artifacts": {
+    "checkpoints/finetuned_tabicl/20261127_234350/consumption_mwh/best.ckpt": "13de532c28ebf589bba6e64dabfe8c9c154be35d5b375ff73b2221ecafceabe7",
+    "checkpoints/finetuned_tabicl/20261127_234350/system_loss_percent/best.ckpt": "d70189c546776d5a0337a5d9208231bb46b5bd06a46c98aa04b3d85d77a205f7",
+    "results/finetuned_tabicl_validation.csv": "4d850e6bce1440b0d4b242ae3683ad760b1010ec6926304d9e1eebb20777a4df",
+    "results/finetuned_tabicl_validation_metrics.csv": "e498a7b3c692ea1f3f272f5fe09af31261b3a38ae9d27f06348a09242096696d"
+  }
+}
