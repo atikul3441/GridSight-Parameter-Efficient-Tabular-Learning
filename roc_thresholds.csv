@@ -1,0 +1,3 @@
+Target,Threshold,Quantile,Positive,Negative
+consumption_mwh,27679.380250000002,0.75,40,75
+system_loss_percent,7.9868197922705715,0.75,30,85
