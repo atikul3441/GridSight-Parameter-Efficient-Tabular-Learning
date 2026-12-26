@@ -1,0 +1,19 @@
+column_name,table_scope,data_type,unit_or_format,model_role,description,derivation_or_values,notes
+date,source_and_processed,date,YYYY-MM-DD,record_key,First day of the reporting month.,Use with utility and division to identify a source row.,Synthetic rows can share this key. Dates cover 23 separate months.
+year,source_and_processed,integer,year,descriptive,Calendar year of the observation.,Year of date.,"Observed years are 2021, 2022, 2024, 2025 and 2026."
+month,source_and_processed,string,English month name,descriptive,Name of the reporting month.,Month of date.,The model uses month_number and the calendar features below.
+division,source_and_processed,category,service area,input,Electricity distribution service area within a utility.,DPDC NOCS or DESCO S&D division.,Part of the source key. The source table covers 60 utility and division pairs.
+utility,source_and_processed,category,provider code,input,Electricity distributor serving the division.,DPDC or DESCO.,Part of the source key.
+energy_purchased_kwh,source_and_processed,number,kWh,accounting_only,Energy purchased or imported for the division in the reporting month.,Denominator of the system loss calculation.,Excluded from model inputs to prevent same-month target reconstruction.
+energy_sold_kwh,source_and_processed,number,kWh,accounting_only,Energy sold to customers during the reporting month.,Source quantity for consumption_mwh.,Excluded from model inputs because it determines consumption.
+consumption_mwh,source_and_processed,number,MWh,target,Monthly electricity consumption measured as billed energy sold.,energy_sold_kwh / 1000,The consumption model predicts this value separately.
+loss_mwh,source_and_processed,number,MWh,accounting_only,Difference between purchased and sold energy.,(energy_purchased_kwh - energy_sold_kwh) / 1000,Signed values are retained. This field is excluded from the predictors.
+system_loss_percent,source_and_processed,number,percent,target,Energy loss as a percentage of purchased energy.,100 * (energy_purchased_kwh - energy_sold_kwh) / energy_purchased_kwh for positive purchases.,Use the recorded rate. Rounding can affect the identity. The source includes 20 negative rates. A value of 4.53 means 4.53%.
+customer_count,source_and_processed,integer-valued number,customers,descriptive,Customer count for the division in that month.,Counts can be stored with a decimal suffix.,Excluded from the final seven inputs. Synthetic counts are perturbed.
+temperature,source_and_processed,number,degrees Celsius,descriptive,Monthly mean temperature for Dhaka.,Weather context matched by date.,See data_sources.csv for data coverage and method. Excluded from the final seven inputs.
+rainfall,source_and_processed,number,mm per month,descriptive,Monthly rainfall or precipitation total for Dhaka.,Weather context matched by date.,Some months use gridded precipitation. Excluded from the final seven inputs.
+month_number,processed_only,integer,1 to 12,input,Calendar month as an integer.,January = 1 through December = 12.,Derived from date. No February rows appear in this release.
+month_sin,processed_only,number,unitless,input,Sine coordinate of the annual cycle.,sin(2 * pi * (month_number - 1) / 12),January has a value of 0.
+month_cos,processed_only,number,unitless,input,Cosine coordinate of the annual cycle.,cos(2 * pi * (month_number - 1) / 12),January has a value of 1.
+days_in_month,processed_only,integer,days,input,Calendar length of the reporting month.,"28, 29, 30 or 31 depending on the month and year.",Derived from date.
+season,processed_only,category,season name,input,Season assigned by the data preparation notebook.,"Winter (Dec–Feb), Pre-Monsoon (Mar–May), Monsoon (Jun–Sep), Post-Monsoon (Oct–Nov).",Derived from month_number.

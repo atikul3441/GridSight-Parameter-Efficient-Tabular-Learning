@@ -1,0 +1,36 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter cache
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.conda/
+
+# Secrets
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+*.pem
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# Model cache
+.cache/
