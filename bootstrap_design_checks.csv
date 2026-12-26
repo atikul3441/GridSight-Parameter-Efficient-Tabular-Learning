@@ -1,0 +1,7 @@
+Target,Design,Requested,Nonempty,Area_Clusters,Calendar_Blocks
+consumption_mwh,Area_Cluster,5000,5000,42,12
+consumption_mwh,Calendar_Block,5000,5000,42,12
+consumption_mwh,Crossed_Sensitivity,5000,5000,42,12
+system_loss_percent,Area_Cluster,5000,5000,42,12
+system_loss_percent,Calendar_Block,5000,5000,42,12
+system_loss_percent,Crossed_Sensitivity,5000,5000,42,12
