@@ -1,0 +1,5 @@
+Target,Mode,Rows,Background_Rows,Networks,Max_Additivity_Error
+consumption_mwh,grouped,115,32,1,0.0
+consumption_mwh,individual,115,32,1,2.9103830456733704e-11
+system_loss_percent,grouped,115,32,5,1.7763568394002505e-15
+system_loss_percent,individual,115,32,5,1.7763568394002505e-15

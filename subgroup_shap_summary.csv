@@ -1,0 +1,1063 @@
+Target,Mode,Subgroup_Column,Subgroup,Rows,Feature,Mean_SHAP,Mean_Abs_SHAP
+consumption_mwh,grouped,utility,DESCO,12,Location,80.1420389811198,6256.050000508626
+consumption_mwh,grouped,utility,DESCO,12,Calendar,-2218.3187967936196,3110.920857747396
+consumption_mwh,grouped,utility,DPDC,103,Location,3797.384912731578,9670.862056547
+consumption_mwh,grouped,utility,DPDC,103,Calendar,848.398743120212,2612.110577185177
+consumption_mwh,grouped,season,Monsoon,40,Location,4393.156077575683,10322.96586074829
+consumption_mwh,grouped,season,Monsoon,40,Calendar,2846.2071792602537,2846.2071792602537
+consumption_mwh,grouped,season,Post-Monsoon,24,Location,4783.3753452301025,10243.623932520548
+consumption_mwh,grouped,season,Post-Monsoon,24,Calendar,804.8335984547933,1654.9141470591228
+consumption_mwh,grouped,season,Pre-Monsoon,28,Location,2790.5873947143555,8730.971907479423
+consumption_mwh,grouped,season,Pre-Monsoon,28,Calendar,1435.9493658883232,1435.9493658883232
+consumption_mwh,grouped,season,Winter,23,Location,1018.6370451554009,7301.676939591118
+consumption_mwh,grouped,season,Winter,23,Calendar,-4895.896991232167,4895.896991232167
+consumption_mwh,grouped,division,Adabor,3,Location,4404.277470906575,4404.277470906575
+consumption_mwh,grouped,division,Adabor,3,Calendar,2146.119583129883,2146.119583129883
+consumption_mwh,grouped,division,Azimpur,3,Location,-4688.971542358398,4688.971542358398
+consumption_mwh,grouped,division,Azimpur,3,Calendar,473.91612243652344,1608.3273468017578
+consumption_mwh,grouped,division,Badda,1,Location,3285.895309448242,3285.895309448242
+consumption_mwh,grouped,division,Badda,1,Calendar,-4627.378463745117,4627.378463745117
+consumption_mwh,grouped,division,Banasree,4,Location,-891.956241607666,959.3814888000488
+consumption_mwh,grouped,division,Banasree,4,Calendar,2910.902286529541,2910.902286529541
+consumption_mwh,grouped,division,Bangshal,3,Location,-5414.192392985026,5414.192392985026
+consumption_mwh,grouped,division,Bangshal,3,Calendar,-160.73965454101562,3102.8885192871094
+consumption_mwh,grouped,division,Baridhara,1,Location,6142.174240112305,6142.174240112305
+consumption_mwh,grouped,division,Baridhara,1,Calendar,-4640.76481628418,4640.76481628418
+consumption_mwh,grouped,division,Bashaboo,3,Location,-9752.068166097006,9752.068166097006
+consumption_mwh,grouped,division,Bashaboo,3,Calendar,1355.3255716959636,1355.3255716959636
+consumption_mwh,grouped,division,Dakshin Khan,1,Location,-4515.43830871582,4515.43830871582
+consumption_mwh,grouped,division,Dakshin Khan,1,Calendar,-4553.034103393555,4553.034103393555
+consumption_mwh,grouped,division,Demra,3,Location,-2744.7737579345703,2744.7737579345703
+consumption_mwh,grouped,division,Demra,3,Calendar,-2814.3666229248047,4150.6890207926435
+consumption_mwh,grouped,division,Dhanmondi,1,Location,-3329.9761810302734,3329.9761810302734
+consumption_mwh,grouped,division,Dhanmondi,1,Calendar,50.24693298339844,50.24693298339844
+consumption_mwh,grouped,division,Fatulla,2,Location,11150.411972045898,11150.411972045898
+consumption_mwh,grouped,division,Fatulla,2,Calendar,2228.8626861572266,2228.8626861572266
+consumption_mwh,grouped,division,Jigatola,6,Location,686.4058202107748,687.5305709838867
+consumption_mwh,grouped,division,Jigatola,6,Calendar,583.5713119506836,3007.2763341267905
+consumption_mwh,grouped,division,Jurain,3,Location,3457.524815877279,3457.524815877279
+consumption_mwh,grouped,division,Jurain,3,Calendar,2711.2335662841797,2711.2335662841797
+consumption_mwh,grouped,division,Kallyanpur,1,Location,-7584.43473815918,7584.43473815918
+consumption_mwh,grouped,division,Kallyanpur,1,Calendar,-3923.4165802001953,3923.4165802001953
+consumption_mwh,grouped,division,Kamrangirchar,2,Location,11890.81916809082,11890.81916809082
+consumption_mwh,grouped,division,Kamrangirchar,2,Calendar,1796.2816619873047,1796.2816619873047
+consumption_mwh,grouped,division,Kazla,3,Location,10331.900115966797,10331.900115966797
+consumption_mwh,grouped,division,Kazla,3,Calendar,1865.2091776529949,1865.2091776529949
+consumption_mwh,grouped,division,Khilgaon,5,Location,-8520.70295715332,8520.70295715332
+consumption_mwh,grouped,division,Khilgaon,5,Calendar,691.2848419189453,2628.4197357177736
+consumption_mwh,grouped,division,Lalbag,4,Location,10727.781852722168,10727.781852722168
+consumption_mwh,grouped,division,Lalbag,4,Calendar,513.147590637207,3085.4075775146484
+consumption_mwh,grouped,division,Maniknagar,4,Location,-5289.005348205566,5289.005348205566
+consumption_mwh,grouped,division,Maniknagar,4,Calendar,540.9242935180664,3139.780937194824
+consumption_mwh,grouped,division,Matuail,1,Location,-2594.717575073242,2594.717575073242
+consumption_mwh,grouped,division,Matuail,1,Calendar,-5569.874954223633,5569.874954223633
+consumption_mwh,grouped,division,Motijheel,2,Location,-2682.30655670166,2682.30655670166
+consumption_mwh,grouped,division,Motijheel,2,Calendar,2851.841957092285,2851.841957092285
+consumption_mwh,grouped,division,Mugdapara,1,Location,-7477.686706542969,7477.686706542969
+consumption_mwh,grouped,division,Mugdapara,1,Calendar,2387.8383178710938,2387.8383178710938
+consumption_mwh,grouped,division,Narayanganj (East),6,Location,5251.521219889323,5251.521219889323
+consumption_mwh,grouped,division,Narayanganj (East),6,Calendar,-326.01869710286456,3024.786692301432
+consumption_mwh,grouped,division,Narayanganj (West),2,Location,4226.148750305176,4226.148750305176
+consumption_mwh,grouped,division,Narayanganj (West),2,Calendar,-1807.3301467895508,3428.643440246582
+consumption_mwh,grouped,division,Narinda,4,Location,-9178.702362060547,9178.702362060547
+consumption_mwh,grouped,division,Narinda,4,Calendar,-2089.036407470703,3210.5446701049805
+consumption_mwh,grouped,division,Pallabi,2,Location,-670.24560546875,670.24560546875
+consumption_mwh,grouped,division,Pallabi,2,Calendar,-2887.328369140625,2887.328369140625
+consumption_mwh,grouped,division,Paribag,2,Location,6448.995277404785,6448.995277404785
+consumption_mwh,grouped,division,Paribag,2,Calendar,3725.45516204834,3725.45516204834
+consumption_mwh,grouped,division,Postogola,2,Location,-8850.158210754395,8850.158210754395
+consumption_mwh,grouped,division,Postogola,2,Calendar,1398.4616775512695,1398.4616775512695
+consumption_mwh,grouped,division,Rajarbag,2,Location,-6630.83039855957,6630.83039855957
+consumption_mwh,grouped,division,Rajarbag,2,Calendar,-1874.3749237060547,3268.23779296875
+consumption_mwh,grouped,division,Ramna,2,Location,-556.5119934082031,556.5119934082031
+consumption_mwh,grouped,division,Ramna,2,Calendar,2678.165557861328,2678.165557861328
+consumption_mwh,grouped,division,Satmosjid,5,Location,-4666.880157470703,4666.880157470703
+consumption_mwh,grouped,division,Satmosjid,5,Calendar,1928.688409423828,1928.688409423828
+consumption_mwh,grouped,division,Shah Kabir,2,Location,-7328.083923339844,7328.083923339844
+consumption_mwh,grouped,division,Shah Kabir,2,Calendar,621.6251831054688,2167.909164428711
+consumption_mwh,grouped,division,Shamoli,2,Location,-7163.949157714844,7163.949157714844
+consumption_mwh,grouped,division,Shamoli,2,Calendar,1572.7946166992188,1572.7946166992188
+consumption_mwh,grouped,division,Sher-e-Bangla Nagar,1,Location,-2826.806442260742,2826.806442260742
+consumption_mwh,grouped,division,Sher-e-Bangla Nagar,1,Calendar,1761.0186004638672,1761.0186004638672
+consumption_mwh,grouped,division,Shyampur,6,Location,43822.39161427816,43822.39161427816
+consumption_mwh,grouped,division,Shyampur,6,Calendar,605.3557001749674,1943.2337265014648
+consumption_mwh,grouped,division,Siddhirganj,5,Location,18117.13497314453,18117.13497314453
+consumption_mwh,grouped,division,Siddhirganj,5,Calendar,2564.3107788085936,2564.3107788085936
+consumption_mwh,grouped,division,Sitalakhya,4,Location,31034.087619781494,31034.087619781494
+consumption_mwh,grouped,division,Sitalakhya,4,Calendar,1865.4360618591309,1865.4360618591309
+consumption_mwh,grouped,division,Swamibag,4,Location,-9793.139915466309,9793.139915466309
+consumption_mwh,grouped,division,Swamibag,4,Calendar,498.0727767944336,2833.17537689209
+consumption_mwh,grouped,division,Tejgaon,3,Location,5089.19064839681,5089.19064839681
+consumption_mwh,grouped,division,Tejgaon,3,Calendar,-390.4081776936849,3640.5601348876953
+consumption_mwh,grouped,division,Tongi (Central),1,Location,5914.900955200195,5914.900955200195
+consumption_mwh,grouped,division,Tongi (Central),1,Calendar,-1263.9973907470703,1263.9973907470703
+consumption_mwh,grouped,division,Tongi (East),2,Location,11337.090866088867,11337.090866088867
+consumption_mwh,grouped,division,Tongi (East),2,Calendar,-2822.952926635742,2822.952926635742
+consumption_mwh,grouped,division,Uttar Khan,1,Location,-8958.915664672852,8958.915664672852
+consumption_mwh,grouped,division,Uttar Khan,1,Calendar,2566.0780181884766,2566.0780181884766
+consumption_mwh,grouped,month_number,1,14,Location,985.7122508457729,9032.912197657994
+consumption_mwh,grouped,month_number,1,14,Calendar,-5077.518926348005,5077.518926348005
+consumption_mwh,grouped,month_number,3,5,Location,1479.4518005371094,6643.314935302735
+consumption_mwh,grouped,month_number,3,5,Calendar,353.7529357910156,353.7529357910156
+consumption_mwh,grouped,month_number,4,9,Location,1567.2927788628472,7652.550760904948
+consumption_mwh,grouped,month_number,4,9,Calendar,1613.105251736111,1613.105251736111
+consumption_mwh,grouped,month_number,5,14,Location,4045.2537885393417,10169.834420340401
+consumption_mwh,grouped,month_number,5,14,Calendar,1708.5621643066406,1708.5621643066406
+consumption_mwh,grouped,month_number,6,13,Location,7720.484157855694,13064.736575786885
+consumption_mwh,grouped,month_number,6,13,Calendar,2614.1836794339692,2614.1836794339692
+consumption_mwh,grouped,month_number,7,10,Location,6842.9585830688475,11756.086851501464
+consumption_mwh,grouped,month_number,7,10,Calendar,2704.2454696655273,2704.2454696655273
+consumption_mwh,grouped,month_number,8,11,Location,1670.9220636541193,7366.506342107599
+consumption_mwh,grouped,month_number,8,11,Calendar,3355.73886940696,3355.73886940696
+consumption_mwh,grouped,month_number,9,6,Location,-1908.2965799967449,7414.103444417317
+consumption_mwh,grouped,month_number,9,6,Calendar,2651.3861796061196,2651.3861796061196
+consumption_mwh,grouped,month_number,10,17,Location,6959.791759715361,12160.551239911249
+consumption_mwh,grouped,month_number,10,17,Calendar,1736.2925262451172,1736.2925262451172
+consumption_mwh,grouped,month_number,11,7,Location,-502.2073756626674,5588.229043143137
+consumption_mwh,grouped,month_number,11,7,Calendar,-1457.2809404645648,1457.2809404645648
+consumption_mwh,grouped,month_number,12,9,Location,1069.8533918592666,4608.644315931532
+consumption_mwh,grouped,month_number,12,9,Calendar,-4613.373981051975,4613.373981051975
+consumption_mwh,individual,utility,DESCO,12,utility,34.27380095587836,179.3920755113874
+consumption_mwh,individual,utility,DESCO,12,division,57.54119330512189,6184.7016983153335
+consumption_mwh,individual,utility,DESCO,12,month_number,-472.0671046786838,472.0671046786838
+consumption_mwh,individual,utility,DESCO,12,month_sin,85.24719712999132,155.34610789465526
+consumption_mwh,individual,utility,DESCO,12,month_cos,-797.071128463745,1281.9258934565953
+consumption_mwh,individual,utility,DESCO,12,season,-1063.3033112419976,1418.9359121655662
+consumption_mwh,individual,utility,DESCO,12,days_in_month,17.202595180935337,221.17563851977152
+consumption_mwh,individual,utility,DPDC,103,utility,2.8257842340350323,53.11369404715627
+consumption_mwh,individual,utility,DPDC,103,division,3781.4668999349633,9592.36704431429
+consumption_mwh,individual,utility,DPDC,103,month_number,135.10645780241492,279.226060432226
+consumption_mwh,individual,utility,DPDC,103,month_sin,37.64206076951362,429.40390120606355
+consumption_mwh,individual,utility,DPDC,103,month_cos,295.83516596469184,1344.4812078841903
+consumption_mwh,individual,utility,DPDC,103,season,297.9999974681556,1101.5246077799873
+consumption_mwh,individual,utility,DPDC,103,days_in_month,94.90728967801545,169.27918292648306
+consumption_mwh,individual,season,Monsoon,40,utility,20.692883889334542,65.68403002784365
+consumption_mwh,individual,season,Monsoon,40,division,4350.343428221202,10213.94257675171
+consumption_mwh,individual,season,Monsoon,40,month_number,74.47422687893823,109.0949603180658
+consumption_mwh,individual,season,Monsoon,40,month_sin,-145.27110725039526,272.57780880882626
+consumption_mwh,individual,season,Monsoon,40,month_cos,1539.688207807995,1539.688207807995
+consumption_mwh,individual,season,Monsoon,40,season,1369.9772417994907,1369.9772417994907
+consumption_mwh,individual,season,Monsoon,40,days_in_month,29.458375489371157,159.07987084706625
+consumption_mwh,individual,season,Post-Monsoon,24,utility,-1.603709018041215,82.5552939702594
+consumption_mwh,individual,season,Post-Monsoon,24,division,4763.912311354138,10176.315974698746
+consumption_mwh,individual,season,Post-Monsoon,24,month_number,-300.386871283395,300.386871283395
+consumption_mwh,individual,season,Post-Monsoon,24,month_sin,938.6085150098044,938.6085150098044
+consumption_mwh,individual,season,Post-Monsoon,24,month_cos,68.1341144047086,488.971381030007
+consumption_mwh,individual,season,Post-Monsoon,24,season,-90.98784886314756,97.51406245761449
+consumption_mwh,individual,season,Post-Monsoon,24,days_in_month,210.53243208082895,395.50337426019087
+consumption_mwh,individual,season,Pre-Monsoon,28,utility,18.585227833961948,38.692871672442166
+consumption_mwh,individual,season,Pre-Monsoon,28,division,2759.858970854883,8666.132221429525
+consumption_mwh,individual,season,Pre-Monsoon,28,month_number,391.9277973668105,391.9277973668105
+consumption_mwh,individual,season,Pre-Monsoon,28,month_sin,-266.3278479491773,296.59131084104786
+consumption_mwh,individual,season,Pre-Monsoon,28,month_cos,591.3538951821878,773.8337895062505
+consumption_mwh,individual,season,Pre-Monsoon,28,season,690.4253050252695,690.4253050252695
+consumption_mwh,individual,season,Pre-Monsoon,28,days_in_month,40.71341228874363,57.4290909643887
+consumption_mwh,individual,season,Winter,23,utility,-26.4031013441382,83.97072738110401
+consumption_mwh,individual,season,Winter,23,division,1067.7348359860248,7251.705968751769
+consumption_mwh,individual,season,Winter,23,month_number,65.54336551642562,516.4359926464642
+consumption_mwh,individual,season,Winter,23,month_sin,-189.49920447055348,189.49920447055348
+consumption_mwh,individual,season,Winter,23,month_cos,-2559.7603291450328,2559.7603291450328
+consumption_mwh,individual,season,Winter,23,season,-2348.388253724156,2348.388253724156
+consumption_mwh,individual,season,Winter,23,days_in_month,113.51274110466304,114.19883219716961
+consumption_mwh,individual,division,Adabor,3,utility,45.905881827218195,45.905881827218195
+consumption_mwh,individual,division,Adabor,3,division,4328.749116419232,4328.749116419232
+consumption_mwh,individual,division,Adabor,3,month_number,292.2062315925719,292.2062315925719
+consumption_mwh,individual,division,Adabor,3,month_sin,-285.1725610642206,285.1725610642206
+consumption_mwh,individual,division,Adabor,3,month_cos,999.6181276836095,1579.917796592107
+consumption_mwh,individual,division,Adabor,3,season,1057.8784631396097,1057.8784631396097
+consumption_mwh,individual,division,Adabor,3,days_in_month,111.21179443843783,111.21179443843783
+consumption_mwh,individual,division,Azimpur,3,utility,-61.932694450257316,63.47810630192833
+consumption_mwh,individual,division,Azimpur,3,division,-4615.5999000912625,4615.5999000912625
+consumption_mwh,individual,division,Azimpur,3,month_number,-151.38066096230168,321.54922107514886
+consumption_mwh,individual,division,Azimpur,3,month_sin,331.03632919069315,623.1353390648251
+consumption_mwh,individual,division,Azimpur,3,month_cos,170.786012486049,734.0221656920417
+consumption_mwh,individual,division,Azimpur,3,season,78.61226760622046,340.1337040734669
+consumption_mwh,individual,division,Azimpur,3,days_in_month,33.423226298983195,252.90210174076142
+consumption_mwh,individual,division,Badda,1,utility,164.69557553245903,164.69557553245903
+consumption_mwh,individual,division,Badda,1,division,3143.9189128330772,3143.9189128330772
+consumption_mwh,individual,division,Badda,1,month_number,-590.7431644984654,590.7431644984654
+consumption_mwh,individual,division,Badda,1,month_sin,-50.9338871547154,50.9338871547154
+consumption_mwh,individual,division,Badda,1,month_cos,-1675.4630177089143,1675.4630177089143
+consumption_mwh,individual,division,Badda,1,season,-2550.227868579683,2550.227868579683
+consumption_mwh,individual,division,Badda,1,days_in_month,217.2702952793666,217.2702952793666
+consumption_mwh,individual,division,Banasree,4,utility,-14.816225978306353,27.986927904401497
+consumption_mwh,individual,division,Banasree,4,division,-925.8472284044536,960.8388623373847
+consumption_mwh,individual,division,Banasree,4,month_number,101.04178641183034,227.39644099644258
+consumption_mwh,individual,division,Banasree,4,month_sin,52.297331837245466,576.3185183388848
+consumption_mwh,individual,division,Banasree,4,month_cos,1780.7390491122292,1780.7390491122292
+consumption_mwh,individual,division,Banasree,4,season,870.3414017631894,922.7052243368967
+consumption_mwh,individual,division,Banasree,4,days_in_month,155.1899301801409,188.3228265671503
+consumption_mwh,individual,division,Bangshal,3,utility,-33.94339606875466,37.973642718602754
+consumption_mwh,individual,division,Bangshal,3,division,-5310.620449054052,5310.620449054052
+consumption_mwh,individual,division,Bangshal,3,month_number,301.20947885664674,301.20947885664674
+consumption_mwh,individual,division,Bangshal,3,month_sin,-124.92668701656281,124.92668701656281
+consumption_mwh,individual,division,Bangshal,3,month_cos,-373.8201640537806,1587.0647157941546
+consumption_mwh,individual,division,Bangshal,3,season,-96.24808356875504,1371.1824943179179
+consumption_mwh,individual,division,Bangshal,3,days_in_month,63.41725337921628,63.41725337921628
+consumption_mwh,individual,division,Baridhara,1,utility,-3.7117430187406875,3.7117430187406875
+consumption_mwh,individual,division,Baridhara,1,division,6239.574438113259,6239.574438113259
+consumption_mwh,individual,division,Baridhara,1,month_number,-600.925252133324,600.925252133324
+consumption_mwh,individual,division,Baridhara,1,month_sin,-53.578538876488096,53.578538876488096
+consumption_mwh,individual,division,Baridhara,1,month_cos,-1614.1461877005436,1614.1461877005436
+consumption_mwh,individual,division,Baridhara,1,season,-2687.4233147757395,2687.4233147757395
+consumption_mwh,individual,division,Baridhara,1,days_in_month,221.62002221970332,221.62002221970332
+consumption_mwh,individual,division,Bashaboo,3,utility,-13.937376161605592,17.497583371117006
+consumption_mwh,individual,division,Bashaboo,3,division,-9743.980993918767,9743.980993918767
+consumption_mwh,individual,division,Bashaboo,3,month_number,224.11974833654983,224.11974833654983
+consumption_mwh,individual,division,Bashaboo,3,month_sin,-286.4567012484112,286.4567012484112
+consumption_mwh,individual,division,Bashaboo,3,month_cos,623.9815759325784,970.5345600673131
+consumption_mwh,individual,division,Bashaboo,3,season,734.804221331884,734.804221331884
+consumption_mwh,individual,division,Bashaboo,3,days_in_month,64.72693132672988,64.72693132672988
+consumption_mwh,individual,division,Dakshin Khan,1,utility,176.1636247180757,176.1636247180757
+consumption_mwh,individual,division,Dakshin Khan,1,division,-4721.144042314802,4721.144042314802
+consumption_mwh,individual,division,Dakshin Khan,1,month_number,-590.7160231090726,590.7160231090726
+consumption_mwh,individual,division,Dakshin Khan,1,month_sin,-72.0468275524321,72.0468275524321
+consumption_mwh,individual,division,Dakshin Khan,1,month_cos,-1904.0995868501213,1904.0995868501213
+consumption_mwh,individual,division,Dakshin Khan,1,season,-2124.2415149507074,2124.2415149507074
+consumption_mwh,individual,division,Dakshin Khan,1,days_in_month,167.6119579496838,167.6119579496838
+consumption_mwh,individual,division,Demra,3,utility,-61.040715196397564,67.26520913744727
+consumption_mwh,individual,division,Demra,3,division,-2635.5267961290147,2635.5267961290147
+consumption_mwh,individual,division,Demra,3,month_number,67.78001217312273,481.1950069124735
+consumption_mwh,individual,division,Demra,3,month_sin,-237.2220474243164,237.2220474243164
+consumption_mwh,individual,division,Demra,3,month_cos,-1426.4362698025172,2235.4490219358413
+consumption_mwh,individual,division,Demra,3,season,-1348.3794949001738,1809.9281692747088
+consumption_mwh,individual,division,Demra,3,days_in_month,81.68493041992188,81.68493041992188
+consumption_mwh,individual,division,Dhanmondi,1,utility,-48.24220660981677,48.24220660981677
+consumption_mwh,individual,division,Dhanmondi,1,division,-3189.8975456601092,3189.8975456601092
+consumption_mwh,individual,division,Dhanmondi,1,month_number,423.83771587553474,423.83771587553474
+consumption_mwh,individual,division,Dhanmondi,1,month_sin,-341.56218239920474,341.56218239920474
+consumption_mwh,individual,division,Dhanmondi,1,month_cos,-831.6030495053246,831.6030495053246
+consumption_mwh,individual,division,Dhanmondi,1,season,704.4218070620582,704.4218070620582
+consumption_mwh,individual,division,Dhanmondi,1,days_in_month,3.316213189987934,3.316213189987934
+consumption_mwh,individual,division,Fatulla,2,utility,-14.756842912946436,14.756842912946436
+consumption_mwh,individual,division,Fatulla,2,division,11117.164040265767,11117.164040265767
+consumption_mwh,individual,division,Fatulla,2,month_number,-176.52715795607804,176.52715795607804
+consumption_mwh,individual,division,Fatulla,2,month_sin,1360.801322065081,1360.801322065081
+consumption_mwh,individual,division,Fatulla,2,month_cos,588.1187984648204,588.1187984648204
+consumption_mwh,individual,division,Fatulla,2,season,14.203095644996274,14.203095644996274
+consumption_mwh,individual,division,Fatulla,2,days_in_month,490.27140263148715,490.27140263148715
+consumption_mwh,individual,division,Jigatola,6,utility,-35.84204126993814,50.035381801544666
+consumption_mwh,individual,division,Jigatola,6,division,747.0715160793729,747.0715160793729
+consumption_mwh,individual,division,Jigatola,6,month_number,-85.54675971137154,332.98818608844095
+consumption_mwh,individual,division,Jigatola,6,month_sin,187.4071410285102,409.9126436627101
+consumption_mwh,individual,division,Jigatola,6,month_cos,246.90197762383363,1383.9954282367041
+consumption_mwh,individual,division,Jigatola,6,season,135.65816167195626,1117.776046619718
+consumption_mwh,individual,division,Jigatola,6,days_in_month,74.32713673909505,277.8950819954039
+consumption_mwh,individual,division,Jurain,3,utility,29.12668156699529,29.12668156699529
+consumption_mwh,individual,division,Jurain,3,division,3436.719726102314,3436.719726102314
+consumption_mwh,individual,division,Jurain,3,month_number,123.55770692371185,123.55770692371185
+consumption_mwh,individual,division,Jurain,3,month_sin,-306.2359827193002,306.2359827193002
+consumption_mwh,individual,division,Jurain,3,month_cos,1500.1669924054825,1500.1669924054825
+consumption_mwh,individual,division,Jurain,3,season,1202.8425230722578,1202.8425230722578
+consumption_mwh,individual,division,Jurain,3,days_in_month,182.58073480999664,182.58073480999664
+consumption_mwh,individual,division,Kallyanpur,1,utility,171.71600181942893,171.71600181942893
+consumption_mwh,individual,division,Kallyanpur,1,division,-7767.58828030541,7767.58828030541
+consumption_mwh,individual,division,Kallyanpur,1,month_number,-603.7591629754929,603.7591629754929
+consumption_mwh,individual,division,Kallyanpur,1,month_sin,-36.8443390619187,36.8443390619187
+consumption_mwh,individual,division,Kallyanpur,1,month_cos,-1586.774186779204,1586.774186779204
+consumption_mwh,individual,division,Kallyanpur,1,season,-1843.0961406162805,1843.0961406162805
+consumption_mwh,individual,division,Kallyanpur,1,days_in_month,158.4947895595006,158.4947895595006
+consumption_mwh,individual,division,Kamrangirchar,2,utility,13.289574032738102,33.598976789202
+consumption_mwh,individual,division,Kamrangirchar,2,division,11852.645961361839,11852.645961361839
+consumption_mwh,individual,division,Kamrangirchar,2,month_number,33.51006328037806,200.43030232020791
+consumption_mwh,individual,division,Kamrangirchar,2,month_sin,412.71212728591183,997.0852596101307
+consumption_mwh,individual,division,Kamrangirchar,2,month_cos,857.5169371105375,857.5169371105375
+consumption_mwh,individual,division,Kamrangirchar,2,season,251.81191315423877,280.90180297124954
+consumption_mwh,individual,division,Kamrangirchar,2,days_in_month,265.6142538524809,265.6142538524809
+consumption_mwh,individual,division,Kazla,3,utility,79.85546230740017,79.85546230740017
+consumption_mwh,individual,division,Kazla,3,division,10202.541620890299,10202.541620890299
+consumption_mwh,individual,division,Kazla,3,month_number,219.23752102322052,219.23752102322052
+consumption_mwh,individual,division,Kazla,3,month_sin,-324.1078279283311,329.42805323525084
+consumption_mwh,individual,division,Kazla,3,month_cos,674.9534044053821,708.2992179265099
+consumption_mwh,individual,division,Kazla,3,season,1270.9258958604603,1270.9258958604603
+consumption_mwh,individual,division,Kazla,3,days_in_month,73.70321706136066,162.90806538415336
+consumption_mwh,individual,division,Khilgaon,5,utility,-36.82769585019067,38.23690309070406
+consumption_mwh,individual,division,Khilgaon,5,division,-8465.334481942313,8465.334481942313
+consumption_mwh,individual,division,Khilgaon,5,month_number,108.3455473545619,186.95196633475172
+consumption_mwh,individual,division,Khilgaon,5,month_sin,16.4317124139695,360.37474539620536
+consumption_mwh,individual,division,Khilgaon,5,month_cos,294.7288422357469,1536.7250034441265
+consumption_mwh,individual,division,Khilgaon,5,season,122.09827237083786,939.1989511108401
+consumption_mwh,individual,division,Khilgaon,5,days_in_month,131.13968818301242,131.13968818301242
+consumption_mwh,individual,division,Lalbag,4,utility,40.49300684247697,40.49300684247697
+consumption_mwh,individual,division,Lalbag,4,division,10625.840470450268,10625.840470450268
+consumption_mwh,individual,division,Lalbag,4,month_number,111.59551131838839,233.57211287362236
+consumption_mwh,individual,division,Lalbag,4,month_sin,304.8014871688116,643.4074622199649
+consumption_mwh,individual,division,Lalbag,4,month_cos,-102.41559262956909,1328.4367526826404
+consumption_mwh,individual,division,Lalbag,4,season,119.28569203331377,1456.4392330169678
+consumption_mwh,individual,division,Lalbag,4,days_in_month,141.32886817568823,285.65996507917134
+consumption_mwh,individual,division,Maniknagar,4,utility,-32.486604472569056,32.486604472569056
+consumption_mwh,individual,division,Maniknagar,4,division,-5226.0113652910495,5226.0113652910495
+consumption_mwh,individual,division,Maniknagar,4,month_number,352.4410224551246,352.4410224551246
+consumption_mwh,individual,division,Maniknagar,4,month_sin,-220.2236996060326,238.13823541913712
+consumption_mwh,individual,division,Maniknagar,4,month_cos,131.65357293628523,1776.4382083529517
+consumption_mwh,individual,division,Maniknagar,4,season,258.811312957037,1356.4634825025287
+consumption_mwh,individual,division,Maniknagar,4,days_in_month,-12.265293666294644,32.08092556908016
+consumption_mwh,individual,division,Matuail,1,utility,-84.99613836379278,84.99613836379278
+consumption_mwh,individual,division,Matuail,1,division,-2426.299188595727,2426.299188595727
+consumption_mwh,individual,division,Matuail,1,month_number,490.15701359340125,490.15701359340125
+consumption_mwh,individual,division,Matuail,1,month_sin,-292.68288966587613,292.68288966587613
+consumption_mwh,individual,division,Matuail,1,month_cos,-3462.984200395857,3462.984200395857
+consumption_mwh,individual,division,Matuail,1,season,-2430.9228905814034,2430.9228905814034
+consumption_mwh,individual,division,Matuail,1,days_in_month,43.1357647123791,43.1357647123791
+consumption_mwh,individual,division,Motijheel,2,utility,21.191804141090035,21.191804141090035
+consumption_mwh,individual,division,Motijheel,2,division,-2636.762935238793,2636.762935238793
+consumption_mwh,individual,division,Motijheel,2,month_number,109.58504704066684,109.58504704066684
+consumption_mwh,individual,division,Motijheel,2,month_sin,-424.61151362827854,424.61151362827854
+consumption_mwh,individual,division,Motijheel,2,month_cos,1833.600241234189,1833.600241234189
+consumption_mwh,individual,division,Motijheel,2,season,1252.8724015735447,1252.8724015735447
+consumption_mwh,individual,division,Motijheel,2,days_in_month,13.660355268205905,96.95560055687316
+consumption_mwh,individual,division,Mugdapara,1,utility,-56.85694507417226,56.85694507417226
+consumption_mwh,individual,division,Mugdapara,1,division,-7410.38250914074,7410.38250914074
+consumption_mwh,individual,division,Mugdapara,1,month_number,-143.55867898123603,143.55867898123603
+consumption_mwh,individual,division,Mugdapara,1,month_sin,315.7064139956519,315.7064139956519
+consumption_mwh,individual,division,Mugdapara,1,month_cos,1068.7960105532693,1068.7960105532693
+consumption_mwh,individual,division,Mugdapara,1,season,1337.611197626023,1337.611197626023
+consumption_mwh,individual,division,Mugdapara,1,days_in_month,-201.16387765066963,201.16387765066963
+consumption_mwh,individual,division,Narayanganj (East),6,utility,-0.707306489490327,43.49392622690352
+consumption_mwh,individual,division,Narayanganj (East),6,division,5282.297695087252,5282.297695087252
+consumption_mwh,individual,division,Narayanganj (East),6,month_number,106.67727060469362,344.55958511110333
+consumption_mwh,individual,division,Narayanganj (East),6,month_sin,2.046703944130551,465.5039621383425
+consumption_mwh,individual,division,Narayanganj (East),6,month_cos,-318.7984744480678,1366.6743121555874
+consumption_mwh,individual,division,Narayanganj (East),6,season,-370.74520160735625,1414.4545357477098
+consumption_mwh,individual,division,Narayanganj (East),6,days_in_month,224.731835695297,224.731835695297
+consumption_mwh,individual,division,Narayanganj (West),2,utility,9.899306270054408,34.91034840175084
+consumption_mwh,individual,division,Narayanganj (West),2,division,4268.433502487909,4268.433502487909
+consumption_mwh,individual,division,Narayanganj (West),2,month_number,512.5537175859724,512.5537175859724
+consumption_mwh,individual,division,Narayanganj (West),2,month_sin,-253.35058615548272,253.35058615548272
+consumption_mwh,individual,division,Narayanganj (West),2,month_cos,-1191.4942980085104,1727.6664374215263
+consumption_mwh,individual,division,Narayanganj (West),2,season,-938.0782592410133,1670.399404798235
+consumption_mwh,individual,division,Narayanganj (West),2,days_in_month,10.85522057669504,47.4227407909575
+consumption_mwh,individual,division,Narinda,4,utility,-67.44136072794598,67.44136072794598
+consumption_mwh,individual,division,Narinda,4,division,-9123.048345692952,9123.048345692952
+consumption_mwh,individual,division,Narinda,4,month_number,44.88760312398266,326.1510596684046
+consumption_mwh,individual,division,Narinda,4,month_sin,58.668543116251584,246.57165329342791
+consumption_mwh,individual,division,Narinda,4,month_cos,-1365.5047876993815,1867.7059887840633
+consumption_mwh,individual,division,Narinda,4,season,-719.9942248026532,1293.626923079718
+consumption_mwh,individual,division,Narinda,4,days_in_month,-95.30619684855144,95.30619684855144
+consumption_mwh,individual,division,Pallabi,2,utility,-95.92541322254002,95.92541322254002
+consumption_mwh,individual,division,Pallabi,2,division,-540.5899751935685,540.5899751935685
+consumption_mwh,individual,division,Pallabi,2,month_number,-519.0826153709775,519.0826153709775
+consumption_mwh,individual,division,Pallabi,2,month_sin,123.33894682384671,241.9549332391648
+consumption_mwh,individual,division,Pallabi,2,month_cos,-1126.765128798712,1126.765128798712
+consumption_mwh,individual,division,Pallabi,2,season,-1330.140659804571,1330.140659804571
+consumption_mwh,individual,division,Pallabi,2,days_in_month,-68.4091290428525,254.44100232805522
+consumption_mwh,individual,division,Paribag,2,utility,26.675794982910162,26.675794982910162
+consumption_mwh,individual,division,Paribag,2,division,6423.514559682209,6423.514559682209
+consumption_mwh,individual,division,Paribag,2,month_number,159.97985127766927,159.97985127766927
+consumption_mwh,individual,division,Paribag,2,month_sin,-208.7697865804037,218.70184529622398
+consumption_mwh,individual,division,Paribag,2,month_cos,2021.4962033589677,2021.4962033589677
+consumption_mwh,individual,division,Paribag,2,season,1656.897211456299,1656.897211456299
+consumption_mwh,individual,division,Paribag,2,days_in_month,94.656605275472,189.93060989379885
+consumption_mwh,individual,division,Postogola,2,utility,-27.69484656197683,27.69484656197683
+consumption_mwh,individual,division,Postogola,2,division,-8771.04575725737,8771.04575725737
+consumption_mwh,individual,division,Postogola,2,month_number,132.31577508108955,284.4894275120326
+consumption_mwh,individual,division,Postogola,2,month_sin,398.3998148963565,525.0428799220495
+consumption_mwh,individual,division,Postogola,2,month_cos,310.78511991954986,310.78511991954986
+consumption_mwh,individual,division,Postogola,2,season,338.63923343476796,372.4734469822475
+consumption_mwh,individual,division,Postogola,2,days_in_month,166.9041272844587,175.94428042457218
+consumption_mwh,individual,division,Rajarbag,2,utility,-93.68331262497676,93.68331262497676
+consumption_mwh,individual,division,Rajarbag,2,division,-6477.906627800349,6477.906627800349
+consumption_mwh,individual,division,Rajarbag,2,month_number,97.5925230480375,298.1437776111421
+consumption_mwh,individual,division,Rajarbag,2,month_sin,386.1976388113839,615.254577491397
+consumption_mwh,individual,division,Rajarbag,2,month_cos,-1479.9856004260835,1735.9935001191636
+consumption_mwh,individual,division,Rajarbag,2,season,-1120.3203123910089,1120.3203123910089
+consumption_mwh,individual,division,Rajarbag,2,days_in_month,182.90036911737351,187.64554784865604
+consumption_mwh,individual,division,Ramna,2,utility,-9.073796699160619,19.48539606730143
+consumption_mwh,individual,division,Ramna,2,division,-474.7326017833891,474.7326017833891
+consumption_mwh,individual,division,Ramna,2,month_number,31.92187896001907,153.55364761352536
+consumption_mwh,individual,division,Ramna,2,month_sin,-29.08604340326218,462.3062675476074
+consumption_mwh,individual,division,Ramna,2,month_cos,1237.693675885882,1237.693675885882
+consumption_mwh,individual,division,Ramna,2,season,1544.7450540088473,1544.7450540088473
+consumption_mwh,individual,division,Ramna,2,days_in_month,-179.81460251581103,179.81460251581103
+consumption_mwh,individual,division,Satmosjid,5,utility,-30.442601667131704,39.19547409784227
+consumption_mwh,individual,division,Satmosjid,5,division,-4621.379414614722,4621.379414614722
+consumption_mwh,individual,division,Satmosjid,5,month_number,184.37045670282274,291.95472561790837
+consumption_mwh,individual,division,Satmosjid,5,month_sin,-1.559616335914302,450.3269093104771
+consumption_mwh,individual,division,Satmosjid,5,month_cos,1039.816112627302,1039.816112627302
+consumption_mwh,individual,division,Satmosjid,5,season,563.2173219371978,625.9178211175828
+consumption_mwh,individual,division,Satmosjid,5,days_in_month,127.78599330357147,127.78599330357147
+consumption_mwh,individual,division,Shah Kabir,2,utility,-33.34669661748978,277.8692874726795
+consumption_mwh,individual,division,Shah Kabir,2,division,-7336.011945742652,7336.011945742652
+consumption_mwh,individual,division,Shah Kabir,2,month_number,-260.9227563403902,260.9227563403902
+consumption_mwh,individual,division,Shah Kabir,2,month_sin,122.74742391677128,130.85888937087284
+consumption_mwh,individual,division,Shah Kabir,2,month_cos,405.17180135817745,1164.013584790911
+consumption_mwh,individual,division,Shah Kabir,2,season,454.93507675897536,637.361041913714
+consumption_mwh,individual,division,Shah Kabir,2,days_in_month,-59.03164356776646,159.530088697161
+consumption_mwh,individual,division,Shamoli,2,utility,-36.47727806454612,36.47727806454612
+consumption_mwh,individual,division,Shamoli,2,division,-7105.507231067475,7105.507231067475
+consumption_mwh,individual,division,Shamoli,2,month_number,43.34555518740697,240.19011266799205
+consumption_mwh,individual,division,Shamoli,2,month_sin,313.3396047682988,653.8912390572684
+consumption_mwh,individual,division,Shamoli,2,month_cos,661.31188260033,661.31188260033
+consumption_mwh,individual,division,Shamoli,2,season,314.26123079572415,369.9347509838286
+consumption_mwh,individual,division,Shamoli,2,days_in_month,218.5716947646368,218.5716947646368
+consumption_mwh,individual,division,Sher-e-Bangla Nagar,1,utility,-10.717388334728422,10.717388334728422
+consumption_mwh,individual,division,Sher-e-Bangla Nagar,1,division,-2809.656721932547,2809.656721932547
+consumption_mwh,individual,division,Sher-e-Bangla Nagar,1,month_number,469.2454560052779,469.2454560052779
+consumption_mwh,individual,division,Sher-e-Bangla Nagar,1,month_sin,101.79394182477678,101.79394182477678
+consumption_mwh,individual,division,Sher-e-Bangla Nagar,1,month_cos,374.7242000034877,374.7242000034877
+consumption_mwh,individual,division,Sher-e-Bangla Nagar,1,season,785.7668854486375,785.7668854486375
+consumption_mwh,individual,division,Sher-e-Bangla Nagar,1,days_in_month,23.05578518822079,23.05578518822079
+consumption_mwh,individual,division,Shyampur,6,utility,127.29513566758897,127.29513566758897
+consumption_mwh,individual,division,Shyampur,6,division,43529.00321036444,43529.00321036444
+consumption_mwh,individual,division,Shyampur,6,month_number,189.5744883219401,271.72229805598187
+consumption_mwh,individual,division,Shyampur,6,month_sin,-74.36543375651041,411.95987628755114
+consumption_mwh,individual,division,Shyampur,6,month_cos,193.4172266642253,876.7528323703342
+consumption_mwh,individual,division,Shyampur,6,season,368.63125593397376,1169.343746100532
+consumption_mwh,individual,division,Shyampur,6,days_in_month,94.19143125745984,198.67925043257455
+consumption_mwh,individual,division,Siddhirganj,5,utility,96.07260593959263,96.07260593959263
+consumption_mwh,individual,division,Siddhirganj,5,division,17894.212691083634,17894.212691083634
+consumption_mwh,individual,division,Siddhirganj,5,month_number,-38.6289567638579,150.12719168526786
+consumption_mwh,individual,division,Siddhirganj,5,month_sin,396.2623460315522,630.6634500703358
+consumption_mwh,individual,division,Siddhirganj,5,month_cos,1093.5597761462986,1093.5597761462986
+consumption_mwh,individual,division,Siddhirganj,5,season,954.705537356422,961.4503051903135
+consumption_mwh,individual,division,Siddhirganj,5,days_in_month,285.261752159482,285.261752159482
+consumption_mwh,individual,division,Sitalakhya,4,utility,133.24927282787502,133.24927282787502
+consumption_mwh,individual,division,Sitalakhya,4,division,30739.267237763175,30739.267237763175
+consumption_mwh,individual,division,Sitalakhya,4,month_number,233.3370966956728,387.29494062151224
+consumption_mwh,individual,division,Sitalakhya,4,month_sin,196.953535879226,414.82403980436777
+consumption_mwh,individual,division,Sitalakhya,4,month_cos,822.5728537604922,822.5728537604922
+consumption_mwh,individual,division,Sitalakhya,4,season,695.2658094133649,750.5081633794874
+consumption_mwh,individual,division,Sitalakhya,4,days_in_month,78.8778753008161,142.6281948634556
+consumption_mwh,individual,division,Swamibag,4,utility,-37.716363507225395,37.716363507225395
+consumption_mwh,individual,division,Swamibag,4,division,-9743.211559531803,9743.211559531803
+consumption_mwh,individual,division,Swamibag,4,month_number,149.5491737547375,205.89249258495514
+consumption_mwh,individual,division,Swamibag,4,month_sin,-124.5451342083159,289.7552786145892
+consumption_mwh,individual,division,Swamibag,4,month_cos,226.0973907652358,1707.0659974052792
+consumption_mwh,individual,division,Swamibag,4,season,303.34015835353307,1269.8548722221738
+consumption_mwh,individual,division,Swamibag,4,days_in_month,-68.58080429803759,76.97245207287017
+consumption_mwh,individual,division,Tejgaon,3,utility,-4.19568386986142,26.55839424738809
+consumption_mwh,individual,division,Tejgaon,3,division,5057.729508560423,5057.729508560423
+consumption_mwh,individual,division,Tejgaon,3,month_number,350.48833983890586,433.8574740697466
+consumption_mwh,individual,division,Tejgaon,3,month_sin,21.285773141043524,336.6293774317181
+consumption_mwh,individual,division,Tejgaon,3,month_cos,-568.6546009366475,1867.2842166961184
+consumption_mwh,individual,division,Tejgaon,3,season,-47.93977600582051,1743.019164578877
+consumption_mwh,individual,division,Tejgaon,3,days_in_month,-109.93109002491785,163.2636262197343
+consumption_mwh,individual,division,Tongi (Central),1,utility,316.6041296096075,316.6041296096075
+consumption_mwh,individual,division,Tongi (Central),1,division,5549.714866710847,5549.714866710847
+consumption_mwh,individual,division,Tongi (Central),1,month_number,-551.0072173345656,551.0072173345656
+consumption_mwh,individual,division,Tongi (Central),1,month_sin,416.696434093657,416.696434093657
+consumption_mwh,individual,division,Tongi (Central),1,month_cos,-624.6328200567336,624.6328200567336
+consumption_mwh,individual,division,Tongi (Central),1,season,-124.2576639084589,124.2576639084589
+consumption_mwh,individual,division,Tongi (Central),1,days_in_month,-332.2141646612259,332.2141646612259
+consumption_mwh,individual,division,Tongi (East),2,utility,104.14666813441684,104.14666813441684
+consumption_mwh,individual,division,Tongi (East),2,division,11260.124566032773,11260.124566032773
+consumption_mwh,individual,division,Tongi (East),2,month_number,-583.7677857535226,583.7677857535226
+consumption_mwh,individual,division,Tongi (East),2,month_sin,162.43745691208608,242.89987698509572
+consumption_mwh,individual,division,Tongi (East),2,month_cos,-1028.247145698184,1028.247145698184
+consumption_mwh,individual,division,Tongi (East),2,season,-1360.7407764253162,1360.7407764253162
+consumption_mwh,individual,division,Tongi (East),2,days_in_month,-39.815043749127994,310.39718798682804
+consumption_mwh,individual,division,Uttar Khan,1,utility,-363.9310937790643,363.9310937790643
+consumption_mwh,individual,division,Uttar Khan,1,division,-8521.026865568616,8521.026865568616
+consumption_mwh,individual,division,Uttar Khan,1,month_number,-0.1081211635044621,0.1081211635044621
+consumption_mwh,individual,division,Uttar Khan,1,month_sin,2.625868806384857,2.625868806384857
+consumption_mwh,individual,division,Uttar Khan,1,month_cos,1339.9432038080124,1339.9432038080124
+consumption_mwh,individual,division,Uttar Khan,1,season,1041.4994868687222,1041.4994868687222
+consumption_mwh,individual,division,Uttar Khan,1,days_in_month,108.15987454368954,108.15987454368954
+consumption_mwh,individual,month_number,1,14,utility,-58.136030697984765,70.60919520060222
+consumption_mwh,individual,month_number,1,14,division,1057.1125056208384,8935.558694151794
+consumption_mwh,individual,month_number,1,14,month_number,478.05447277665945,478.05447277665945
+consumption_mwh,individual,month_number,1,14,month_sin,-257.6142775503146,257.6142775503146
+consumption_mwh,individual,month_number,1,14,month_cos,-3054.1096564987083,3054.1096564987083
+consumption_mwh,individual,month_number,1,14,season,-2302.768478258613,2302.768478258613
+consumption_mwh,individual,month_number,1,14,days_in_month,45.65478910588894,46.78193875786399
+consumption_mwh,individual,month_number,3,5,utility,3.263830275762647,36.61741978236607
+consumption_mwh,individual,month_number,3,5,division,1478.516887628464,6564.433280886695
+consumption_mwh,individual,month_number,3,5,month_number,448.47406231108164,448.47406231108164
+consumption_mwh,individual,month_number,3,5,month_sin,-386.7897384498233,386.7897384498233
+consumption_mwh,individual,month_number,3,5,month_cos,-510.94370410737537,510.94370410737537
+consumption_mwh,individual,month_number,3,5,season,751.8417081851052,751.8417081851052
+consumption_mwh,individual,month_number,3,5,days_in_month,48.84169048490979,48.84169048490979
+consumption_mwh,individual,month_number,4,9,utility,10.952653123966602,34.62593495202443
+consumption_mwh,individual,month_number,4,9,division,1554.4137087382978,7587.31877958106
+consumption_mwh,individual,month_number,4,9,month_number,514.8624924432663,514.8624924432663
+consumption_mwh,individual,month_number,4,9,month_sin,-12.135543920123391,106.28853958372086
+consumption_mwh,individual,month_number,4,9,month_cos,393.83348593737077,393.83348593737077
+consumption_mwh,individual,month_number,4,9,season,734.2566783360074,734.2566783360074
+consumption_mwh,individual,month_number,4,9,days_in_month,-15.785444059826078,36.218889597736336
+consumption_mwh,individual,month_number,5,14,utility,28.963810704030145,42.04856381059504
+consumption_mwh,individual,month_number,5,14,division,3992.4102405106933,10110.261912811695
+consumption_mwh,individual,month_number,5,14,month_number,292.70325590899205,292.70325590899205
+consumption_mwh,individual,month_number,5,14,month_sin,-386.7150825033383,386.7150825033383
+consumption_mwh,individual,month_number,5,14,month_cos,1112.0090151572715,1112.0090151572715
+consumption_mwh,individual,month_number,5,14,season,640.3135639112821,640.3135639112821
+consumption_mwh,individual,month_number,5,14,days_in_month,74.13114915705053,74.13114915705053
+consumption_mwh,individual,month_number,6,13,utility,39.29752433134086,47.7367421020955
+consumption_mwh,individual,month_number,6,13,division,7643.580596856759,12964.883841255385
+consumption_mwh,individual,month_number,6,13,month_number,206.78405524173496,206.78405524173496
+consumption_mwh,individual,month_number,6,13,month_sin,-383.127622074784,383.127622074784
+consumption_mwh,individual,month_number,6,13,month_cos,1554.8853804871278,1554.8853804871278
+consumption_mwh,individual,month_number,6,13,season,1364.233417619978,1364.233417619978
+consumption_mwh,individual,month_number,6,13,days_in_month,-90.98551517249028,90.98551517249028
+consumption_mwh,individual,month_number,7,10,utility,66.67962017967588,66.67962017967588
+consumption_mwh,individual,month_number,7,10,division,6716.565797496975,11630.240279439287
+consumption_mwh,individual,month_number,7,10,month_number,67.31055752708798,67.31055752708798
+consumption_mwh,individual,month_number,7,10,month_sin,-325.2570596095494,325.2570596095494
+consumption_mwh,individual,month_number,7,10,month_cos,1610.1447403172083,1610.1447403172083
+consumption_mwh,individual,month_number,7,10,season,1269.85596346174,1269.85596346174
+consumption_mwh,individual,month_number,7,10,days_in_month,141.90443336123514,141.90443336123514
+consumption_mwh,individual,month_number,8,11,utility,-22.801675936876443,102.28112691904043
+consumption_mwh,individual,month_number,8,11,division,1716.2312513739512,7238.963993379668
+consumption_mwh,individual,month_number,8,11,month_number,26.704512843012296,29.67465998001429
+consumption_mwh,individual,month_number,8,11,month_sin,-6.578934885000251,15.920817499862608
+consumption_mwh,individual,month_number,8,11,month_cos,1687.418845562295,1687.418845562295
+consumption_mwh,individual,month_number,8,11,season,1411.8941529112976,1411.8941529112976
+consumption_mwh,individual,month_number,8,11,days_in_month,213.79278119239973,213.79278119239973
+consumption_mwh,individual,month_number,9,6,utility,-16.521704537527896,35.81582598005022
+consumption_mwh,individual,month_number,9,6,division,-1899.5020617288262,7347.201068696521
+consumption_mwh,individual,month_number,9,6,month_number,-112.67980992150684,112.67980992150684
+consumption_mwh,individual,month_number,9,6,month_sin,415.79227946447946,415.79227946447946
+consumption_mwh,individual,month_number,9,6,month_cos,1118.493943604969,1118.493943604969
+consumption_mwh,individual,month_number,9,6,season,1472.4433210463756,1472.4433210463756
+consumption_mwh,individual,month_number,9,6,days_in_month,-234.93636831858802,234.93636831858802
+consumption_mwh,individual,month_number,10,17,utility,-21.38093379685858,52.456146565071336
+consumption_mwh,individual,month_number,10,17,division,6966.49843108447,12077.843429373092
+consumption_mwh,individual,month_number,10,17,month_number,-210.63553468079135,210.63553468079135
+consumption_mwh,individual,month_number,10,17,month_sin,1188.2465666399614,1188.2465666399614
+consumption_mwh,individual,month_number,10,17,month_cos,393.25093795391683,393.25093795391683
+consumption_mwh,individual,month_number,10,17,season,-47.68516218682297,56.898640202540975
+consumption_mwh,individual,month_number,10,17,days_in_month,427.78998094660227,427.78998094660227
+consumption_mwh,individual,month_number,11,7,utility,46.42669401622953,155.653223382859
+consumption_mwh,individual,month_number,11,7,division,-585.2254079909546,5558.320727632484
+consumption_mwh,individual,month_number,11,7,month_number,-518.3544030325754,518.3544030325754
+consumption_mwh,individual,month_number,11,7,month_sin,332.3446753365652,332.3446753365652
+consumption_mwh,individual,month_number,11,7,month_cos,-721.4353142147974,721.4353142147974
+consumption_mwh,individual,month_number,11,7,season,-196.1515165056501,196.1515165056501
+consumption_mwh,individual,month_number,11,7,days_in_month,-317.0930437360491,317.0930437360491
+consumption_mwh,individual,month_number,12,9,utility,22.959233206289788,104.75533299521793
+consumption_mwh,individual,month_number,12,9,division,1084.2584609985352,4632.379507018398
+consumption_mwh,individual,month_number,12,9,month_number,-576.1405791106048,576.1405791106048
+consumption_mwh,individual,month_number,12,9,month_sin,-83.54242412425852,83.54242412425852
+consumption_mwh,individual,month_number,12,9,month_cos,-1790.7724865948712,1790.7724865948712
+consumption_mwh,individual,month_number,12,9,season,-2419.3523488927767,2419.3523488927767
+consumption_mwh,individual,month_number,12,9,days_in_month,219.0695553249783,219.0695553249783
+system_loss_percent,grouped,utility,DESCO,12,Location,-1.443075249902904,1.6934277636930346
+system_loss_percent,grouped,utility,DESCO,12,Calendar,-1.1613222655529778,1.2903547699873645
+system_loss_percent,grouped,utility,DPDC,103,Location,0.15784302801617145,1.440800466981617
+system_loss_percent,grouped,utility,DPDC,103,Calendar,0.4112231256675372,1.1898079086492939
+system_loss_percent,grouped,season,Monsoon,40,Location,-0.296386908814311,1.5315812580287456
+system_loss_percent,grouped,season,Monsoon,40,Calendar,1.0448526864498853,1.0846426210924984
+system_loss_percent,grouped,season,Post-Monsoon,24,Location,-0.3612622612776855,1.0889128750500578
+system_loss_percent,grouped,season,Post-Monsoon,24,Calendar,-1.105783137275527,1.105783137275527
+system_loss_percent,grouped,season,Pre-Monsoon,28,Location,0.425403426002179,1.307240213506988
+system_loss_percent,grouped,season,Pre-Monsoon,28,Calendar,1.4513352551098377,1.4513352551098377
+system_loss_percent,grouped,season,Winter,23,Location,0.3284958079133343,1.9445085201250472
+system_loss_percent,grouped,season,Winter,23,Calendar,-1.194460197797288,1.194460197797288
+system_loss_percent,grouped,division,Adabor,3,Location,0.8574473758538564,0.8574473758538564
+system_loss_percent,grouped,division,Adabor,3,Calendar,0.9643664300441742,0.9643664300441742
+system_loss_percent,grouped,division,Azimpur,3,Location,-0.27854319860537846,0.27854319860537846
+system_loss_percent,grouped,division,Azimpur,3,Calendar,-0.4317247107625008,1.2311778952678045
+system_loss_percent,grouped,division,Badda,1,Location,-1.2852398000657559,1.2852398000657559
+system_loss_percent,grouped,division,Badda,1,Calendar,-1.24444398060441,1.24444398060441
+system_loss_percent,grouped,division,Banasree,4,Location,-0.6244912654161453,0.6244912654161453
+system_loss_percent,grouped,division,Banasree,4,Calendar,0.8514284402132034,1.3357639588415622
+system_loss_percent,grouped,division,Bangshal,3,Location,-0.30240044544140493,0.3053044388691584
+system_loss_percent,grouped,division,Bangshal,3,Calendar,0.38354096362988144,1.157652360200882
+system_loss_percent,grouped,division,Baridhara,1,Location,-1.9574452206492423,1.9574452206492423
+system_loss_percent,grouped,division,Baridhara,1,Calendar,-1.213178463280201,1.213178463280201
+system_loss_percent,grouped,division,Bashaboo,3,Location,-1.30435657252868,1.30435657252868
+system_loss_percent,grouped,division,Bashaboo,3,Calendar,0.9460888837774594,0.9460888837774594
+system_loss_percent,grouped,division,Dakshin Khan,1,Location,-1.8280286088585853,1.8280286088585853
+system_loss_percent,grouped,division,Dakshin Khan,1,Calendar,-1.0409756407141686,1.0409756407141686
+system_loss_percent,grouped,division,Demra,3,Location,3.53005976676941,3.53005976676941
+system_loss_percent,grouped,division,Demra,3,Calendar,-0.413662068049113,1.168302484850089
+system_loss_percent,grouped,division,Dhanmondi,1,Location,-0.03235905766487122,0.03235905766487122
+system_loss_percent,grouped,division,Dhanmondi,1,Calendar,1.3805502235889435,1.3805502235889435
+system_loss_percent,grouped,division,Fatulla,2,Location,-0.46315511837601664,0.46315511837601664
+system_loss_percent,grouped,division,Fatulla,2,Calendar,-0.8395396314561367,0.8395396314561367
+system_loss_percent,grouped,division,Jigatola,6,Location,-1.6781226764122643,1.6781226764122643
+system_loss_percent,grouped,division,Jigatola,6,Calendar,0.18372323215007777,1.4181897642711798
+system_loss_percent,grouped,division,Jurain,3,Location,2.2377103830377263,2.2377103830377263
+system_loss_percent,grouped,division,Jurain,3,Calendar,0.630945107837518,0.630945107837518
+system_loss_percent,grouped,division,Kallyanpur,1,Location,-2.3770447887480257,2.3770447887480257
+system_loss_percent,grouped,division,Kallyanpur,1,Calendar,-1.221927198022604,1.221927198022604
+system_loss_percent,grouped,division,Kamrangirchar,2,Location,0.22822650223970414,0.22822650223970414
+system_loss_percent,grouped,division,Kamrangirchar,2,Calendar,0.2633637592196464,1.0265269301831723
+system_loss_percent,grouped,division,Kazla,3,Location,-0.8480020888149739,0.8480020888149739
+system_loss_percent,grouped,division,Kazla,3,Calendar,1.5054415114223956,1.5054415114223956
+system_loss_percent,grouped,division,Khilgaon,5,Location,-0.4238310298323631,0.4238310298323631
+system_loss_percent,grouped,division,Khilgaon,5,Calendar,0.03650170892477038,0.8179939061403274
+system_loss_percent,grouped,division,Lalbag,4,Location,-1.3889170777052642,1.3889170777052642
+system_loss_percent,grouped,division,Lalbag,4,Calendar,-0.3529840219765902,0.6704065121710301
+system_loss_percent,grouped,division,Maniknagar,4,Location,2.4093871414661407,2.4093871414661407
+system_loss_percent,grouped,division,Maniknagar,4,Calendar,1.2989362180233002,1.7655333399772646
+system_loss_percent,grouped,division,Matuail,1,Location,3.2044077441096306,3.2044077441096306
+system_loss_percent,grouped,division,Matuail,1,Calendar,-1.0072924181818963,1.0072924181818963
+system_loss_percent,grouped,division,Motijheel,2,Location,-3.008826809003949,3.008826809003949
+system_loss_percent,grouped,division,Motijheel,2,Calendar,1.6635461140424013,1.6635461140424013
+system_loss_percent,grouped,division,Mugdapara,1,Location,-0.3329280711710453,0.3329280711710453
+system_loss_percent,grouped,division,Mugdapara,1,Calendar,-0.2771082065999508,0.2771082065999508
+system_loss_percent,grouped,division,Narayanganj (East),6,Location,3.199248739207785,3.199248739207785
+system_loss_percent,grouped,division,Narayanganj (East),6,Calendar,-0.05086186341941349,1.0422574419528245
+system_loss_percent,grouped,division,Narayanganj (West),2,Location,2.6690694220364093,2.6690694220364093
+system_loss_percent,grouped,division,Narayanganj (West),2,Calendar,0.27985144779086113,1.4449805550277233
+system_loss_percent,grouped,division,Narinda,4,Location,0.9202146580442787,0.9202146580442787
+system_loss_percent,grouped,division,Narinda,4,Calendar,-1.1433180263265967,1.15535876955837
+system_loss_percent,grouped,division,Pallabi,2,Location,-2.566586062312126,2.566586062312126
+system_loss_percent,grouped,division,Pallabi,2,Calendar,-1.5614131957292556,1.5614131957292556
+system_loss_percent,grouped,division,Paribag,2,Location,-0.8209922567009926,0.8209922567009926
+system_loss_percent,grouped,division,Paribag,2,Calendar,1.337420727312565,1.3818767972290515
+system_loss_percent,grouped,division,Postogola,2,Location,0.4999603066593409,0.4999603066593409
+system_loss_percent,grouped,division,Postogola,2,Calendar,0.5293751921504736,1.467921197041869
+system_loss_percent,grouped,division,Rajarbag,2,Location,-1.1200977291911842,1.1200977291911842
+system_loss_percent,grouped,division,Rajarbag,2,Calendar,-1.2250772032886743,1.2250772032886743
+system_loss_percent,grouped,division,Ramna,2,Location,-2.7818880565464497,2.7818880565464497
+system_loss_percent,grouped,division,Ramna,2,Calendar,1.2326251991093158,1.452675064653158
+system_loss_percent,grouped,division,Satmosjid,5,Location,1.2637828671932219,1.2637828671932219
+system_loss_percent,grouped,division,Satmosjid,5,Calendar,0.8877242052555084,1.2145681896805762
+system_loss_percent,grouped,division,Shah Kabir,2,Location,-2.35454453676939,2.35454453676939
+system_loss_percent,grouped,division,Shah Kabir,2,Calendar,-0.8141474559903146,1.0358531586825848
+system_loss_percent,grouped,division,Shamoli,2,Location,0.3925279203802347,0.3925279203802347
+system_loss_percent,grouped,division,Shamoli,2,Calendar,0.34000853858888147,0.9857657883316279
+system_loss_percent,grouped,division,Sher-e-Bangla Nagar,1,Location,-0.678752326965332,0.678752326965332
+system_loss_percent,grouped,division,Sher-e-Bangla Nagar,1,Calendar,1.918850803375244,1.918850803375244
+system_loss_percent,grouped,division,Shyampur,6,Location,-2.6309816398968295,2.6309816398968295
+system_loss_percent,grouped,division,Shyampur,6,Calendar,0.8996966797858477,1.5743123994519312
+system_loss_percent,grouped,division,Siddhirganj,5,Location,0.8492976278066635,0.8492976278066635
+system_loss_percent,grouped,division,Siddhirganj,5,Calendar,0.12552855551242828,0.7399279451370239
+system_loss_percent,grouped,division,Sitalakhya,4,Location,-1.0882868487387896,1.0882868487387896
+system_loss_percent,grouped,division,Sitalakhya,4,Calendar,1.1390205580741166,1.373208663985133
+system_loss_percent,grouped,division,Swamibag,4,Location,2.004043470881879,2.004043470881879
+system_loss_percent,grouped,division,Swamibag,4,Calendar,0.8619696268811823,1.4129961205646395
+system_loss_percent,grouped,division,Tejgaon,3,Location,0.172385132064422,0.20806779240568476
+system_loss_percent,grouped,division,Tejgaon,3,Calendar,0.11950436060627305,1.0848643523951371
+system_loss_percent,grouped,division,Tongi (Central),1,Location,1.009100504219532,1.009100504219532
+system_loss_percent,grouped,division,Tongi (Central),1,Calendar,-1.8399987414479255,1.8399987414479255
+system_loss_percent,grouped,division,Tongi (East),2,Location,-0.7644992325454951,0.7644992325454951
+system_loss_percent,grouped,division,Tongi (East),2,Calendar,-1.588355591520667,1.588355591520667
+system_loss_percent,grouped,division,Uttar Khan,1,Location,0.4930145785212517,0.4930145785212517
+system_loss_percent,grouped,division,Uttar Khan,1,Calendar,0.552489323914051,0.552489323914051
+system_loss_percent,grouped,month_number,1,14,Location,0.9559286143098559,1.8398637699229379
+system_loss_percent,grouped,month_number,1,14,Calendar,-1.2040394093309128,1.2040394093309128
+system_loss_percent,grouped,month_number,3,5,Location,0.33229450240731245,1.2887878634035588
+system_loss_percent,grouped,month_number,3,5,Calendar,1.3431420896947384,1.3431420896947384
+system_loss_percent,grouped,month_number,4,9,Location,0.4130147652493582,1.1865962786806954
+system_loss_percent,grouped,month_number,4,9,Calendar,1.8333932628234229,1.8333932628234229
+system_loss_percent,grouped,month_number,5,14,Location,0.4666207520557301,1.3913871537894011
+system_loss_percent,grouped,month_number,5,14,Calendar,1.2443669520850693,1.2443669520850693
+system_loss_percent,grouped,month_number,6,13,Location,-0.5943996514265354,1.8117416237409298
+system_loss_percent,grouped,month_number,6,13,Calendar,2.5549173880081915,2.5549173880081915
+system_loss_percent,grouped,month_number,7,10,Location,-0.4194742833077907,1.4640982045233248
+system_loss_percent,grouped,month_number,7,10,Calendar,0.6704895459115505,0.6704895459115505
+system_loss_percent,grouped,month_number,8,11,Location,0.08929358524355022,1.3481333727863705
+system_loss_percent,grouped,month_number,8,11,Calendar,0.22966454117135565,0.23774746297435326
+system_loss_percent,grouped,month_number,9,6,Location,-0.1526279147714376,1.373360011105736
+system_loss_percent,grouped,month_number,9,6,Calendar,-0.10850399968524775,0.14194354129334288
+system_loss_percent,grouped,month_number,10,17,Location,-0.1748654588618699,0.9695982163881555
+system_loss_percent,grouped,month_number,10,17,Calendar,-0.7916076212683145,0.7916076212683145
+system_loss_percent,grouped,month_number,11,7,Location,-0.8139402100018092,1.378677046086107
+system_loss_percent,grouped,month_number,11,7,Calendar,-1.8687808190073285,1.8687808190073285
+system_loss_percent,grouped,month_number,12,9,Location,-0.6475107798145877,2.1072892426616616
+system_loss_percent,grouped,month_number,12,9,Calendar,-1.1795592020783159,1.1795592020783159
+system_loss_percent,individual,utility,DESCO,12,utility,-0.9652430580086296,0.9652430580086296
+system_loss_percent,individual,utility,DESCO,12,division,-0.4728546926323029,1.0952560562927216
+system_loss_percent,individual,utility,DESCO,12,month_number,-0.562298037455905,0.562298037455905
+system_loss_percent,individual,utility,DESCO,12,month_sin,-0.3162874941637237,0.3162874941637237
+system_loss_percent,individual,utility,DESCO,12,month_cos,-0.17026101439629518,0.33988025732604527
+system_loss_percent,individual,utility,DESCO,12,season,-0.1169132692455536,0.2585213426382296
+system_loss_percent,individual,utility,DESCO,12,days_in_month,-0.0005399495534716992,0.17850786689136708
+system_loss_percent,individual,utility,DPDC,103,utility,0.17963284234612342,0.17963284234612342
+system_loss_percent,individual,utility,DPDC,103,division,-0.028313265738012437,1.4420359004795262
+system_loss_percent,individual,utility,DPDC,103,month_number,0.15959623420698005,0.40897860689859417
+system_loss_percent,individual,utility,DPDC,103,month_sin,0.08578489770030347,0.5099644335832273
+system_loss_percent,individual,utility,DPDC,103,month_cos,0.09879476447197447,0.41960503464818716
+system_loss_percent,individual,utility,DPDC,103,season,0.05777755701687949,0.34815216464628185
+system_loss_percent,individual,utility,DPDC,103,days_in_month,0.01579312367946033,0.17228293954375384
+system_loss_percent,individual,season,Monsoon,40,utility,0.12704732684675782,0.21269372188681293
+system_loss_percent,individual,season,Monsoon,40,division,-0.42901795727874903,1.5621849173524727
+system_loss_percent,individual,season,Monsoon,40,month_number,0.017063132410957704,0.20992253723155171
+system_loss_percent,individual,season,Monsoon,40,month_sin,0.04569501581362316,0.3714850147788723
+system_loss_percent,individual,season,Monsoon,40,month_cos,0.50369308063583,0.50369308063583
+system_loss_percent,individual,season,Monsoon,40,season,0.5265165288995596,0.5265165288995596
+system_loss_percent,individual,season,Monsoon,40,days_in_month,-0.042531349692404984,0.26252696138451853
+system_loss_percent,individual,season,Post-Monsoon,24,utility,0.0005614641441830659,0.3264304386230097
+system_loss_percent,individual,season,Post-Monsoon,24,division,-0.376952602499209,1.051369014034225
+system_loss_percent,individual,season,Post-Monsoon,24,month_number,-0.43383893347360075,0.43383893347360075
+system_loss_percent,individual,season,Post-Monsoon,24,month_sin,-0.7314220377111008,0.7314220377111008
+system_loss_percent,individual,season,Post-Monsoon,24,month_cos,0.041744726596045355,0.16281778935919558
+system_loss_percent,individual,season,Post-Monsoon,24,season,-0.0588780532168254,0.07601466841463532
+system_loss_percent,individual,season,Post-Monsoon,24,days_in_month,0.09174003760729517,0.21179179789764543
+system_loss_percent,individual,season,Pre-Monsoon,28,utility,0.1720667855570815,0.1720667855570815
+system_loss_percent,individual,season,Pre-Monsoon,28,division,0.25023796889804245,1.2787260506778548
+system_loss_percent,individual,season,Pre-Monsoon,28,month_number,0.5964596956760502,0.5964596956760502
+system_loss_percent,individual,season,Pre-Monsoon,28,month_sin,0.7463728438739722,0.7463728438739722
+system_loss_percent,individual,season,Pre-Monsoon,28,month_cos,0.17106015186630136,0.1941421120887508
+system_loss_percent,individual,season,Pre-Monsoon,28,season,-0.0346922642989781,0.06960144770274661
+system_loss_percent,individual,season,Pre-Monsoon,28,days_in_month,-0.024766500460452777,0.07714176008414451
+system_loss_percent,individual,season,Winter,23,utility,-0.1301727018861667,0.3880500025970102
+system_loss_percent,individual,season,Winter,23,division,0.46132151910360325,1.6586168684784177
+system_loss_percent,individual,season,Winter,23,month_number,0.11824231747159933,0.5809767647160075
+system_loss_percent,individual,season,Winter,23,month_sin,-0.005726818381876182,0.13086162888454606
+system_loss_percent,individual,season,Winter,23,month_cos,-0.7741979281798654,0.7741979281798654
+system_loss_percent,individual,season,Winter,23,season,-0.614264145070228,0.614264145070228
+system_loss_percent,individual,season,Winter,23,days_in_month,0.0788333670589803,0.09318201254012051
+system_loss_percent,individual,division,Adabor,3,utility,0.1818948517515073,0.1818948517515073
+system_loss_percent,individual,division,Adabor,3,division,0.6638559267445215,0.6638559267445215
+system_loss_percent,individual,division,Adabor,3,month_number,0.3872398961607426,0.48095545300415576
+system_loss_percent,individual,division,Adabor,3,month_sin,0.3653464503692729,0.49632675441839397
+system_loss_percent,individual,division,Adabor,3,month_cos,0.24085386355126662,0.28621923925266374
+system_loss_percent,individual,division,Adabor,3,season,0.1555330539766758,0.1872505932123888
+system_loss_percent,individual,division,Adabor,3,days_in_month,-0.1729102366559562,0.1729102366559562
+system_loss_percent,individual,division,Azimpur,3,utility,0.18943493028363537,0.18943493028363537
+system_loss_percent,individual,division,Azimpur,3,division,-0.4776783373549818,0.4776783373549818
+system_loss_percent,individual,division,Azimpur,3,month_number,-0.14984764786348462,0.4288071766294657
+system_loss_percent,individual,division,Azimpur,3,month_sin,-0.24616456523655897,0.6557460823122945
+system_loss_percent,individual,division,Azimpur,3,month_cos,0.08166927923640561,0.2305112739132037
+system_loss_percent,individual,division,Azimpur,3,season,-0.06594344278294888,0.08078276145198042
+system_loss_percent,individual,division,Azimpur,3,days_in_month,-0.04173812564994608,0.173209389740276
+system_loss_percent,individual,division,Badda,1,utility,-1.0040106368384192,1.0040106368384192
+system_loss_percent,individual,division,Badda,1,division,-0.26176654722009385,0.26176654722009385
+system_loss_percent,individual,division,Badda,1,month_number,-0.6153706939092703,0.6153706939092703
+system_loss_percent,individual,division,Badda,1,month_sin,-0.18115430586749598,0.18115430586749598
+system_loss_percent,individual,division,Badda,1,month_cos,-0.4002606691242684,0.4002606691242684
+system_loss_percent,individual,division,Badda,1,season,-0.2533568170737653,0.2533568170737653
+system_loss_percent,individual,division,Badda,1,days_in_month,0.186235889363147,0.186235889363147
+system_loss_percent,individual,division,Banasree,4,utility,0.17783284315662012,0.17783284315662012
+system_loss_percent,individual,division,Banasree,4,division,-0.7999064123586175,0.7999064123586175
+system_loss_percent,individual,division,Banasree,4,month_number,0.12755994937515688,0.3678625897930137
+system_loss_percent,individual,division,Banasree,4,month_sin,0.13774054194933605,0.564458932909405
+system_loss_percent,individual,division,Banasree,4,month_cos,0.2689125911314928,0.2689125911314928
+system_loss_percent,individual,division,Banasree,4,season,0.2719847235997163,0.2800498972912984
+system_loss_percent,individual,division,Banasree,4,days_in_month,0.04281293794335354,0.20476091236940455
+system_loss_percent,individual,division,Bangshal,3,utility,0.17379398811549418,0.17379398811549418
+system_loss_percent,individual,division,Bangshal,3,division,-0.45512894553915856,0.45512894553915856
+system_loss_percent,individual,division,Bangshal,3,month_number,0.46320519113233166,0.6085560400275484
+system_loss_percent,individual,division,Bangshal,3,month_sin,0.3456133342652567,0.5151436400401687
+system_loss_percent,individual,division,Bangshal,3,month_cos,-0.16350085359125865,0.5487716864013955
+system_loss_percent,individual,division,Bangshal,3,season,-0.20280752701537008,0.49177437209539
+system_loss_percent,individual,division,Bangshal,3,days_in_month,-0.08003466917881889,0.15652701520257525
+system_loss_percent,individual,division,Baridhara,1,utility,-1.0032871008203144,1.0032871008203144
+system_loss_percent,individual,division,Baridhara,1,division,-0.9267815694000037,0.9267815694000037
+system_loss_percent,individual,division,Baridhara,1,month_number,-0.6175496809716736,0.6175496809716736
+system_loss_percent,individual,division,Baridhara,1,month_sin,-0.1873501419063126,0.1873501419063126
+system_loss_percent,individual,division,Baridhara,1,month_cos,-0.37012193240580105,0.37012193240580105
+system_loss_percent,individual,division,Baridhara,1,season,-0.23810757696983362,0.23810757696983362
+system_loss_percent,individual,division,Baridhara,1,days_in_month,0.17257431854449568,0.17257431854449568
+system_loss_percent,individual,division,Bashaboo,3,utility,0.16282284911899342,0.16282284911899342
+system_loss_percent,individual,division,Bashaboo,3,division,-1.4486324814233988,1.4486324814233988
+system_loss_percent,individual,division,Bashaboo,3,month_number,0.35110344295463863,0.35110344295463863
+system_loss_percent,individual,division,Bashaboo,3,month_sin,0.36377942772966526,0.36377942772966526
+system_loss_percent,individual,division,Bashaboo,3,month_cos,0.18651150277682715,0.22185038312086988
+system_loss_percent,individual,division,Bashaboo,3,season,0.11230590448374785,0.16325176297790475
+system_loss_percent,individual,division,Bashaboo,3,days_in_month,-0.0861583343916942,0.10918996447017267
+system_loss_percent,individual,division,Dakshin Khan,1,utility,-0.992640976458788,0.992640976458788
+system_loss_percent,individual,division,Dakshin Khan,1,division,-0.8041945735861857,0.8041945735861857
+system_loss_percent,individual,division,Dakshin Khan,1,month_number,-0.5655800653249026,0.5655800653249026
+system_loss_percent,individual,division,Dakshin Khan,1,month_sin,-0.17486361625293895,0.17486361625293895
+system_loss_percent,individual,division,Dakshin Khan,1,month_cos,-0.3313938093930483,0.3313938093930483
+system_loss_percent,individual,division,Dakshin Khan,1,season,-0.1913276345531146,0.1913276345531146
+system_loss_percent,individual,division,Dakshin Khan,1,days_in_month,0.1909964259962241,0.1909964259962241
+system_loss_percent,individual,division,Demra,3,utility,0.1786856139238392,0.1786856139238392
+system_loss_percent,individual,division,Demra,3,division,3.3361085216239807,3.3361085216239807
+system_loss_percent,individual,division,Demra,3,month_number,0.15155813759754574,0.4966749452693122
+system_loss_percent,individual,division,Demra,3,month_sin,0.16775923743370982,0.25908552876540597
+system_loss_percent,individual,division,Demra,3,month_cos,-0.37857570651977773,0.5740436369133374
+system_loss_percent,individual,division,Demra,3,season,-0.39685296548382626,0.39685296548382626
+system_loss_percent,individual,division,Demra,3,days_in_month,0.057714860144825214,0.09746902195588937
+system_loss_percent,individual,division,Dhanmondi,1,utility,0.17366742721625741,0.17366742721625741
+system_loss_percent,individual,division,Dhanmondi,1,division,-0.21948853699933918,0.21948853699933918
+system_loss_percent,individual,division,Dhanmondi,1,month_number,0.721705624053166,0.721705624053166
+system_loss_percent,individual,division,Dhanmondi,1,month_sin,0.5969454716039555,0.5969454716039555
+system_loss_percent,individual,division,Dhanmondi,1,month_cos,-0.02054603619944478,0.02054603619944478
+system_loss_percent,individual,division,Dhanmondi,1,season,0.09817583778429598,0.09817583778429598
+system_loss_percent,individual,division,Dhanmondi,1,days_in_month,-0.0022686215348186934,0.0022686215348186934
+system_loss_percent,individual,division,Fatulla,2,utility,0.1951151548716284,0.1951151548716284
+system_loss_percent,individual,division,Fatulla,2,division,-0.674277300621782,0.674277300621782
+system_loss_percent,individual,division,Fatulla,2,month_number,-0.4063187362360103,0.4063187362360103
+system_loss_percent,individual,division,Fatulla,2,month_sin,-0.8155460988588276,0.8155460988588276
+system_loss_percent,individual,division,Fatulla,2,month_cos,0.13954773166704743,0.13954773166704743
+system_loss_percent,individual,division,Fatulla,2,season,-0.017278860743556702,0.017278860743556702
+system_loss_percent,individual,division,Fatulla,2,days_in_month,0.2760633600893475,0.2760633600893475
+system_loss_percent,individual,division,Jigatola,6,utility,0.17999313156697014,0.17999313156697014
+system_loss_percent,individual,division,Jigatola,6,division,-1.8489244171846952,1.8489244171846952
+system_loss_percent,individual,division,Jigatola,6,month_number,-0.10943572264105557,0.4674149781855799
+system_loss_percent,individual,division,Jigatola,6,month_sin,-0.021222265498742204,0.5886200895053998
+system_loss_percent,individual,division,Jigatola,6,month_cos,0.14504880621260594,0.3050736225508745
+system_loss_percent,individual,division,Jigatola,6,season,0.09202691370059568,0.26419034076588493
+system_loss_percent,individual,division,Jigatola,6,days_in_month,0.06811410958213464,0.19503388475685837
+system_loss_percent,individual,division,Jurain,3,utility,0.16994308488591323,0.16994308488591323
+system_loss_percent,individual,division,Jurain,3,division,2.0283810165891096,2.0283810165891096
+system_loss_percent,individual,division,Jurain,3,month_number,0.11440701095121246,0.19959328546883567
+system_loss_percent,individual,division,Jurain,3,month_sin,0.16151423221187933,0.2827356895863537
+system_loss_percent,individual,division,Jurain,3,month_cos,0.33004851878871994,0.33004851878871994
+system_loss_percent,individual,division,Jurain,3,season,0.2620592390367436,0.2620592390367436
+system_loss_percent,individual,division,Jurain,3,days_in_month,-0.1976976115883343,0.1976976115883343
+system_loss_percent,individual,division,Kallyanpur,1,utility,-0.9848293247854423,0.9848293247854423
+system_loss_percent,individual,division,Kallyanpur,1,division,-1.344619123442542,1.344619123442542
+system_loss_percent,individual,division,Kallyanpur,1,month_number,-0.6181404919212772,0.6181404919212772
+system_loss_percent,individual,division,Kallyanpur,1,month_sin,-0.1903007769371782,0.1903007769371782
+system_loss_percent,individual,division,Kallyanpur,1,month_cos,-0.38413339292364457,0.38413339292364457
+system_loss_percent,individual,division,Kallyanpur,1,season,-0.2454433052773987,0.2454433052773987
+system_loss_percent,individual,division,Kallyanpur,1,days_in_month,0.16849442851685342,0.16849442851685342
+system_loss_percent,individual,division,Kamrangirchar,2,utility,0.18962380536610174,0.18962380536610174
+system_loss_percent,individual,division,Kamrangirchar,2,division,0.021477286512298244,0.027913248012108503
+system_loss_percent,individual,division,Kamrangirchar,2,month_number,0.08286803565387207,0.39770500910246653
+system_loss_percent,individual,division,Kamrangirchar,2,month_sin,-0.0804194604286127,0.7131572656404405
+system_loss_percent,individual,division,Kamrangirchar,2,month_cos,0.2357893309068112,0.2357893309068112
+system_loss_percent,individual,division,Kamrangirchar,2,season,0.018195471298836544,0.018195471298836544
+system_loss_percent,individual,division,Kamrangirchar,2,days_in_month,0.024055792150043345,0.16981775352642647
+system_loss_percent,individual,division,Kazla,3,utility,0.1806756792714198,0.1806756792714198
+system_loss_percent,individual,division,Kazla,3,division,-1.0503240479280551,1.0503240479280551
+system_loss_percent,individual,division,Kazla,3,month_number,0.3321222045852078,0.44783541689789486
+system_loss_percent,individual,division,Kazla,3,month_sin,0.3522764663977755,0.5008518328896118
+system_loss_percent,individual,division,Kazla,3,month_cos,0.3755000389615695,0.4328479058780368
+system_loss_percent,individual,division,Kazla,3,season,0.44379437800910737,0.44379437800910737
+system_loss_percent,individual,division,Kazla,3,days_in_month,0.02339470331039693,0.2870225477750812
+system_loss_percent,individual,division,Khilgaon,5,utility,0.1755555076677175,0.1755555076677175
+system_loss_percent,individual,division,Khilgaon,5,division,-0.5924065349620014,0.5924065349620014
+system_loss_percent,individual,division,Khilgaon,5,month_number,0.10818414285566122,0.29967637402457853
+system_loss_percent,individual,division,Khilgaon,5,month_sin,-0.02968009115471728,0.3541109330916689
+system_loss_percent,individual,division,Khilgaon,5,month_cos,0.07042407130982192,0.48586829159302375
+system_loss_percent,individual,division,Khilgaon,5,season,-0.010077004151684926,0.34438955491213574
+system_loss_percent,individual,division,Khilgaon,5,days_in_month,-0.10932941247239,0.19887650588083836
+system_loss_percent,individual,division,Lalbag,4,utility,0.17364155604371,0.17364155604371
+system_loss_percent,individual,division,Lalbag,4,division,-1.545719732733532,1.545719732733532
+system_loss_percent,individual,division,Lalbag,4,month_number,-0.035629608225786966,0.2973762681166686
+system_loss_percent,individual,division,Lalbag,4,month_sin,-0.32144491825696264,0.4167461407264429
+system_loss_percent,individual,division,Lalbag,4,month_cos,-0.024374842213555487,0.4955634413189477
+system_loss_percent,individual,division,Lalbag,4,season,0.028834793066517192,0.4560004693101205
+system_loss_percent,individual,division,Lalbag,4,days_in_month,-0.017208347362244428,0.17385679316751307
+system_loss_percent,individual,division,Maniknagar,4,utility,0.17821304168729557,0.17821304168729557
+system_loss_percent,individual,division,Maniknagar,4,division,2.230033044972058,2.230033044972058
+system_loss_percent,individual,division,Maniknagar,4,month_number,0.4495857336762405,0.4495857336762405
+system_loss_percent,individual,division,Maniknagar,4,month_sin,0.5307751425187148,0.5307751425187148
+system_loss_percent,individual,division,Maniknagar,4,month_cos,0.10003483124875592,0.5363047747872769
+system_loss_percent,individual,division,Maniknagar,4,season,0.09300943853510993,0.5354676772059785
+system_loss_percent,individual,division,Maniknagar,4,days_in_month,0.12667212685126633,0.12667212685126633
+system_loss_percent,individual,division,Matuail,1,utility,0.17145612129852883,0.17145612129852883
+system_loss_percent,individual,division,Matuail,1,division,2.9726520102151803,2.9726520102151803
+system_loss_percent,individual,division,Matuail,1,month_number,0.6043331493863037,0.6043331493863037
+system_loss_percent,individual,division,Matuail,1,month_sin,0.1115961934306792,0.1115961934306792
+system_loss_percent,individual,division,Matuail,1,month_cos,-0.9088449155113528,0.9088449155113528
+system_loss_percent,individual,division,Matuail,1,season,-0.7993754990966548,0.7993754990966548
+system_loss_percent,individual,division,Matuail,1,days_in_month,0.04529826620504969,0.04529826620504969
+system_loss_percent,individual,division,Motijheel,2,utility,0.1656770660213771,0.1656770660213771
+system_loss_percent,individual,division,Motijheel,2,division,-3.1786898178873315,3.1786898178873315
+system_loss_percent,individual,division,Motijheel,2,month_number,0.16186408928107648,0.16186408928107648
+system_loss_percent,individual,division,Motijheel,2,month_sin,0.30812906339587204,0.30812906339587204
+system_loss_percent,individual,division,Motijheel,2,month_cos,0.6540464388188862,0.6540464388188862
+system_loss_percent,individual,division,Motijheel,2,season,0.5496892693124356,0.5496892693124356
+system_loss_percent,individual,division,Motijheel,2,days_in_month,-0.005996803903863535,0.3510419560791481
+system_loss_percent,individual,division,Mugdapara,1,utility,0.18546711323871495,0.18546711323871495
+system_loss_percent,individual,division,Mugdapara,1,division,-0.5353247806358905,0.5353247806358905
+system_loss_percent,individual,division,Mugdapara,1,month_number,-0.36165005203868655,0.36165005203868655
+system_loss_percent,individual,division,Mugdapara,1,month_sin,-0.6527653130569628,0.6527653130569628
+system_loss_percent,individual,division,Mugdapara,1,month_cos,0.27981118664855054,0.27981118664855054
+system_loss_percent,individual,division,Mugdapara,1,season,0.48373303411617175,0.48373303411617175
+system_loss_percent,individual,division,Mugdapara,1,days_in_month,-0.009307466042893271,0.009307466042893271
+system_loss_percent,individual,division,Narayanganj (East),6,utility,0.18210263523554046,0.18210263523554046
+system_loss_percent,individual,division,Narayanganj (East),6,division,2.9963429171982265,2.9963429171982265
+system_loss_percent,individual,division,Narayanganj (East),6,month_number,0.1388317390466257,0.5074754643316071
+system_loss_percent,individual,division,Narayanganj (East),6,month_sin,0.040948563323370955,0.4371638129403193
+system_loss_percent,individual,division,Narayanganj (East),6,month_cos,-0.09714900586162771,0.3939532502486356
+system_loss_percent,individual,division,Narayanganj (East),6,season,-0.09781026919091507,0.2806113943871525
+system_loss_percent,individual,division,Narayanganj (East),6,days_in_month,-0.014879703962850184,0.11412514643181883
+system_loss_percent,individual,division,Narayanganj (West),2,utility,0.17462527188162008,0.17462527188162008
+system_loss_percent,individual,division,Narayanganj (West),2,division,2.45169486058255,2.45169486058255
+system_loss_percent,individual,division,Narayanganj (West),2,month_number,0.6274115210274855,0.6274115210274855
+system_loss_percent,individual,division,Narayanganj (West),2,month_sin,0.5708950853223602,0.5708950853223602
+system_loss_percent,individual,division,Narayanganj (West),2,month_cos,-0.4598536386465033,0.5689616363619765
+system_loss_percent,individual,division,Narayanganj (West),2,season,-0.4703659825151165,0.4703659825151165
+system_loss_percent,individual,division,Narayanganj (West),2,days_in_month,0.05451375217487413,0.05451375217487413
+system_loss_percent,individual,division,Narinda,4,utility,0.1861938136026618,0.1861938136026618
+system_loss_percent,individual,division,Narinda,4,division,0.7220962807864304,0.7220962807864304
+system_loss_percent,individual,division,Narinda,4,month_number,0.019278359390085653,0.48515093681180765
+system_loss_percent,individual,division,Narinda,4,month_sin,-0.26076688589350805,0.35894491075316354
+system_loss_percent,individual,division,Narinda,4,month_cos,-0.5139985774377628,0.7083843054489367
+system_loss_percent,individual,division,Narinda,4,season,-0.34627509474576934,0.6408634779655508
+system_loss_percent,individual,division,Narinda,4,days_in_month,-0.029631263984455963,0.08770045438337892
+system_loss_percent,individual,division,Pallabi,2,utility,-0.967989656196109,0.967989656196109
+system_loss_percent,individual,division,Pallabi,2,division,-1.5816708902180905,1.5816708902180905
+system_loss_percent,individual,division,Pallabi,2,month_number,-0.6553952731848474,0.6553952731848474
+system_loss_percent,individual,division,Pallabi,2,month_sin,-0.3825166289295469,0.3825166289295469
+system_loss_percent,individual,division,Pallabi,2,month_cos,-0.2889716653933837,0.2889716653933837
+system_loss_percent,individual,division,Pallabi,2,season,-0.23883952699956443,0.23883952699956443
+system_loss_percent,individual,division,Pallabi,2,days_in_month,-0.012615617119840203,0.1733202644934257
+system_loss_percent,individual,division,Paribag,2,utility,0.18307861893836935,0.18307861893836935
+system_loss_percent,individual,division,Paribag,2,division,-0.9969115362866294,0.9969115362866294
+system_loss_percent,individual,division,Paribag,2,month_number,0.08182568303708519,0.3012508005808507
+system_loss_percent,individual,division,Paribag,2,month_sin,0.1707854836380907,0.4252078392516289
+system_loss_percent,individual,division,Paribag,2,month_cos,0.4744649274966547,0.4744649274966547
+system_loss_percent,individual,division,Paribag,2,season,0.5394090757341612,0.5394090757341612
+system_loss_percent,individual,division,Paribag,2,days_in_month,0.06377621805384046,0.32104149749236444
+system_loss_percent,individual,division,Postogola,2,utility,0.19205058859927315,0.19205058859927315
+system_loss_percent,individual,division,Postogola,2,division,0.28747411035888254,0.28747411035888254
+system_loss_percent,individual,division,Postogola,2,month_number,0.19363841682317715,0.5581552186679272
+system_loss_percent,individual,division,Postogola,2,month_sin,0.12614381674322345,0.9854720019495913
+system_loss_percent,individual,division,Postogola,2,month_cos,0.1404514732424702,0.1404514732424702
+system_loss_percent,individual,division,Postogola,2,season,-0.06153561118103209,0.07868217949356351
+system_loss_percent,individual,division,Postogola,2,days_in_month,0.15111270422382014,0.15111270422382014
+system_loss_percent,individual,division,Rajarbag,2,utility,0.17743731514329003,0.17743731514329003
+system_loss_percent,individual,division,Rajarbag,2,division,-1.286267072278119,1.286267072278119
+system_loss_percent,individual,division,Rajarbag,2,month_number,0.09594930459523487,0.4596582223102451
+system_loss_percent,individual,division,Rajarbag,2,month_sin,-0.3860298833676747,0.4810674231499434
+system_loss_percent,individual,division,Rajarbag,2,month_cos,-0.5230784047944914,0.6385689310853679
+system_loss_percent,individual,division,Rajarbag,2,season,-0.47262741189982205,0.47262741189982205
+system_loss_percent,individual,division,Rajarbag,2,days_in_month,0.04944122012172428,0.10304797120392323
+system_loss_percent,individual,division,Ramna,2,utility,0.1776566132725704,0.1776566132725704
+system_loss_percent,individual,division,Ramna,2,division,-2.9642370812648107,2.9642370812648107
+system_loss_percent,individual,division,Ramna,2,month_number,-0.015254088943558036,0.36247022588515565
+system_loss_percent,individual,division,Ramna,2,month_sin,-0.07369266058540053,0.6642013253466714
+system_loss_percent,individual,division,Ramna,2,month_cos,0.48962380921556836,0.48962380921556836
+system_loss_percent,individual,division,Ramna,2,season,0.5957147452927061,0.5957147452927061
+system_loss_percent,individual,division,Ramna,2,days_in_month,0.24092580557579085,0.24092580557579085
+system_loss_percent,individual,division,Satmosjid,5,utility,0.17803552891810737,0.17803552891810737
+system_loss_percent,individual,division,Satmosjid,5,division,1.0771405039678017,1.0771405039678017
+system_loss_percent,individual,division,Satmosjid,5,month_number,0.2962278348306815,0.44778092136411435
+system_loss_percent,individual,division,Satmosjid,5,month_sin,0.3252348770995934,0.6532368820550897
+system_loss_percent,individual,division,Satmosjid,5,month_cos,0.23063676385581494,0.23063676385581494
+system_loss_percent,individual,division,Satmosjid,5,season,0.07288368232548235,0.12123455534165814
+system_loss_percent,individual,division,Satmosjid,5,days_in_month,-0.02865211854875089,0.14220902377579894
+system_loss_percent,individual,division,Shah Kabir,2,utility,-0.9146734026038931,0.9146734026038931
+system_loss_percent,individual,division,Shah Kabir,2,division,-1.4539804497325703,1.4539804497325703
+system_loss_percent,individual,division,Shah Kabir,2,month_number,-0.4370011988122548,0.4370011988122548
+system_loss_percent,individual,division,Shah Kabir,2,month_sin,-0.3942246442501035,0.3942246442501035
+system_loss_percent,individual,division,Shah Kabir,2,month_cos,0.11971327595767518,0.3197890342310781
+system_loss_percent,individual,division,Shah Kabir,2,season,0.0875878542324617,0.2888138464252864
+system_loss_percent,individual,division,Shah Kabir,2,days_in_month,-0.17611342755101977,0.17611342755101977
+system_loss_percent,individual,division,Shamoli,2,utility,0.19291598846869812,0.19291598846869812
+system_loss_percent,individual,division,Shamoli,2,division,0.18298492157565693,0.18298492157565693
+system_loss_percent,individual,division,Shamoli,2,month_number,0.0867587218593274,0.38994362515885206
+system_loss_percent,individual,division,Shamoli,2,month_sin,-0.08285275262736147,0.6792545911563295
+system_loss_percent,individual,division,Shamoli,2,month_cos,0.24296497274544973,0.24296497274544973
+system_loss_percent,individual,division,Shamoli,2,season,0.0018208738824441201,0.01973839409471976
+system_loss_percent,individual,division,Shamoli,2,days_in_month,0.10794373306490124,0.15520482938559282
+system_loss_percent,individual,division,Sher-e-Bangla Nagar,1,utility,0.17348982329879487,0.17348982329879487
+system_loss_percent,individual,division,Sher-e-Bangla Nagar,1,division,-0.8342143281726612,0.8342143281726612
+system_loss_percent,individual,division,Sher-e-Bangla Nagar,1,month_number,0.7433376230867136,0.7433376230867136
+system_loss_percent,individual,division,Sher-e-Bangla Nagar,1,month_sin,1.0881816416553087,1.0881816416553087
+system_loss_percent,individual,division,Sher-e-Bangla Nagar,1,month_cos,0.11178964086586521,0.11178964086586521
+system_loss_percent,individual,division,Sher-e-Bangla Nagar,1,season,-0.13889064904834542,0.13889064904834542
+system_loss_percent,individual,division,Sher-e-Bangla Nagar,1,days_in_month,0.09640472472423599,0.09640472472423599
+system_loss_percent,individual,division,Shyampur,6,utility,0.17032606095844316,0.17032606095844316
+system_loss_percent,individual,division,Shyampur,6,division,-2.809418361506292,2.809418361506292
+system_loss_percent,individual,division,Shyampur,6,month_number,0.22435939972540217,0.33040028577818287
+system_loss_percent,individual,division,Shyampur,6,month_sin,0.19334472183079002,0.4437085029683889
+system_loss_percent,individual,division,Shyampur,6,month_cos,0.24953021606164316,0.6073205387119263
+system_loss_percent,individual,division,Shyampur,6,season,0.1776857108616876,0.46051480867619077
+system_loss_percent,individual,division,Shyampur,6,days_in_month,0.06288729195734338,0.25500728574477965
+system_loss_percent,individual,division,Siddhirganj,5,utility,0.18677986549266748,0.18677986549266748
+system_loss_percent,individual,division,Siddhirganj,5,division,0.642627517729288,0.642627517729288
+system_loss_percent,individual,division,Siddhirganj,5,month_number,-0.1318133103655917,0.161258299754489
+system_loss_percent,individual,division,Siddhirganj,5,month_sin,-0.3053672786213102,0.4229358860566503
+system_loss_percent,individual,division,Siddhirganj,5,month_cos,0.42414621560701304,0.42414621560701304
+system_loss_percent,individual,division,Siddhirganj,5,season,0.2902836019538698,0.2902836019538698
+system_loss_percent,individual,division,Siddhirganj,5,days_in_month,-0.13183042847684454,0.2933680291048118
+system_loss_percent,individual,division,Sitalakhya,4,utility,0.18263873445490994,0.18263873445490994
+system_loss_percent,individual,division,Sitalakhya,4,division,-1.2721689742927749,1.2721689742927749
+system_loss_percent,individual,division,Sitalakhya,4,month_number,0.2533952478071054,0.3669210732249277
+system_loss_percent,individual,division,Sitalakhya,4,month_sin,0.3228917059612771,0.6538519321586049
+system_loss_percent,individual,division,Sitalakhya,4,month_cos,0.2961400414506594,0.2961400414506594
+system_loss_percent,individual,division,Sitalakhya,4,season,0.13176406721274053,0.2349450409909089
+system_loss_percent,individual,division,Sitalakhya,4,days_in_month,0.1360728867414097,0.17166753523850015
+system_loss_percent,individual,division,Swamibag,4,utility,0.1870259466989054,0.1870259466989054
+system_loss_percent,individual,division,Swamibag,4,division,1.8208612614843465,1.8208612614843465
+system_loss_percent,individual,division,Swamibag,4,month_number,0.2215812158620074,0.37145306638841125
+system_loss_percent,individual,division,Swamibag,4,month_sin,0.11249963100112621,0.42380009639476024
+system_loss_percent,individual,division,Swamibag,4,month_cos,0.1581908414796704,0.6114024487084575
+system_loss_percent,individual,division,Swamibag,4,season,0.24628073669703943,0.6528605001925358
+system_loss_percent,individual,division,Swamibag,4,days_in_month,0.11957346453996642,0.11957346453996642
+system_loss_percent,individual,division,Tejgaon,3,utility,0.18380640662851788,0.18380640662851788
+system_loss_percent,individual,division,Tejgaon,3,division,-0.02057419036352449,0.14488685962699707
+system_loss_percent,individual,division,Tejgaon,3,month_number,0.31174191771755144,0.5316389557340789
+system_loss_percent,individual,division,Tejgaon,3,month_sin,0.12351433661721996,0.6024327412034783
+system_loss_percent,individual,division,Tejgaon,3,month_cos,-0.21400574702710387,0.5494797059739865
+system_loss_percent,individual,division,Tejgaon,3,season,-0.16070786679311402,0.5755369550368143
+system_loss_percent,individual,division,Tejgaon,3,days_in_month,0.06811463589114802,0.09001874374137038
+system_loss_percent,individual,division,Tongi (Central),1,utility,-0.9896227643142144,0.9896227643142144
+system_loss_percent,individual,division,Tongi (Central),1,division,1.9688544713209073,1.9688544713209073
+system_loss_percent,individual,division,Tongi (Central),1,month_number,-0.6569122925152381,0.6569122925152381
+system_loss_percent,individual,division,Tongi (Central),1,month_sin,-0.5395614443719388,0.5395614443719388
+system_loss_percent,individual,division,Tongi (Central),1,month_cos,-0.198290118748943,0.198290118748943
+system_loss_percent,individual,division,Tongi (Central),1,season,-0.1875129303832849,0.1875129303832849
+system_loss_percent,individual,division,Tongi (Central),1,days_in_month,-0.2278531582156817,0.2278531582156817
+system_loss_percent,individual,division,Tongi (East),2,utility,-0.9952675660380295,0.9952675660380295
+system_loss_percent,individual,division,Tongi (East),2,division,0.23835041141226168,0.23835041141226168
+system_loss_percent,individual,division,Tongi (East),2,month_number,-0.6705503257044723,0.6705503257044723
+system_loss_percent,individual,division,Tongi (East),2,month_sin,-0.38575195432241477,0.38575195432241477
+system_loss_percent,individual,division,Tongi (East),2,month_cos,-0.2993143093390834,0.2993143093390834
+system_loss_percent,individual,division,Tongi (East),2,season,-0.22897718042667425,0.22897718042667425
+system_loss_percent,individual,division,Tongi (East),2,days_in_month,-0.011343899647749622,0.20014569388081632
+system_loss_percent,individual,division,Uttar Khan,1,utility,-0.8526646432103145,0.8526646432103145
+system_loss_percent,individual,division,Uttar Khan,1,division,1.288852887817082,1.288852887817082
+system_loss_percent,individual,division,Uttar Khan,1,month_number,-0.14812962942534968,0.14812962942534968
+system_loss_percent,individual,division,Uttar Khan,1,month_sin,-0.1972331896246899,0.1972331896246899
+system_loss_percent,individual,division,Uttar Khan,1,month_cos,0.5782131473897469,0.5782131473897469
+system_loss_percent,individual,division,Uttar Khan,1,season,0.4732467396983079,0.4732467396983079
+system_loss_percent,individual,division,Uttar Khan,1,days_in_month,-0.09678141020947975,0.09678141020947975
+system_loss_percent,individual,month_number,1,14,utility,0.16977987796575036,0.16977987796575036
+system_loss_percent,individual,month_number,1,14,division,0.7727089354748121,1.7815526661269216
+system_loss_percent,individual,month_number,1,14,month_number,0.5743585317969625,0.5743585317969625
+system_loss_percent,individual,month_number,1,14,month_sin,0.10278930862719309,0.10278930862719309
+system_loss_percent,individual,month_number,1,14,month_cos,-1.0362459135288689,1.0362459135288689
+system_loss_percent,individual,month_number,1,14,season,-0.846729388572529,0.846729388572529
+system_loss_percent,individual,month_number,1,14,days_in_month,0.015227853215622658,0.03880062793463873
+system_loss_percent,individual,month_number,3,5,utility,0.17154749609955722,0.17154749609955722
+system_loss_percent,individual,month_number,3,5,division,0.15565326191413967,1.303762226002557
+system_loss_percent,individual,month_number,3,5,month_number,0.7539920110149044,0.7539920110149044
+system_loss_percent,individual,month_number,3,5,month_sin,0.6179130429519074,0.6179130429519074
+system_loss_percent,individual,month_number,3,5,month_cos,-0.0646294886228584,0.0646294886228584
+system_loss_percent,individual,month_number,3,5,season,0.07469806354173592,0.07469806354173592
+system_loss_percent,individual,month_number,3,5,days_in_month,-0.033737794797335345,0.04755677284442243
+system_loss_percent,individual,month_number,4,9,utility,0.17447655989300637,0.17447655989300637
+system_loss_percent,individual,month_number,4,9,division,0.23344465994133193,1.1525561952681609
+system_loss_percent,individual,month_number,4,9,month_number,0.7153223069587713,0.7153223069587713
+system_loss_percent,individual,month_number,4,9,month_sin,1.0557148039419815,1.0557148039419815
+system_loss_percent,individual,month_number,4,9,month_cos,0.11505444847283854,0.11505444847283854
+system_loss_percent,individual,month_number,4,9,season,-0.12523877220336724,0.12523877220336724
+system_loss_percent,individual,month_number,4,9,days_in_month,0.07763402106821853,0.07763402106821853
+system_loss_percent,individual,month_number,5,14,utility,0.17070310543310277,0.17070310543310277
+system_loss_percent,individual,month_number,5,14,division,0.2948139200073217,1.3508937522538358
+system_loss_percent,individual,month_number,5,14,month_number,0.4637864758018531,0.4637864758018531
+system_loss_percent,individual,month_number,5,14,month_sin,0.5933886555881323,0.5933886555881323
+system_loss_percent,individual,month_number,5,14,month_cos,0.2912386899367988,0.2912386899367988
+system_loss_percent,individual,month_number,5,14,season,-0.015551769160697244,0.03201437629556574
+system_loss_percent,individual,month_number,5,14,days_in_month,-0.08739137346571198,0.08739137346571198
+system_loss_percent,individual,month_number,6,13,utility,0.1879341130711875,0.1879341130711875
+system_loss_percent,individual,month_number,6,13,division,-0.7849499112856146,1.9137886479526975
+system_loss_percent,individual,month_number,6,13,month_number,0.3351292071881748,0.3351292071881748
+system_loss_percent,individual,month_number,6,13,month_sin,0.547379617302136,0.547379617302136
+system_loss_percent,individual,month_number,6,13,month_cos,0.6592351698635261,0.6592351698635261
+system_loss_percent,individual,month_number,6,13,season,0.7037687697804673,0.7037687697804673
+system_loss_percent,individual,month_number,6,13,days_in_month,0.31202077066177847,0.31202077066177847
+system_loss_percent,individual,month_number,7,10,utility,0.1606476652849288,0.1606476652849288
+system_loss_percent,individual,month_number,7,10,division,-0.5826558545625635,1.481292813411426
+system_loss_percent,individual,month_number,7,10,month_number,0.017704836972412614,0.018901902908370613
+system_loss_percent,individual,month_number,7,10,month_sin,0.12276655869221405,0.12276655869221405
+system_loss_percent,individual,month_number,7,10,month_cos,0.46585533988511285,0.46585533988511285
+system_loss_percent,individual,month_number,7,10,season,0.42501453909313397,0.42501453909313397
+system_loss_percent,individual,month_number,7,10,days_in_month,-0.3583178227614789,0.3583178227614789
+system_loss_percent,individual,month_number,8,11,utility,-0.010019606207356313,0.301421830301935
+system_loss_percent,individual,month_number,8,11,division,0.09287269196727062,1.3383550954245642
+system_loss_percent,individual,month_number,8,11,month_number,-0.1664016863545685,0.1664016863545685
+system_loss_percent,individual,month_number,8,11,month_sin,-0.21500973472992582,0.21500973472992582
+system_loss_percent,individual,month_number,8,11,month_cos,0.4435343570397658,0.4435343570397658
+system_loss_percent,individual,month_number,8,11,season,0.40204397087070076,0.40204397087070076
+system_loss_percent,individual,month_number,8,11,days_in_month,-0.22806186617098068,0.22806186617098068
+system_loss_percent,individual,month_number,9,6,utility,0.1904147698960843,0.1904147698960843
+system_loss_percent,individual,month_number,9,6,division,-0.35856841840855164,1.3455516811548953
+system_loss_percent,individual,month_number,9,6,month_number,-0.33679736947197286,0.33679736947197286
+system_loss_percent,individual,month_number,9,6,month_sin,-0.6917821495459666,0.6917821495459666
+system_loss_percent,individual,month_number,9,6,month_cos,0.3400391151531348,0.3400391151531348
+system_loss_percent,individual,month_number,9,6,season,0.5398396797212107,0.5398396797212107
+system_loss_percent,individual,month_number,9,6,days_in_month,0.05572245819937615,0.05882494688034057
+system_loss_percent,individual,month_number,10,17,utility,0.19743482103639123,0.19743482103639123
+system_loss_percent,individual,month_number,10,17,division,-0.3886335593042504,0.9952840320884931
+system_loss_percent,individual,month_number,10,17,month_number,-0.3384616817216746,0.3384616817216746
+system_loss_percent,individual,month_number,10,17,month_sin,-0.7973788007878873,0.7973788007878873
+system_loss_percent,individual,month_number,10,17,month_cos,0.14439707008605243,0.14439707008605243
+system_loss_percent,individual,month_number,10,17,season,0.0019113043224026872,0.022281564192152492
+system_loss_percent,individual,month_number,10,17,days_in_month,0.2142577662387816,0.2142577662387816
+system_loss_percent,individual,month_number,11,7,utility,-0.4775595454511797,0.6397055099047974
+system_loss_percent,individual,month_number,11,7,division,-0.3485845645441084,1.187575398759574
+system_loss_percent,individual,month_number,11,7,month_number,-0.6654694020139927,0.6654694020139927
+system_loss_percent,individual,month_number,11,7,month_sin,-0.5712413273817625,0.5712413273817625
+system_loss_percent,individual,month_number,11,7,month_cos,-0.20755382187968613,0.20755382187968613
+system_loss_percent,individual,month_number,11,7,season,-0.2065093500978079,0.2065093500978079
+system_loss_percent,individual,month_number,11,7,days_in_month,-0.2058030176406004,0.2058030176406004
+system_loss_percent,individual,month_number,12,9,utility,-0.5967656038780377,0.7275813075789699
+system_loss_percent,individual,month_number,12,9,division,-0.023058906362722082,1.4673834054696342
+system_loss_percent,individual,month_number,12,9,month_number,-0.5912717937011883,0.5912717937011883
+system_loss_percent,individual,month_number,12,9,month_sin,-0.17452968261820614,0.17452968261820614
+system_loss_percent,individual,month_number,12,9,month_cos,-0.36656772874808186,0.36656772874808186
+system_loss_percent,individual,month_number,12,9,season,-0.2526515440666486,0.2526515440666486
+system_loss_percent,individual,month_number,12,9,days_in_month,0.17777527748198108,0.17777527748198108
